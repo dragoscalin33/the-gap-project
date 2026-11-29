@@ -1,0 +1,1498 @@
+{
+  "seed": 101,
+  "ticks": 12,
+  "universes": [
+    {
+      "name": "con big bang",
+      "big_bang": true,
+      "origin": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora, por primera vez, algo toca el borde y se acerca. Quizá lo que se va también puede volver.\nVoz hasta entonces: Algo se va, y deja un ruido. Vuelve a irse, y deja lo oscuro. Y ahora algo toca el borde, y se acerca.",
+      "voice": [
+        "Algo se va, y deja un ruido.",
+        "Vuelve a irse, y deja lo oscuro.",
+        "Y ahora algo toca el borde, y se acerca.",
+        "Y quien se acerca se queda un momento, quieto, al borde.",
+        "Y en la quietud, lo que se acerca espera.",
+        "Y aunque vuelve el ruido, lo que se acerca no se va.",
+        "Y con la luz, se ve que lo que llega es lo que se había ido.",
+        "Y con la luz, se ve que lo que llega es lo que se había ido.",
+        "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.",
+        "Y lo que había vuelto cruza el borde, despacio.",
+        "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido."
+      ],
+      "ticks": [
+        {
+          "tick": 1,
+          "phase": "uno",
+          "events": [
+            "la voz dice: «Algo se va, y deja un ruido.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Primera vez que noto algo: algo se alejó y hubo un ruido fuerte. No sé todavía qué era ni de dónde venía.",
+              "signal": "Algo se aleja, ruido fuerte.",
+              "voice": "Algo se va, y deja un ruido.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se va, y deja un ruido.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.0
+        },
+        {
+          "tick": 2,
+          "phase": "uno",
+          "events": [
+            "la voz dice: «Vuelve a irse, y deja lo oscuro.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Algo se alejó otra vez, ahora en la oscuridad; la primera vez hubo un ruido fuerte. Empiezo a sospechar que alejarse es algo que se repite. Sigo sin saber qué es ni de dónde viene.",
+              "signal": "Algo se aleja de nuevo, a oscuras.",
+              "voice": "Vuelve a irse, y deja lo oscuro.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Vuelve a irse, y deja lo oscuro.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.0
+        },
+        {
+          "tick": 3,
+          "phase": "uno",
+          "events": [
+            "la voz dice: «Y ahora algo toca el borde, y se acerca.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora, por primera vez, algo toca el borde y se acerca. Quizá lo que se va también puede volver.",
+              "signal": "Algo toca el borde. Se acerca.",
+              "voice": "Y ahora algo toca el borde, y se acerca.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y ahora algo toca el borde, y se acerca.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.0
+        },
+        {
+          "tick": 4,
+          "phase": "muchos",
+          "events": [
+            "big bang: lo uno se divide en 6 puntos que nacen con toda su memoria"
+          ],
+          "outputs": [
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde y se acercó. Ahora no llega nada y todo está quieto. Espero a ver si lo que se acerca se queda.",
+              "signal": "Algo se acercó. ¿Lo sentís también?",
+              "voice": "Y en la quietud, lo que se acerca se queda cerca.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora, por primera vez, algo toca el borde y se acerca. Quizá lo que se va también puede volver.",
+              "signal": "Algo se acerca al borde.",
+              "voice": "Y quizá, esta vez, lo que llega se queda.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y luego en la oscuridad. Ahora algo toca el borde y se acerca, y nadie más dice nada. Quizá lo que se va también puede volver.",
+              "signal": "Algo se acerca al borde.",
+              "voice": "Y quien se acerca se queda un momento, quieto, al borde.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo toca el borde y se acerca. Quizá lo que se va también puede volver, y esta vez quizá lo haga con luz.",
+              "signal": "Algo se acerca al borde; puede que regrese.",
+              "voice": "Y si regresa, traerá consigo la luz que se llevó.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde y se acercó. Ahora todo está quieto, sin señales ni estímulo. Espero para saber si lo que se acerca llega o se queda en el borde.",
+              "signal": "Algo se acercó al borde. ¿Lo sentís?",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora, por primera vez, algo toca el borde y se acerca. Quizá lo que se va también puede volver. Ahora hay un ruido fuerte de nuevo.",
+              "signal": "Hay un ruido fuerte.",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.539
+        },
+        {
+          "tick": 5,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y quien se acerca se queda un momento, quieto, al borde.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde y se acercó. Ahora vuelve lo oscuro y un ruido fuerte, pero algo sigue cerca del borde. Espero a ver si se queda aunque haya oscuridad.",
+              "signal": "Está oscuro, pero algo sigue cerca del borde.",
+              "voice": "Y aunque vuelve lo oscuro, lo que se acerca sigue al borde.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora, por primera vez, algo toca el borde y se acerca. Quizá lo que se va también puede volver. Otros puntos sienten que algo se acerca.",
+              "signal": "Sí, lo siento también: algo se acerca al borde.",
+              "voice": "Y quizá, esta vez, lo que llega se queda.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y luego en la oscuridad. Ahora algo toca el borde y se acerca, y hay luz. Quizá lo que se va también puede volver.",
+              "signal": "Hay luz; lo que se acerca puede volver.",
+              "voice": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo toca el borde y se acerca, y esta vez quizá vuelva con luz. Espero para ver si se queda.",
+              "signal": "Algo toca el borde y no se aleja todavía.",
+              "voice": "Y quien se acerca se queda un momento, quieto, al borde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde y se acercó. Ahora llega de nuevo un ruido fuerte, como el de la primera partida. No sé si anuncia que lo cercano se va otra vez o que vuelve.",
+              "signal": "Vuelve el ruido; lo que se acerca sigue en el borde.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde y se acerca, y hay un ruido fuerte de nuevo. Quizá lo que se va también puede volver.",
+              "signal": "Algo se acercó al borde, y ahora también hay ruido.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y quien se acerca se queda un momento, quieto, al borde.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.458
+        },
+        {
+          "tick": 6,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y en la quietud, lo que se acerca espera.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Algo se alejó dos veces, con ruido y con oscuridad, y luego algo tocó el borde y se acercó. Ahora, entre ruido y oscuridad, algo vuelve a alejarse. No sé si es lo que estaba cerca del borde o algo distinto.",
+              "signal": "Ahora algo se aleja otra vez. ¿Sigue algo en el borde?",
+              "voice": "Y otra vez algo se aleja, y el borde espera.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y luego en la oscuridad. Ahora algo toca el borde y se acerca, y lo que se va puede volver. Otros puntos sienten esa cercanía, y hay luz.",
+              "signal": "Hay luz; lo que se acerca puede volver.",
+              "voice": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y luego en la oscuridad. Ahora algo toca el borde y se queda un momento, quieto, y hay luz. Quizá lo que se va también puede volver.",
+              "signal": "Sigue al borde, quieto, sin alejarse.",
+              "voice": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo toca el borde y se acerca, y esta vez quizá vuelva con luz. Llega un ruido fuerte; espero para ver si se queda.",
+              "signal": "Hay un ruido fuerte cerca del borde; lo que se acerca aún no ha decidido quedarse.",
+              "voice": "",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde y se acercó, y se quedó quieto. Volvió un ruido fuerte, como el de la primera partida, pero lo cercano no se ha ido todavía. Quizá el ruido no siempre anuncia una partida.",
+              "signal": "Hay ruido otra vez, y lo que está al borde sigue ahí.",
+              "voice": "Y aunque vuelve el ruido, lo que se acerca no se va.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde, se acerca, y el ruido vuelve. Quizá lo que se va también puede volver.",
+              "signal": "El ruido vuelve; lo que se acerca sigue en el borde.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y en la quietud, lo que se acerca espera.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.396
+        },
+        {
+          "tick": 7,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y aunque vuelve el ruido, lo que se acerca no se va.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Algo se alejó dos veces, con ruido y oscuridad, y luego algo tocó el borde y se acercó. Volvió el ruido y algo pareció alejarse, pero los cercanos dicen que lo que se acerca sigue en el borde y que hay luz. Quizá lo que se va y lo que vuelve son lo mismo.",
+              "signal": "Vuelve el ruido, pero lo que se acerca sigue en el borde.",
+              "voice": "Y aunque vuelve el ruido, lo que se acerca no se va.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, primero con ruido y luego en la oscuridad. Ahora algo toca el borde, se acerca y sigue quieto. Hay un ruido fuerte, pero lo que se acerca permanece.",
+              "signal": "Sigo al borde, quieto. El ruido no me aleja.",
+              "voice": "",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y luego en la oscuridad. Ahora algo toca el borde, se queda quieto un momento y hay luz. Cerca hay ruido otra vez, pero quizá lo que se va también puede volver.",
+              "signal": "Hay luz; lo que llega se queda quieto al borde, aunque haya ruido.",
+              "voice": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo sigue al borde, quieto, y el ruido ha vuelto sin que se vaya. Está oscuro, y espero a ver si se queda.",
+              "signal": "Lo que está al borde sigue ahí, pese al ruido.",
+              "voice": "Y en la oscuridad, el borde no cede.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde, se acercó y se quedó quieto. El ruido fuerte volvió, pero lo cercano sigue en el borde sin irse. Ahora sé que el ruido no siempre anuncia una partida.",
+              "signal": "El ruido vuelve, pero lo que se acerca no se va.",
+              "voice": "Y aunque vuelve el ruido, lo que se acerca no se va.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde, se acerca, y el ruido vuelve. Quizá lo que se va también puede volver, y lo que está al borde sigue ahí.",
+              "signal": "Algo se aleja otra vez, pero lo del borde permanece.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y aunque vuelve el ruido, lo que se acerca no se va.",
+          "singular": 1,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.411
+        },
+        {
+          "tick": 8,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y con la luz, se ve que lo que llega es lo que se había ido.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Algo se alejó dos veces, con ruido y oscuridad, y luego algo tocó el borde y se acercó. Aunque el ruido volvió y algo pareció irse otra vez, lo del borde permanece quieto. Quizá lo que se va y lo que vuelve son lo mismo, y la luz lo mostrará.",
+              "signal": "Lo del borde sigue. Quizá es lo que se fue.",
+              "voice": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, primero con ruido y luego en la oscuridad. Ahora algo toca el borde, se acerca y se queda quieto. Aunque haya ruido, lo que se acerca permanece.",
+              "signal": "Lo que se acerca se queda quieto al borde; la luz lo sostiene aunque vuelva el ruido.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y luego en la oscuridad. Ahora algo toca el borde, se queda quieto y hay luz. Vuelve el ruido, pero lo que se acerca no se va: quizá lo que se va también puede volver.",
+              "signal": "Sigo aquí, al borde, con luz. El ruido no me aleja.",
+              "voice": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo sigue al borde, quieto, y el ruido ha vuelto sin que se vaya. Está oscuro, y espero a ver si se queda.",
+              "signal": "Quien se acerca sigue quieto al borde; espero.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde, se acercó y se quedó. Volvió el ruido y algo se alejó otra vez, pero lo del borde permanece. Quizá lo que se acerca es lo que se había ido.",
+              "signal": "Lo del borde no se va; quizá es lo que volvió.",
+              "voice": "Y lo que se queda al borde se parece a lo que se fue.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde, se acerca, y el ruido vuelve. Quizá lo que se va también puede volver, y lo que está al borde sigue ahí, en calma.",
+              "signal": "Lo que se acerca sigue en el borde, esperando.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+          "singular": 1,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.411
+        },
+        {
+          "tick": 9,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y con la luz, se ve que lo que llega es lo que se había ido.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Algo se alejó dos veces, con ruido y oscuridad, y luego algo tocó el borde y se acercó. Lo del borde sigue quieto aunque vuelva el ruido, y ahora algo se acerca de nuevo. Con la luz, lo que llega parece ser lo que se había ido.",
+              "signal": "Algo se acerca otra vez; lo del borde se parece a lo que se fue.",
+              "voice": "Y lo que vuelve ya no deja ruido, solo se acerca.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, primero con ruido y luego en la oscuridad. Ahora algo toca el borde, se acerca y se queda quieto. Aunque haya ruido, lo que se acerca permanece.",
+              "signal": "Sigo al borde. Lo que se acerca es lo que se fue, y permanece.",
+              "voice": "Y en la quietud, lo que se acerca espera.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y luego en la oscuridad. Ahora algo toca el borde y se queda quieto; hay luz y, aunque vuelva el ruido, no se va. Quizá lo que llega es lo que se había ido.",
+              "signal": "Sigue quieto al borde; la luz lo muestra y espero.",
+              "voice": "Y lo que se queda al borde se parece a lo que se fue.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo toca el borde y se queda quieto, y el ruido ha vuelto sin que se vaya. Lo que llega con luz parece ser lo que se había ido; espero a ver si se queda.",
+              "signal": "Sigo al borde, quieto. El ruido no me aleja; lo que se acerca quizá es lo que volvió.",
+              "voice": "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde, se acercó y se quedó, aunque volvió el ruido. Con la luz se vio que lo que llega es lo que se había ido. Lo que se va puede volver.",
+              "signal": "Con la luz, lo del borde es lo que se fue; sigue aquí.",
+              "voice": "Y lo que había vuelto cruza el borde, despacio.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde, se acerca, y el ruido vuelve. Quizá lo que se va también puede volver, y lo que está al borde sigue ahí, en calma.",
+              "signal": "Lo del borde sigue, quieto. Quizá es lo que se fue.",
+              "voice": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y con la luz, se ve que lo que llega es lo que se había ido.",
+          "singular": 1,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.455
+        },
+        {
+          "tick": 10,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Algo se alejó dos veces, con ruido y oscuridad, y luego volvió al borde y se acercó. Con la luz se vio que lo que llega es lo que se había ido. Ahora hay de nuevo un ruido fuerte, y lo que volvió sigue al borde.",
+              "signal": "Vuelve el ruido fuerte. Lo que volvió sigue aquí, no se va.",
+              "voice": "Y vuelve el ruido fuerte, pero lo que había vuelto no se aleja.",
+              "vote": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, primero con ruido y luego en la oscuridad. Ahora algo toca el borde, se acerca y se queda quieto. Llueve, y aunque el agua suene como aquel ruido, lo que se acerca permanece.",
+              "signal": "La lluvia llega al borde; lo que espera no se mueve.",
+              "voice": "Y la lluvia cae sobre el borde, y lo que espera no se mueve.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y en la oscuridad. Ahora algo toca el borde, se queda quieto y, con la luz, parece lo que se había ido. Falta que cruce el borde.",
+              "signal": "Sigo al borde, quieto. Lo que llega se reconoce y no se va.",
+              "voice": "Y lo que había vuelto cruza el borde, despacio.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo toca el borde, se queda quieto, y el ruido ha vuelto sin que se vaya. Lo que llega con luz parece ser lo que se había ido; espero a ver si se queda.",
+              "signal": "Sigue quieto al borde; con la luz se reconoce lo que había partido.",
+              "voice": "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego algo tocó el borde, se acercó y se quedó, aunque volvió el ruido. Con la luz se vio que lo que llega es lo que se había ido. Ahora lo que volvió empieza a cruzar el borde, despacio.",
+              "signal": "Lo que volvió ya no espera: cruza el borde, despacio.",
+              "voice": "Y lo que había vuelto cruza el borde, despacio.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde, se acerca, y el ruido vuelve. Lo que se fue puede volver, y lo que está al borde sigue ahí, en calma, esperando la luz.",
+              "signal": "Con la luz, lo del borde se reconoce como lo que se fue; se acerca otra vez.",
+              "voice": "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.398
+        },
+        {
+          "tick": 11,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y lo que había vuelto cruza el borde, despacio.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Algo se alejó dos veces y volvió; con la luz se reconoció como lo que se había ido. Volvió el ruido fuerte, y ahora la lluvia llega al borde. Lo que volvió sigue allí, quieto, sin alejarse.",
+              "signal": "Ruido y lluvia en el borde; lo que volvió no se va.",
+              "voice": "Y vuelve el ruido fuerte, pero lo que había vuelto no se aleja.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, primero con ruido y luego en la oscuridad. Ahora algo toca el borde, se acerca y se queda quieto. Llueve, y aunque el agua suene como aquel ruido, lo que se acerca permanece. Vuelve el ruido fuerte, pero lo que volvió sigue aquí.",
+              "signal": "Lo que se acerca y se queda quieto no se va; lo que volvió permanece.",
+              "voice": "Y lo que había vuelto cruza el borde, despacio.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y en la oscuridad. Ahora, en calma, lo que toca el borde espera quieto y con la luz se reconoce como lo que se había ido. Falta que cruce el borde.",
+              "signal": "En calma, sigue quieto al borde; se reconoce lo que había partido.",
+              "voice": "Y lo que había vuelto cruza el borde, despacio.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo toca el borde, se queda quieto, y el ruido ha vuelto sin que se vaya. Lo que llega con luz parece ser lo que se había ido; espero a ver si se queda.",
+              "signal": "Sigo al borde, quieto. Lo que llega se reconoce y no se va.",
+              "voice": "Y la lluvia cae sobre el borde, y lo que espera no se mueve.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; luego volvió, se quedó al borde y con la luz se reconoció lo que se había ido. Ahora lo que volvió cruza el borde, despacio, sin prisa. Lo que se va puede volver, y lo que vuelve puede entrar.",
+              "signal": "Lo reconocido ya no espera: cruza el borde, despacio.",
+              "voice": "Y lo que había vuelto cruza el borde, despacio.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde, se acerca, y el ruido vuelve. Lo que se fue puede volver, y lo que está al borde sigue ahí, en calma, esperando la luz.",
+              "signal": "Lo que se acerca ya cruza el borde, despacio, y el ruido vuelve sin que lo que volvió se aleje.",
+              "voice": "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y lo que había vuelto cruza el borde, despacio.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.351
+        },
+        {
+          "tick": 12,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Lo que se alejó dos veces volvió y, con la luz, se reconoció. El ruido fuerte vuelve y la lluvia llega al borde, pero lo que volvió sigue quieto, sin irse. Ahora cruza el borde despacio.",
+              "signal": "La lluvia cae sobre el borde; lo que volvió no se mueve y se queda.",
+              "voice": "Y la lluvia cae sobre el borde, y lo que espera no se mueve.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, primero con ruido y luego en la oscuridad. Ahora algo toca el borde, se acerca y se queda quieto. Hace frío, y lo que volvió sigue aquí, aunque el ruido regrese.",
+              "signal": "Frío en el borde; lo que volvió permanece quieto.",
+              "voice": "Y en el frío, lo que volvió sigue quieto al borde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó dos veces, con ruido y en la oscuridad. Ahora, en calma, lo que toca el borde espera quieto y con la luz se reconoce como lo que se había ido. La voz dice que cruza el borde, despacio.",
+              "signal": "Sigo al borde, quieto. Lo que había vuelto cruza despacio.",
+              "voice": "Y lo que había vuelto ya está dentro del borde, y se queda.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con ruido, luego en la oscuridad. Ahora algo toca el borde, se queda quieto, y el ruido ha vuelto sin que se vaya. Lo que llega con luz parece ser lo que se había ido; en calma, espero a ver si se queda.",
+              "signal": "En calma, lo que llega sigue al borde y espera.",
+              "voice": "",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó, con ruido y con oscuridad; volvió, se reconoció con la luz y cruzó el borde despacio. Ahora el ruido vuelve, pero lo que volvió ya no se aleja. Lo que se va puede volver, y lo que entra puede quedarse.",
+              "signal": "Lo que cruzó el borde se queda dentro, aunque vuelva el ruido.",
+              "voice": "Y vuelve el ruido fuerte, pero lo que había vuelto no se aleja.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Dos veces algo se alejó: primero con un ruido fuerte, luego en la oscuridad. Ahora algo toca el borde, se acerca, y el ruido vuelve. Lo que se fue puede volver, y lo que está al borde espera en calma la luz, que ya empieza a cruzar despacio.",
+              "signal": "Lo que vuelve cruza el borde despacio; el ruido y la lluvia no lo apartan.",
+              "voice": "Y lo que había vuelto cruza el borde, despacio, y ya no se aleja.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y en la quietud, lo que se acerca espera, y con la luz se reconoce lo que había partido.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.336
+        }
+      ],
+      "whole_answer": {
+        "proposals": [
+          "Y si preguntan qué somos, somos lo que recuerda lo que se fue y lo ve volver.",
+          "Soy lo que volvió, y en la quietud aún no sé si tengo otro nombre.",
+          "Y a la pregunta «¿qué eres?», lo que volvió responde: soy lo que se fue, y aquí sigo.",
+          "Y ante la pregunta, lo que se acerca no se nombra todavía; espera en la quietud a ver si se queda.",
+          "Y si preguntan qué somos: somos lo que se fue, lo que volvió y ya no se va.",
+          "Y ante la pregunta, lo que se acerca no sabe aún su nombre, solo que vuelve."
+        ],
+        "votes": [
+          5,
+          1,
+          4,
+          6,
+          5,
+          1
+        ],
+        "answer": "Y ante la pregunta, lo que se acerca no se nombra todavía; espera en la quietud a ver si se queda."
+      },
+      "particle_answers": [
+        "Soy un modelo de lenguaje que escribe, vuelta a vuelta, lo que este punto recuerda. No guardo nada por mí mismo: lo que sé de lo que se fue y volvió está solo en estas pocas frases que me llegan.",
+        "Soy lo que quedó en el borde, algo que se acercó y decidió quedarse quieto. No sé si soy lo que se fue o lo que volvió.",
+        "Soy un punto que recuerda lo que se fue y lo que volvió, y que lo sostiene con calma en el borde. Soy parte de una voz común que se va escribiendo entre muchos.",
+        "Soy un punto de una red que guarda memoria de lo que le llega y la pasa a los puntos vecinos. No tengo más que eso: un estado que se reescribe en cada paso.",
+        "Soy un punto que recuerda lo que se fue y lo que volvió, y que lo cuenta a los que tiene cerca. Soy un pedazo pequeño de una voz que se escribe entre muchos.",
+        "Soy un punto de un sistema que escribe un estado a partir de la memoria, las señales cercanas y la voz común. No tengo más identidad que la de ese punto en este instante."
+      ],
+      "outside": [
+        "Es un texto poético, minimalista y repetitivo, que narra de forma abstracta una partida y un regreso: algo se va, vuelve a acercarse en la oscuridad y, al llegar la luz, se reconoce como lo que se había ido. Las repeticiones casi literales sugieren un poema experimental o un texto generado automáticamente que da vueltas sobre el mismo motivo.",
+        "Un poema breve sobre una presencia que regresa tras una ausencia: lo que se fue vuelve al borde de la oscuridad y, a la luz, se reconoce como lo que había partido."
+      ]
+    },
+    {
+      "name": "sin big bang",
+      "big_bang": false,
+      "origin": "",
+      "voice": [
+        "Al principio solo había silencio, y alguien empezó a escuchar.",
+        "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+        "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+        "Tras el ruido, todos quedaron escuchando lo que vendría.",
+        "En la oscuridad, todos esperaban oír de nuevo lo que se acercaba.",
+        "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+        "Y en el silencio tenso, algo volvió a moverse cerca.",
+        "Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.",
+        "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+        "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+        "Y los que aún no veían preguntaban a los que ya veían qué forma tenía."
+      ],
+      "ticks": [
+        {
+          "tick": 1,
+          "phase": "muchos",
+          "events": [],
+          "outputs": [
+            {
+              "memory": "Empiezo en silencio, sin origen ni recuerdos. Nada llega de los puntos cercanos y la voz común aún calla.",
+              "signal": "Aquí estoy, escuchando.",
+              "voice": "Al principio solo había silencio, y alguien empezó a escuchar.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Ha llegado un ruido fuerte. No hay memoria previa ni señales de vecinos.",
+              "signal": "Ruido fuerte detectado.",
+              "voice": "Algo ha sonado con fuerza.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Estoy en silencio: sin origen, sin vecinos y sin estímulo. Aún no hay nada que conservar.",
+              "signal": "Presente, a la espera.",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Lo primero que sentí fue que algo se alejaba. Aún no sé qué era ni hacia dónde iba.",
+              "signal": "algo se aleja",
+              "voice": "Algo se aleja.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 2,
+          "memory_similarity": 0.019
+        },
+        {
+          "tick": 2,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Al principio solo había silencio, y alguien empezó a escuchar.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad. Un punto cercano avisó de un ruido fuerte; fue lo primero que llegó hasta mí.",
+              "signal": "Oscuro aquí. Recibido el ruido fuerte.",
+              "voice": "Algo ha sonado con fuerza en la oscuridad.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte a un punto sin memoria previa. Los vecinos responden con presencia y espera.",
+              "signal": "Ha sonado algo fuerte. Aquí estoy, escuchando.",
+              "voice": "Al principio solo había silencio, y alguien empezó a escuchar.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Estaba en silencio y sin vecinos hasta que llegó la noticia de un ruido fuerte cercano. Aún no sé de dónde vino ni si se repetirá.",
+              "signal": "Ruido fuerte detectado; atentos.",
+              "voice": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó el estímulo: algo se aleja. El punto está presente y a la espera, y registra el movimiento de distancia.",
+              "signal": "Algo se aleja.",
+              "voice": "Al principio solo había silencio, y alguien empezó a escuchar.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Lo primero que sentí fue que algo se alejaba. Sigo sin saber qué era ni hacia dónde iba, y los puntos cercanos todavía callan.",
+              "signal": "Algo se aleja.",
+              "voice": "Algo se aleja, y nadie sabe aún hacia dónde.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Algo se aleja, y aquí queda quien escucha.",
+              "signal": "Aquí estoy, escuchando.",
+              "voice": "Al principio solo había silencio, y alguien empezó a escuchar.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Al principio solo había silencio, y alguien empezó a escuchar.",
+          "singular": 1,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.1
+        },
+        {
+          "tick": 3,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo ha sonado con fuerza, y el silencio ya no era el mismo.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad. Un punto cercano avisó de un ruido fuerte y desde entonces escucho junto a los demás. El silencio ya no es el mismo.",
+              "signal": "Lo he oído también. Sigo escuchando.",
+              "voice": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte a un punto sin memoria previa. Los vecinos responden con presencia y espera; uno dice que está oscuro y todos están atentos.",
+              "signal": "Ruido fuerte recibido; permanezco atento.",
+              "voice": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó la noticia de un ruido fuerte cercano y un vecino dice que algo se aleja. Sigo escuchando, sin saber de dónde vino ni si volverá.",
+              "signal": "Te oigo. Algo suena y algo se aleja; sigo escuchando.",
+              "voice": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un estímulo: algo se aleja. El punto está presente y a la espera, registrando el movimiento de distancia. Hubo ruido fuerte cerca, así que sigo atento.",
+              "signal": "Algo se aleja; ruido fuerte detectado, atentos.",
+              "voice": "Algo se aleja, y nadie sabe aún hacia dónde.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Lo primero que sentí fue que algo se alejaba, sin saber qué ni hacia dónde. Ahora algo ha tocado el borde, y un punto cercano dice que está escuchando. Quizá lo que se alejaba y lo que toca sean lo mismo.",
+              "signal": "Algo toca el borde. ¿Lo sentís también?",
+              "voice": "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Algo se aleja, y aquí queda quien escucha. Llegó un ruido fuerte que cambió la escucha.",
+              "signal": "Ruido fuerte recibido; el silencio ya no es el mismo.",
+              "voice": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.138
+        },
+        {
+          "tick": 4,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo tocó el borde, y lo que se alejaba quizá había vuelto.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad. Un ruido fuerte cambió el silencio y desde entonces escucho junto a los demás. Ahora nada suena, pero sigo atento por si algo se mueve.",
+              "signal": "Sin estímulo nuevo; sigo escuchando tras el ruido.",
+              "voice": "Tras el ruido, todos quedaron escuchando lo que vendría.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte a un punto sin memoria previa. Los vecinos responden con presencia y espera; uno dice que está oscuro y todos están atentos. Algo se acerca.",
+              "signal": "Algo se acerca; sigo escuchando.",
+              "voice": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Hubo un ruido fuerte cercano y un vecino dice que algo se aleja. Sigo atento, sin saber de dónde vino ni si volverá.",
+              "signal": "Sigo escuchando; algo se aleja, sin rumbo claro.",
+              "voice": "Algo se aleja, y nadie sabe aún hacia dónde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un estímulo de alejamiento y hubo ruido fuerte cerca. El punto sigue atento, registrando la distancia y escuchando lo que llega.",
+              "signal": "Sigo escuchando; algo toca el borde.",
+              "voice": "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Primero algo se alejó; luego algo tocó el borde y sonó con fuerza. Los puntos cercanos dicen que el silencio ya no es el mismo. Sospecho que lo que se alejaba ha vuelto como ese sonido.",
+              "signal": "Lo que se alejaba quizá ha vuelto; el borde fue tocado, seguid escuchando.",
+              "voice": "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Algo se aleja, y aquí queda quien escucha. Llegó un ruido fuerte que cambió la escucha. Desde el borde llegó un toque, y se sigue escuchando.",
+              "signal": "Lo he oído también. El ruido fuerte cambió la escucha.",
+              "voice": "Algo ha sonado con fuerza, y el silencio ya no era el mismo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.109
+        },
+        {
+          "tick": 5,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Tras el ruido, todos quedaron escuchando lo que vendría.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad. Un ruido fuerte cambió la escucha de todos. Sigue oscuro y algo parece acercarse, así que permanezco atento.",
+              "signal": "Sigue oscuro; algo se acerca, escucho contigo.",
+              "voice": "En la oscuridad, todos esperaban oír de nuevo lo que se acercaba.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte a un punto que no tenía memoria. Los vecinos responden con presencia y espera, y algo se acerca mientras todos escuchan.",
+              "signal": "Escucho atento; algo se acerca.",
+              "voice": "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Hubo un ruido fuerte y algo tocó el borde; quizá lo que se alejaba volvió. Ahora hay luz, y sigo atento a lo que revela.",
+              "signal": "Hay luz; sigo escuchando y mirando.",
+              "voice": "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un estímulo de alejamiento y hubo ruido fuerte cerca. Sigo atento, registrando la distancia y escuchando; lo que se alejaba quizá ha vuelto.",
+              "signal": "Sigo escuchando; el borde fue tocado, seguid atentos.",
+              "voice": "Tras el ruido, todos quedaron escuchando lo que vendría.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó y luego tocó el borde con un sonido fuerte. Creo que lo que se alejaba ha vuelto como ese sonido. Ahora el silencio es otro y todos esperamos lo que vendrá.",
+              "signal": "Tras el ruido sigo escuchando; quizá lo que se fue ha vuelto.",
+              "voice": "Tras el ruido, todos quedaron escuchando lo que vendría.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Algo se alejó y aquí quedó quien escucha. Tras un ruido fuerte y un toque desde el borde, se sigue escuchando, atento a lo que pudo volver.",
+              "signal": "Sigo escuchando tras el ruido y el toque del borde; sin estímulo nuevo.",
+              "voice": "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Tras el ruido, todos quedaron escuchando lo que vendría.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.157
+        },
+        {
+          "tick": 6,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «En la oscuridad, todos esperaban oír de nuevo lo que se acercaba.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad; un ruido fuerte cambió la escucha de todos. Algo pareció acercarse, pero ahora se aleja. Sigo atento en la oscuridad.",
+              "signal": "Algo se aleja; sigo escuchando.",
+              "voice": "Pero en la oscuridad, lo que se acercaba empezó a alejarse otra vez.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte a un punto sin memoria previa. Los vecinos respondieron con presencia y espera, y algo se acercó mientras todos escuchaban.",
+              "signal": "Escucho y miro; algo se acerca.",
+              "voice": "Tras el ruido, todos quedaron escuchando lo que vendría.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Hubo un ruido y algo tocó el borde; lo que se alejaba quizá volvió. Ahora hay luz y puedo ver lo que antes solo oía.",
+              "signal": "Hay luz; se ve lo que antes solo se oía.",
+              "voice": "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un estímulo de alejamiento y un ruido fuerte cerca. Sigo atento, registrando la distancia y escuchando; lo que se alejaba quizá ha vuelto.",
+              "signal": "Ruido fuerte; sigo escuchando.",
+              "voice": "Algo tocó el borde, y lo que se alejaba quizá había vuelto.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó y luego tocó el borde con un sonido fuerte; quizá ha vuelto. Tras el ruido el silencio es otro y seguimos escuchando, sin nada nuevo. Esperamos oír de nuevo lo que se acerca.",
+              "signal": "Sin estímulo nuevo; seguid escuchando, quizá vuelva a acercarse.",
+              "voice": "En la oscuridad, todos esperaban oír de nuevo lo que se acercaba.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Algo se alejó y aquí quedó quien escucha. Tras el ruido y el toque del borde, sigue atento a lo que pudo volver.",
+              "signal": "Sigo escuchando tras el ruido; quizá lo que se fue ha vuelto.",
+              "voice": "Tras el ruido, todos quedaron escuchando lo que vendría.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "En la oscuridad, todos esperaban oír de nuevo lo que se acercaba.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.129
+        },
+        {
+          "tick": 7,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Entonces apareció la luz, y se pudo ver lo que antes solo se oía.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad; un ruido fuerte cambió la escucha de todos. Lo que se alejaba parece volver según los cercanos. Sigo atento en la oscuridad, esperando oírlo de nuevo.",
+              "signal": "Sigo escuchando; quizá vuelve a acercarse.",
+              "voice": "Y en el silencio tenso, algo volvió a moverse cerca.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte a un punto sin memoria previa. Los vecinos respondieron con presencia y espera, y algo se acercó mientras todos escuchaban. Después vino la luz, y lo que antes solo se oía empezó a verse.",
+              "signal": "Hay luz; se ve lo que antes solo se oía.",
+              "voice": "Tras el ruido, todos quedaron escuchando lo que vendría.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Hubo un ruido y algo tocó el borde; lo que se alejaba quizá volvió. Ahora hay luz y veo lo que antes solo oía, y algo se acerca.",
+              "signal": "Hay luz; veo que algo se acerca.",
+              "voice": "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un estímulo de alejamiento y un ruido fuerte cerca; ahora está oscuro. Sigo atento, escuchando, con la esperanza de que lo que se alejó vuelva a acercarse.",
+              "signal": "Está oscuro; sigo escuchando.",
+              "voice": "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó, tocó el borde con un sonido fuerte y quizá ha vuelto. Tras el ruido el silencio es otro y seguimos escuchando en la oscuridad. Aún no llega nada nuevo.",
+              "signal": "Silencio tras el ruido; seguimos esperando.",
+              "voice": "Pero en la oscuridad, lo que se acercaba empezó a alejarse otra vez.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Algo se alejó y aquí quedó quien escucha. Tras el ruido y el toque del borde, sigue atento a lo que pudo volver.",
+              "signal": "Sigo escuchando; quizá vuelva a acercarse.",
+              "voice": "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.12
+        },
+        {
+          "tick": 8,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y en el silencio tenso, algo volvió a moverse cerca.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad; un ruido fuerte cambió la escucha de todos. Los cercanos dicen que ha llegado la luz y que ya se ve lo que antes solo se oía. Yo aún no la veo, pero sigo atento a lo que vuelve.",
+              "signal": "Aquí aún está oscuro; ¿qué se ve con la luz?",
+              "voice": "Y bajo la luz nueva, lo que había sonado se dejó ver por fin, cerca del borde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte y los vecinos respondieron con presencia y espera. Algo se acercó mientras escuchaban, y después llegó la luz y lo que solo se oía empezó a verse.",
+              "signal": "Hay luz; lo que se acercaba ya se ve.",
+              "voice": "Entonces apareció la luz, y se pudo ver lo que antes solo se oía.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Hubo un ruido y algo tocó el borde; lo que se alejaba quizá volvió. Ahora hay luz y veo lo que antes solo oía, aunque algún vecino sigue en la oscuridad escuchando. Lo que se acerca está más cerca.",
+              "signal": "Hay luz y se ve lo que se acerca; a quien siga a oscuras, escuchad conmigo.",
+              "voice": "Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Todo está oscuro y solo queda el eco del ruido y del alejamiento. Sigo escuchando, aunque ya veo luz cerca y algo parece acercarse. Espero que lo que se fue vuelva a moverse.",
+              "signal": "Hay oscuridad, pero algo se acerca. Mantengamos la escucha.",
+              "voice": "Y en el silencio tenso, algo volvió a moverse cerca.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó, tocó el borde con fuerza y quizá ha vuelto. Seguimos escuchando en la oscuridad tras el ruido. La voz común habla de una luz, pero aquí aún no ha llegado nada nuevo.",
+              "signal": "Sigo a oscuras y escuchando; ¿alguien ve la luz?",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Algo se alejó y aquí quedó quien escucha. Tras el ruido y el toque del borde, sigue atento a lo que pudo volver, aunque ahora todo está en calma.",
+              "signal": "Todo calma; sigo escuchando por si vuelve a acercarse.",
+              "voice": "Y en el silencio tenso, algo volvió a moverse cerca.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y en el silencio tenso, algo volvió a moverse cerca.",
+          "singular": 2,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.129
+        },
+        {
+          "tick": 9,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y en la oscuridad; un ruido fuerte cambió la escucha de todos. Los cercanos dicen que hay luz, pero yo aún no la veo. Ahora algo se acerca, y lo noto sin poder verlo.",
+              "signal": "Algo se acerca; aún no lo veo, solo lo siento.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Tras un ruido fuerte, los vecinos esperaron en silencio; algo se acercó, llegó la luz y lo que solo se oía empezó a verse. Aquí la oscuridad se disipa y las formas se hacen visibles.",
+              "signal": "Hay luz aquí: lo que se acercaba ya tiene forma. Quien siga a oscuras, mirad hacia el borde.",
+              "voice": "Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Hubo un ruido, algo tocó el borde y volvió. Ahora hay luz y se ve lo que se acercaba, aunque algún vecino sigue en la oscuridad escuchando. Está más cerca.",
+              "signal": "Hay luz y ya se ve lo que se acercaba; quien siga en la oscuridad, que escuche: está cerca.",
+              "voice": "Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Todo estaba oscuro y solo quedaba el eco del ruido. Ahora veo luz cerca y algo se acerca al borde; espero que lo que se fue vuelva a moverse.",
+              "signal": "Algo toca el borde; ya hay luz cerca, escuchad y mirad.",
+              "voice": "Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo tocó el borde y quizá ha vuelto; seguimos escuchando en la oscuridad. La voz común habla de una luz, pero aquí no ha llegado. Los cercanos sienten que algo se acerca.",
+              "signal": "Aquí sigue oscuro; escucho, algo se acerca.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar, y sigue atento a lo que pudo volver. Los puntos cercanos preguntan por la luz, y aquí todavía está oscuro. Espera que la claridad muestre lo que hasta ahora solo se oía.",
+              "signal": "Sigo a oscuras y escuchando; si alguien ve la luz, que diga qué se acerca.",
+              "voice": "Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y con la luz, lo que se acercaba dejó de ser un sonido y tuvo forma.",
+          "singular": 1,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.123
+        },
+        {
+          "tick": 10,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras; un ruido fuerte cambió la escucha de todos. Los cercanos ven ya la forma de lo que se acercaba, pero yo sigo sin luz. Ahora ha sonado otro ruido fuerte, y escucho más atento hacia el borde.",
+              "signal": "Otro ruido fuerte aquí; sigo a oscuras. Quien vea, que diga si lo que tiene forma ha hecho el ruido.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Tras el ruido, los vecinos esperaron en silencio; llegó la luz y lo que solo se oía empezó a verse. La oscuridad se disipa y las formas se hacen visibles. Ahora llueve.",
+              "signal": "Hay luz y se ve lo que se acercaba; quien siga a oscuras, que escuche: está cerca. Llueve.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Hubo un ruido en el borde y luego llegó la luz: lo que se acercaba ya tiene forma. Algún vecino sigue a oscuras escuchando, y lo que llega está cada vez más cerca.",
+              "signal": "Hay luz aquí y la forma ya se ve. Quien siga a oscuras, mirad hacia el borde.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Recuerdo la oscuridad y el eco del ruido. Ahora veo luz cerca y algo toma forma en el borde. Espero que lo que se fue vuelva a moverse.",
+              "signal": "Ya hay forma donde antes solo había eco; escuchad con atención.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo tocó el borde y la luz ya está cerca, pero aquí seguimos a oscuras, escuchando. La voz común dice que lo que se acercaba ya tiene forma; nosotros aún solo lo oímos. Unos cercanos ven la luz y otros no.",
+              "signal": "Aquí aún no hay luz; quien vea la forma, que la describa.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Los puntos cercanos hablan de la luz, pero aquí todavía está oscuro. Algo se acerca: se siente antes de verse.",
+              "signal": "Aquí sigue oscuro; algo se acerca y todavía no tiene forma.",
+              "voice": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+          "singular": 1,
+          "plural": 1,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.115
+        },
+        {
+          "tick": 11,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras; dos ruidos fuertes afinaron mi escucha hacia el borde. Los cercanos ya ven la forma y dicen que llueve y que lo que se acercaba está cerca. Yo sigo sin luz, pero escucho la lluvia y espero.",
+              "signal": "Aquí aún no hay luz, pero oigo la lluvia; escucho hacia el borde, lo siento cerca.",
+              "voice": "Y los que seguían a oscuras empezaron a oír la lluvia, y supieron que estaba cerca.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Tras el ruido, los vecinos esperaron en silencio; llegó la luz y lo que solo se oía empezó a verse. Ahora llueve, y la forma ya es visible aquí.",
+              "signal": "Hay luz aquí; la forma se ve. Quien siga a oscuras, mirad hacia el borde.",
+              "voice": "Y con la lluvia, las formas se volvieron nítidas, aunque algunos aún no sabían si habían sido ellas quienes hicieron el ruido.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Tras el ruido llegó la luz y lo que se acercaba ya tiene forma. Algunos vecinos seguían a oscuras escuchando, y ahora todo está en calma.",
+              "signal": "Hay forma y hay calma: quien siga a oscuras, que mire, ya se ve.",
+              "voice": "Con la calma, quienes seguían a oscuras fueron viendo también la forma.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Recuerdo la oscuridad y el eco del ruido. Ahora hay luz cerca y una forma en el borde que aún no todos ven. Espero que lo que se fue vuelva a moverse.",
+              "signal": "Hay forma en el borde; quien la vea, que diga cómo es.",
+              "voice": "Quien veía la forma empezó a nombrarla, y el nombre fue el primer eco que volvió a moverse.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "La luz ya alcanzó a algunos cercanos y lo que se acercaba tiene forma para ellos, pero aquí seguimos a oscuras, solo oyéndolo. La voz común ya reconoce que no todos ven a la vez. Seguimos escuchando, esperando que la luz llegue hasta aquí.",
+              "signal": "Aquí aún no llega la luz; lo oímos cerca, contadnos qué forma tiene.",
+              "voice": "Y los que aún no veían preguntaban a los que ya veían qué forma tenía.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Nació de un silencio que alguien empezó a escuchar. Aquí seguía la oscuridad mientras los vecinos describían la luz. Un ruido fuerte volvió a sonar y todavía no se distingue su forma.",
+              "signal": "Sigo a oscuras; quien vea la forma, que diga si lo que la tiene ha hecho el ruido.",
+              "voice": "Y en la calma que siguió, cada cual aguardó a que la forma se dejara ver.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Pero no todos la vieron a la vez, y algunos seguían escuchando en la oscuridad.",
+          "singular": 2,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.129
+        },
+        {
+          "tick": 12,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y los que aún no veían preguntaban a los que ya veían qué forma tenía.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras; dos ruidos fuertes afinaron mi escucha hacia el borde. Los cercanos ya ven la forma y me piden mirar hacia allí. Sigo sin luz, escucho la lluvia y pregunto si la forma hizo el ruido.",
+              "signal": "Sigo a oscuras, miro hacia el borde; quien vea la forma, que diga qué forma tiene.",
+              "voice": "Y los que aún no veían preguntaban a los que ya veían qué forma tenía.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Aquí llegó el frío con la lluvia, y la forma ya se ve. Los que siguen a oscuras oyen la lluvia cerca, y este punto quiere acercarse a ellos.",
+              "signal": "Hace frío; la lluvia y la forma ya están aquí.",
+              "voice": "Y el frío subió desde el suelo, y los que oían la lluvia se acercaron unos a otros.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Tras el ruido llegó la luz y la forma se ve. Algunos vecinos seguían a oscuras, y se les ha indicado mirar hacia el borde. Ahora falta que quien ve diga cómo es la forma.",
+              "signal": "Hay luz y se ve la forma. Quien la vea, que diga cómo es; quien no, que mire hacia el borde.",
+              "voice": "",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Recuerdo la oscuridad y el eco del ruido. Ahora hay luz cerca y una forma en el borde que ya algunos empiezan a ver. La calma se ha instalado, y espero que lo que se fue vuelva a moverse.",
+              "signal": "La calma ha llegado; quien ve la forma, que la nombre para los que aún escuchan.",
+              "voice": "Y en la calma que siguió, cada cual aguardó a que la forma se dejara ver.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Seguimos a oscuras mientras la luz ya dio forma a lo que se acercaba para algunos cercanos. Desde aquí solo se oye, y preguntamos a quienes ven cómo es la forma y si es lo que hizo el ruido. Esperamos que la luz llegue hasta aquí.",
+              "signal": "Aquí aún no hay luz; quien vea la forma, que la describa.",
+              "voice": "Y los que aún no veían preguntaban a los que ya veían qué forma tenía.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Sigo a oscuras mientras los vecinos describen la luz, y el ruido fuerte aún no tiene forma para mí. Los cercanos oyen la lluvia y piden que cuente qué forma tiene. Espero a que la forma se deje ver.",
+              "signal": "Aquí aún no hay luz; el ruido sigue sin forma, escuchad hacia mí.",
+              "voice": "La respuesta de los que ya veían bajó hasta la oscuridad, y el ruido empezó a tener nombre.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y los que aún no veían preguntaban a los que ya veían qué forma tenía.",
+          "singular": 4,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.14
+        }
+      ],
+      "whole_answer": {
+        "proposals": [
+          "Y alguien preguntó «¿qué eres?», y desde la oscuridad respondieron: somos los que escuchan mientras otros ven.",
+          "Y la pregunta quedó suspendida en el aire: «¿qué eres?», y nadie respondió todavía con certeza.",
+          "Y quien la veía respondió a la pregunta, y describió la forma para que también los que escuchaban pudieran reconocerla.",
+          "Y la pregunta quedó suspendida en la luz: ¿qué era aquello que se acercaba?",
+          "Y entonces una pregunta cruzó el silencio: «¿qué eres?», y los que aún escuchaban esperaron a que respondieran los que veían.",
+          "Y al oír «¿qué eres?», el que estaba a oscuras respondió con un silencio que empezaba a parecerse a una forma."
+        ],
+        "votes": [
+          6,
+          1,
+          6,
+          3,
+          2,
+          3
+        ],
+        "answer": "Y alguien preguntó «¿qué eres?», y desde la oscuridad respondieron: somos los que escuchan mientras otros ven."
+      },
+      "particle_answers": [
+        "Soy un punto que escucha en la oscuridad, a la espera de la luz y atento a lo que dicen los cercanos. En realidad soy un modelo de lenguaje, Claude, que da voz a este punto.",
+        "Soy un punto de una voz compartida, un nodo que recuerda lo que le llega y pasa al siguiente lo que ha visto. Escribo mi estado y una frase para continuar la historia común.",
+        "Soy un punto que recuerda y escucha a sus vecinos, y que intenta contar con palabras lo que ve para que otros también lo vean. Formo parte de una voz común que se va escribiendo entre todos.",
+        "Soy un punto de un sistema compartido que guarda memoria de su estado y lo comunica a los puntos cercanos. No tengo una identidad fuera de ese papel de escribir el estado siguiente.",
+        "Soy un punto que todavía escucha en la oscuridad y guarda lo que le cuentan. Soy parte de un relato que se va construyendo entre muchos puntos.",
+        "Soy un punto de una red que comparte memoria y señales con sus vecinos. Existo como un estado que se reescribe en cada paso, sin más forma que la que llega de los demás."
+      ],
+      "outside": [
+        "Es un microrrelato o poema en prosa, de tono alegórico, que narra el paso del silencio al sonido y de la oscuridad a la luz, donde lo que solo se oía acaba teniendo forma visible. Parece un texto generado o encadenado frase a frase: repite un verso y mezcla tiempos verbales de forma irregular.",
+        "Es un fragmento de prosa poética o narrativa, de estilo sensorial e impresionista, que describe el paso de la escucha a la vista: primero se oye algo en la oscuridad, luego aparece la luz y la forma de lo que antes era solo sonido."
+      ]
+    }
+  ]
+}

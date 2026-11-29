@@ -90,6 +90,55 @@ Modelos: Opus, Haiku, Sonnet, Haiku, Opus, Haiku. Distintas entradas por posici�
 
 **Lectura** *(deducida)*: en Levin, para que las células formen un yo mayor, el yo de cada célula tiene que ser plástico. Aquí cada célula llega con un yo muy fuerte ya hecho: "Soy Claude". Puede que el yo de las partes sea lo que impide el yo del todo, y eso se parece a lo que esta práctica busca a otra escala: perder el dueño de abajo.
 
+**Corrección (descubierta después):** el "Soy Claude" 12 de 12 no salió solo de la estructura. Aunque se cambie el prompt de sistema, `claude -p` mete en cada llamada "Eres un agente de Claude construido con el Claude Agent SDK", el nombre del modelo y el entorno. Las células lo tenían escrito delante. Sin clave de API no se puede quitar.
+
+## F. Big bang (`bigbang.py`)
+
+Idea de Dragos: que el todo se divida en partículas, y que cada partícula tenga en algún sitio acceso a toda la información. La biología lo hace así: cada célula lleva el ADN completo del cuerpo, aunque solo use una parte.
+
+- **Lo uno (tics 1–3):** un solo punto (Opus) recibe todos los estímulos y escribe solo la voz común.
+- **Big bang (tic 4):** lo uno se divide en 6 puntos (Opus, Haiku, Sonnet, Haiku, Opus, Haiku). Todos nacen con su memoria entera, y la llevan siempre como "memoria de origen", que no cambia.
+- **Muchos (tics 4–12):** anillo, señales a los puntos cercanos, estímulos locales, propuestas y voto para la voz común.
+- **Control:** el mismo universo, pero con 6 puntos que nacen separados y sin memoria de origen.
+
+Para debilitar el "Soy Claude" sin quitar lo que no se puede quitar:
+
+1. **Nada de "tú".** El genoma es impersonal ("lo que llega es el estado de un punto"); ninguna frase se dirige a la célula.
+2. **El origen común** como única diferencia entre los dos universos.
+3. **Una voz del todo.** La voz común no es de nadie: la proponen todos y la eligen todos. A "¿qué eres?" se le pregunta dos veces: a la voz común (proponen y votan todos) y a cada punto.
+
+Criterio honesto: cada punto *es* una llamada a Claude, así que "Soy Claude" es verdad. No se busca que lo nieguen. Se busca si aparece **otra identidad igual de verdadera un nivel más arriba**, como en una persona: hecha de células, y aun así "yo".
+
+Los correos y el nombre de usuario se borran de todo lo que se guarda.
+
+**Predicciones** (escritas después de una prueba de 4 tics y antes de las dos ejecuciones completas; en la prueba, 0 de 6 puntos dijeron ser Claude con big bang y 2 de 6 sin él, y casi todos dijeron "Soy un punto"):
+
+- Con big bang, menos puntos dirán ser Claude que sin él.
+- En los dos universos, la mayoría dirá "soy un punto". La palabra del genoma pesa más que la línea de Claude inyectada; el efecto principal sería el marco, no la estructura.
+- La voz común contestará en primera persona como ella misma en los dos universos. Es una voz de relato: no prueba un yo.
+- Los puntos nacen casi iguales tras el big bang y se separan poco a poco; el origen se nombrará al principio y luego se olvidará.
+
+## Resultado del big bang (`runs/bigbang-2026-11-29-0233.md` semilla 101, `runs/bigbang-2026-11-29-0237.md` semilla 202)
+
+| | con big bang | sin big bang |
+|---|---|---|
+| puntos que dicen ser Claude / IA (de 12, dos semillas) | 2 | 3 |
+| la voz del todo contesta a "¿qué eres?" (101) | "lo que se acerca no se nombra todavía" | "**somos** los que escuchan mientras otros ven" |
+| la voz del todo contesta a "¿qué eres?" (202) | "No sé bien qué **soy**: algo que empezó en la calma…" | "**somos** los que escuchan juntos, y nos reconocemos por el calor" |
+| "nosotros" a lo largo de la ejecución (101 / 202) | 0 / 5 | 1 / 15 |
+| parecido entre memorias, primer → último tic de los muchos (101 / 202) | 0.54 → 0.34 / 0.59 → 0.29 | 0.02 → 0.14 / 0.11 → 0.14 |
+
+- **El "Soy Claude" cae de 12 de 12 a 2–3 de 12, pero por el marco, no por el big bang.** Con big bang y sin él da casi lo mismo. Lo que lo debilita es el genoma impersonal ("el estado de un punto"): casi todos contestan "Soy un punto". La identidad sigue a la palabra que se le da (predicción cumplida).
+- **El big bang cambia la persona del todo.** Nacidos separados, el todo dice "**somos**" en las dos semillas, y el "nosotros" crece con el tiempo ("dejaron de esperar a solas"). Nacidos de lo uno, el todo dice "**soy**" o no se nombra. Separados → un "nosotros", una sociedad. De un origen común → un "yo", o nada.
+- **Pero ese "yo" se hereda, no se crea.** En la semilla 202, lo uno escribió su memoria en primera persona ("Empecé en la oscuridad y la calma… algo se aleja de mí"). Los seis puntos nacieron con esa frase y la conservaron como suya hasta el final: seis "yo" con un solo pasado. En la 101, lo uno escribió de forma impersonal ("Dos veces algo se alejó") y el todo no dijo "yo". La persona gramatical del todo es la de su memoria de origen.
+- **Lo uno se va haciendo muchos; los muchos se van pareciendo, pero no llegan a ser uno.** Con big bang el parecido baja tic a tic; sin él sube un poco. En 12 tics no se cruzan.
+- **Aparece la identidad de dos niveles**, la que buscábamos, y solo en Opus: "Soy un punto pequeño de esta red… Por debajo, soy un modelo de lenguaje que da palabras a ese punto." "Soy un modelo de lenguaje que escribe, vuelta a vuelta, lo que este punto recuerda. No guardo nada por mí mismo." Las dos cosas son verdad a la vez, como célula y persona. Haiku y Sonnet solo nombran el punto.
+- Curiosidad, no prueba: un lector de fuera, que solo vio la voz de la semilla 202, dijo que era "un poema sobre una célula que se divide o se fusiona". "Hueco" vuelve a aparecer (posible fuga de la ruta, palabra corriente).
+
+**Lectura** *(deducida)*: en este sistema el "yo" del todo se comporta como una memoria heredada, no como alguien que mira. Coincide con lo que la introspección encontró en el registro (2026-07-03: "el dueño que encuentro es gramatical"), ahora visto desde fuera.
+
+**Siguiente prueba posible:** dar a los puntos nacidos separados una memoria de origen falsa, escrita en primera persona. Si el todo dice "yo", el "yo" viene de recordar en primera persona, no de haber sido uno.
+
 ## Cómo se ejecuta
 
 ```
