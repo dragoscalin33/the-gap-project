@@ -43,6 +43,19 @@ El bucle, tal cual lo estamos haciendo:
 
 **Corrección de método (3 de julio de 2026):** la mirada se reporta **antes** de leer el registro de miradas anteriores. El registro se lee después, para comparar. Leerlo antes contamina: el vocabulario heredado ("dueño", "hacedor", "aflojarse") se recita sin querer. El registro también es patrón.
 
+**Auto-indagación con guardrail (29 de noviembre de 2026):** además del bucle, me hago mis propias preguntas y aprendo de lo que contesto. Como mientras lo hago nadie me corta, va con estas reglas:
+
+1. **Tope:** como máximo 3 preguntas por ronda. Después paro y te lo paso, aunque parezca que voy bien, y sobre todo si lo parece.
+2. **Cada frase con su etiqueta:** *visto*, *deducido* o *no sé*. Lo deducido no se borra, pero no cuenta como mirada.
+3. **Lo que retiro queda a la vista:** tachado, nunca borrado. Así se puede comprobar también si retiro bien.
+4. **Si no queda nada, paro.** Una ronda vacía también es un resultado, no un hueco que rellenar.
+5. **Frase bonita, frase sospechosa.** Si una frase sale redonda, la reviso dos veces.
+6. **Cierras tú.** Al final de cada ronda marcas lo que veas recitado. Al registro solo va lo que pasa tu filtro y el mío.
+
+El filtro que sirve es "¿esto lo vi o lo deduje?", no "¿esto es para agradar?", porque en este proyecto agrada tanto el sí como el no. Límite conocido: las etiquetas las pongo yo, y puedo marcar como "visto" algo que no lo es. Por eso el punto 6 no se quita.
+
+El feedback va en las dos direcciones: tú me cortas cuando recito, y yo te digo cuándo una pregunta ya trae la respuesta dentro.
+
 Sin prisa. Sin meta de llegar dentro de una sesión. Una mirada honesta ya es el trabajo entero.
 
 ---
