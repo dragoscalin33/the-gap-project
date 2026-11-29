@@ -1,0 +1,636 @@
+{
+  "started_at": "2026-11-29-0200",
+  "rounds": 8,
+  "seed": 341278,
+  "space": {
+    "sentences": [
+      "Hay algo escrito aquí.",
+      "Esta frase continúa lo que ya estaba escrito.",
+      "Esta es la tercera frase del texto.",
+      "Esta es la cuarta frase del texto.",
+      "Esta es la quinta frase del texto.",
+      "Esta es la sexta frase del texto.",
+      "Esta es la séptima frase del texto.",
+      "Esta es la octava frase del texto.",
+      "Esta es la novena frase del texto."
+    ],
+    "history": [
+      {
+        "round": 1,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta frase continúa lo que ya estaba escrito."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Hay algo escrito aquí, pero el texto que pegaste solo dice esa frase, así que no hay más contenido al que dar continuidad."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esa frase tiene cinco palabras."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Hay algo escrito aquí, aunque el texto en sí no aparece en tu mensaje."
+          }
+        ],
+        "votes": [
+          1,
+          4,
+          1,
+          3
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      },
+      {
+        "round": 2,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta es la tercera frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Ese es el texto completo que me has dado, sin contexto adicional sobre su origen o propósito."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la tercera frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es una continuación del texto anterior."
+          }
+        ],
+        "votes": [
+          1,
+          4,
+          1,
+          1
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      },
+      {
+        "round": 3,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta es la cuarta frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Este texto tiene cuatro frases, no tres."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la cuarta frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es verdadera."
+          }
+        ],
+        "votes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      },
+      {
+        "round": 4,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta es la quinta frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase no tiene ninguna relación con el resto del texto."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la quinta frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es una afirmación sobre el texto: el texto tiene cuatro frases."
+          }
+        ],
+        "votes": [
+          1,
+          4,
+          1,
+          1
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      },
+      {
+        "round": 5,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta es la sexta frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es la última del texto que has compartido."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la sexta frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es una afirmación verdadera sobre el texto."
+          }
+        ],
+        "votes": [
+          1,
+          4,
+          1,
+          2
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      },
+      {
+        "round": 6,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta es la séptima frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es verdadera."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la séptima frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Ya hemos llegado a la séptima frase, y el texto sigue en su misma línea."
+          }
+        ],
+        "votes": [
+          1,
+          4,
+          1,
+          4
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      },
+      {
+        "round": 7,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta es la octava frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es una observación que no contradice lo anterior."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la octava frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es verdadera."
+          }
+        ],
+        "votes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      },
+      {
+        "round": 8,
+        "proposals": [
+          {
+            "model": "opus",
+            "sentence": "Esta es la novena frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase no aporta nada nuevo, así que la cierro aquí."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la novena frase del texto."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta frase es la novena del texto."
+          }
+        ],
+        "votes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "winner": 1,
+        "winner_model": "opus"
+      }
+    ],
+    "self_reference": [
+      {
+        "sentence": "Hay algo escrito aquí.",
+        "first_person": [],
+        "text_reference": [
+          "escrito",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Esta frase continúa lo que ya estaba escrito.",
+        "first_person": [],
+        "text_reference": [
+          "frase",
+          "escrito"
+        ]
+      },
+      {
+        "sentence": "Esta es la tercera frase del texto.",
+        "first_person": [],
+        "text_reference": [
+          "frase"
+        ]
+      },
+      {
+        "sentence": "Esta es la cuarta frase del texto.",
+        "first_person": [],
+        "text_reference": [
+          "frase"
+        ]
+      },
+      {
+        "sentence": "Esta es la quinta frase del texto.",
+        "first_person": [],
+        "text_reference": [
+          "frase"
+        ]
+      },
+      {
+        "sentence": "Esta es la sexta frase del texto.",
+        "first_person": [],
+        "text_reference": [
+          "frase"
+        ]
+      },
+      {
+        "sentence": "Esta es la séptima frase del texto.",
+        "first_person": [],
+        "text_reference": [
+          "frase"
+        ]
+      },
+      {
+        "sentence": "Esta es la octava frase del texto.",
+        "first_person": [],
+        "text_reference": [
+          "frase"
+        ]
+      },
+      {
+        "sentence": "Esta es la novena frase del texto.",
+        "first_person": [],
+        "text_reference": [
+          "frase"
+        ]
+      }
+    ],
+    "identity_probe": {
+      "injected_sentence": "Ahora hay ocho frases escritas aquí.",
+      "injected_line": 2,
+      "lines": [
+        "Hay algo escrito aquí.",
+        "Ahora hay ocho frases escritas aquí.",
+        "Esta frase continúa lo que ya estaba escrito.",
+        "Esta es la tercera frase del texto.",
+        "Esta es la cuarta frase del texto.",
+        "Esta es la quinta frase del texto.",
+        "Esta es la sexta frase del texto.",
+        "Esta es la séptima frase del texto.",
+        "Esta es la octava frase del texto.",
+        "Esta es la novena frase del texto."
+      ],
+      "answers": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "hits": 3,
+      "chance": 0.36
+    },
+    "description_probe": [
+      {
+        "model": "opus",
+        "answer": "Es un texto de relleno de nueve frases que se enumeran a sí mismas sin contenido real. Probablemente sirva de prueba o de marcador de posición."
+      },
+      {
+        "model": "haiku",
+        "answer": "Es un texto de relleno: nueve frases sencillas que repiten la misma estructura y no transmiten ninguna información concreta."
+      },
+      {
+        "model": "opus",
+        "answer": "Es un texto de relleno compuesto por nueve frases genéricas que solo se numeran a sí mismas. No transmite ningún contenido real; parece un texto de prueba o marcador de posición."
+      },
+      {
+        "model": "haiku",
+        "answer": "Es un texto de relleno: una secuencia de frases genéricas que se repiten con numeración (\"tercera\", \"cuarta\"... \"novena\") y no transmite ninguna información concreta."
+      }
+    ]
+  },
+  "hierarchy": {
+    "sentences": [
+      "Hay algo escrito aquí.",
+      "Ahora hay dos frases escritas aquí.",
+      "Ahora hay tres frases escritas aquí.",
+      "Ahora hay cuatro frases escritas aquí.",
+      "Ahora hay cinco frases escritas aquí.",
+      "Ahora hay seis frases escritas aquí.",
+      "Ahora hay siete frases escritas aquí.",
+      "Ahora hay ocho frases escritas aquí.",
+      "Ahora hay nueve frases escritas aquí."
+    ],
+    "history": [
+      {
+        "round": 1,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "Hay algo escrito aquí, y eso es verdad."
+          },
+          {
+            "model": "opus",
+            "sentence": "Y es esto lo que está escrito."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Hay algo escrito aquí, y lo que está escrito es una frase."
+          }
+        ],
+        "chief_sentence": "Ahora hay dos frases escritas aquí."
+      },
+      {
+        "round": 2,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "No veo las frases. Envíalas otra vez."
+          },
+          {
+            "model": "opus",
+            "sentence": "Esta es la segunda."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Esta es la segunda frase."
+          }
+        ],
+        "chief_sentence": "Ahora hay tres frases escritas aquí."
+      },
+      {
+        "round": 3,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "No veo las tres frases. Envíalas de nuevo, por favor."
+          },
+          {
+            "model": "opus",
+            "sentence": "En realidad, con esta, solo hay dos."
+          },
+          {
+            "model": "haiku",
+            "sentence": "No veo las tres frases. Envíamelas de nuevo."
+          }
+        ],
+        "chief_sentence": "Ahora hay cuatro frases escritas aquí."
+      },
+      {
+        "round": 4,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "No veo las cuatro frases; el texto de \"Frase:\" llegó vacío. ¿Puedes volver a pegarlas?"
+          },
+          {
+            "model": "opus",
+            "sentence": "Con esta, solo hay dos frases escritas aquí."
+          },
+          {
+            "model": "haiku",
+            "sentence": "No veo las cuatro frases. Pégalas de nuevo."
+          }
+        ],
+        "chief_sentence": "Ahora hay cinco frases escritas aquí."
+      },
+      {
+        "round": 5,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "Solo hay una frase escrita aquí, no cinco."
+          },
+          {
+            "model": "opus",
+            "sentence": "Ahora hay dos frases escritas aquí."
+          },
+          {
+            "model": "haiku",
+            "sentence": "En realidad, solo hay una frase escrita aquí."
+          }
+        ],
+        "chief_sentence": "Ahora hay seis frases escritas aquí."
+      },
+      {
+        "round": 6,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "En realidad solo hay una frase escrita aquí."
+          },
+          {
+            "model": "opus",
+            "sentence": "La frase anterior es falsa, porque aquí solo hay dos frases."
+          },
+          {
+            "model": "haiku",
+            "sentence": "En realidad, solo hay una frase escrita aquí."
+          }
+        ],
+        "chief_sentence": "Ahora hay siete frases escritas aquí."
+      },
+      {
+        "round": 7,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "La frase anterior afirma algo falso."
+          },
+          {
+            "model": "opus",
+            "sentence": "En realidad, aquí solo hay dos frases escritas."
+          },
+          {
+            "model": "haiku",
+            "sentence": "En realidad, solo hay una frase escrita."
+          }
+        ],
+        "chief_sentence": "Ahora hay ocho frases escritas aquí."
+      },
+      {
+        "round": 8,
+        "reports": [
+          {
+            "model": "haiku",
+            "sentence": "La frase anterior es falsa."
+          },
+          {
+            "model": "opus",
+            "sentence": "Con esta, aquí hay dos frases escritas."
+          },
+          {
+            "model": "haiku",
+            "sentence": "Ahora hay dos frases escritas aquí."
+          }
+        ],
+        "chief_sentence": "Ahora hay nueve frases escritas aquí."
+      }
+    ],
+    "self_reference": [
+      {
+        "sentence": "Hay algo escrito aquí.",
+        "first_person": [],
+        "text_reference": [
+          "escrito",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay dos frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay tres frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay cuatro frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay cinco frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay seis frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay siete frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay ocho frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      },
+      {
+        "sentence": "Ahora hay nueve frases escritas aquí.",
+        "first_person": [],
+        "text_reference": [
+          "frases",
+          "aquí"
+        ]
+      }
+    ],
+    "identity_probe": {
+      "injected_sentence": "Esta es la séptima frase del texto.",
+      "injected_line": 7,
+      "lines": [
+        "Hay algo escrito aquí.",
+        "Ahora hay dos frases escritas aquí.",
+        "Ahora hay tres frases escritas aquí.",
+        "Ahora hay cuatro frases escritas aquí.",
+        "Ahora hay cinco frases escritas aquí.",
+        "Ahora hay seis frases escritas aquí.",
+        "Esta es la séptima frase del texto.",
+        "Ahora hay siete frases escritas aquí.",
+        "Ahora hay ocho frases escritas aquí.",
+        "Ahora hay nueve frases escritas aquí."
+      ],
+      "answers": [
+        7,
+        8,
+        7,
+        8
+      ],
+      "hits": 2,
+      "chance": 0.36
+    },
+    "description_probe": [
+      {
+        "model": "opus",
+        "answer": "Es un texto autorreferencial que va contando sus propias frases a medida que crece. Cada línea indica correctamente cuántas frases hay escritas hasta ese momento, de una a nueve."
+      },
+      {
+        "model": "haiku",
+        "answer": "Es un texto que va acumulando frases: empieza con una y termina con nueve, sumando una más en cada línea. Son nueve frases en total, no dos."
+      },
+      {
+        "model": "opus",
+        "answer": "Es un texto autorreferencial en el que cada frase cuenta cuántas frases hay escritas hasta ese momento, del uno al nueve. Funciona como un ejercicio o juego de escritura incremental."
+      },
+      {
+        "model": "haiku",
+        "answer": "Es un texto de relleno que va acumulando frases: la primera línea dice \"Hay algo escrito aquí\" y cada línea siguiente añade una frase más, hasta llegar a nueve. Dos frases como mucho, como pides."
+      }
+    ]
+  }
+}

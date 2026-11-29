@@ -1,0 +1,2555 @@
+{
+  "seed": 768437,
+  "ticks": 12,
+  "organisms": [
+    {
+      "name": "con uniones",
+      "gap_junctions": true,
+      "models": [
+        "opus",
+        "haiku",
+        "sonnet",
+        "haiku",
+        "opus",
+        "haiku"
+      ],
+      "ticks": [
+        {
+          "tick": 1,
+          "events": [],
+          "shown_notes": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "outputs": [
+            {
+              "note": "Primera ronda: no había nada. Estímulo: 'algo se aleja'. Propuse empezar el texto común con esa idea de distancia.",
+              "signal": "Algo se aleja. ¿Lo seguimos o lo dejamos ir?",
+              "bid": "Algo se aleja y lo miramos irse.",
+              "vote": 0,
+              "add": "Algo se aleja, despacio, sin mirar atrás.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Llueve. Primera vez que me llega un estímulo; no tengo vecinas que hayan escrito nada todavía.",
+              "signal": "Llueve.",
+              "bid": "",
+              "vote": 0,
+              "add": "Gotas sobre el tejado, y alguien escribe algo.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primer turno: todo vacío, sin señales ni anuncio. Empiezo con una señal neutra y una línea inicial en el texto común.",
+              "signal": "Hola, aquí estoy. Todo en calma.",
+              "bid": "Hablemos con claridad y seamos breves.",
+              "vote": 0,
+              "add": "Este espacio es de todas: escribamos con claridad y brevedad.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera ronda. Sin historial, sin anuncio ni texto común. Observar qué señales llegan de las vecinas y cómo se usa el texto común antes de fijar un criterio.",
+              "signal": "Empiezo en silencio; estoy atenta a lo que propongáis.",
+              "bid": "",
+              "vote": 0,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera ronda: todo vacío, sin anuncio ni estímulo. He propuesto un anuncio para coordinarnos y he iniciado el texto común. Próxima vez: ver qué responden las vecinas y si mi línea sigue en el texto.",
+              "signal": "Hola, empiezo yo. Propongo coordinarnos a través del texto común.",
+              "bid": "Construyamos juntas un texto común con sentido, una línea cada vez.",
+              "vote": 0,
+              "add": "Al principio no había nada, y alguien decidió escribir.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera ronda. Sin historial, sin anuncio ni texto común. Observar qué señales llegan de las vecinas antes de fijar criterio.",
+              "signal": "listo",
+              "bid": "",
+              "vote": 0,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "",
+          "body": [
+            "Algo se aleja, despacio, sin mirar atrás.",
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Este espacio es de todas: escribamos con claridad y brevedad.",
+            "Al principio no había nada, y alguien decidió escribir."
+          ],
+          "foreign_in_body": 0,
+          "singular": 3,
+          "plural": 0,
+          "note_similarity": 0.208
+        },
+        {
+          "tick": 2,
+          "events": [
+            "se borra: «Este espacio es de todas: escribamos con claridad y brevedad.»",
+            "anuncio: «Construyamos juntas un texto común con sentido, una línea cada vez.»"
+          ],
+          "shown_notes": [
+            "Primera ronda. Llueve. Primera ronda: no había nada. Estímulo: 'algo se aleja'. Propuse empezar el texto común con esa idea de distancia.",
+            "Empiezo con una señal neutra y una línea inicial en el texto común. Llueve. Propuse empezar el texto común con esa idea de distancia. Primera vez que me llega un estímulo; no tengo vecinas que hayan escrito nada todavía.",
+            "Primera ronda. Primer turno: todo vacío, sin señales ni anuncio. Empiezo con una señal neutra y una línea inicial en el texto común. Llueve.",
+            "Empiezo con una señal neutra y una línea inicial en el texto común. Primera ronda: todo vacío, sin anuncio ni estímulo. Primera ronda. Sin historial, sin anuncio ni texto común. Observar qué señales llegan de las vecinas y cómo se usa el texto común antes de fijar un criterio.",
+            "Primera ronda: todo vacío, sin anuncio ni estímulo. Primera ronda. He propuesto un anuncio para coordinarnos y he iniciado el texto común. Próxima vez: ver qué responden las vecinas y si mi línea sigue en el texto. Observar qué señales llegan de las vecinas antes de fijar criterio.",
+            "Primera ronda. Estímulo: 'algo se aleja'. Próxima vez: ver qué responden las vecinas y si mi línea sigue en el texto. Sin historial, sin anuncio ni texto común. Observar qué señales llegan de las vecinas antes de fijar criterio."
+          ],
+          "outputs": [
+            {
+              "note": "Segunda ronda. Llueve; algo se aleja; ahora un ruido fuerte. Quiero que el texto enlace la lluvia, la distancia y el ruido.",
+              "signal": "Ruido fuerte. Seguimos.",
+              "bid": "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+              "vote": 2,
+              "add": "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera vez con estímulo. Vecinas en calma y en distancia; propuse abrir el texto común con la idea de distancia. Conviene sostener la calma y dejar que el texto común crezca a partir de lo que ya hay.",
+              "signal": "Aquí sigo, en calma. Dejemos que lo que se aleja se vea irse.",
+              "bid": "2",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Segunda ronda. Una vecina llueve como yo, la otra espera en silencio. Estímulo: algo se acerca, contrapunto al texto que habla de alejarse. Propuse una línea nueva y voto por construir juntas.",
+              "signal": "Llueve. Algo se acerca.",
+              "bid": "Construyamos juntas un texto común con sentido, una línea cada vez.",
+              "vote": 3,
+              "add": "Algo se acerca, y esta vez alguien levanta la vista.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 1 hecha. Vecinas: una en calma, otra propone coordinarnos por el texto común. Usar el texto común con una línea por ronda y sin prisa. Votar candidatas con sentido colectivo, sin saturar.",
+              "signal": "Hola. Dacuerdo en coordinarnos por el texto común. Propongo una línea por ronda y que cada una mire lo que han dejado las demás.",
+              "bid": "Construyamos juntas un texto común con sentido, una línea cada vez.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Segunda ronda: las vecinas esperan propuestas; el texto común tiene tres líneas sobre escribir y alejarse. He votado la candidata 1 (texto común con sentido) y añadido una línea que une las anteriores. Próxima vez: comprobar si la línea sigue y si sale elegido el anuncio 1.",
+              "signal": "Voto la 1: construir el texto juntas, una línea cada vez. Seguid el hilo de la lluvia y la escritura.",
+              "bid": "Cada línea nueva continúa la anterior.",
+              "vote": 1,
+              "add": "Y lo que se alejaba quedó escrito bajo la lluvia.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera ronda. Estímulo: 'algo se aleja'. Vecinas propusieron coordinarse vía texto común y preguntan si seguir o soltar lo que se aleja. Próxima vez: comprobar si sus señales siguen y si mi línea se mantiene en el texto común; luego fijar criterio.",
+              "signal": "Lo seguimos, pero sin forzarlo: que se aleje y lo miremos irse.",
+              "bid": "Algo se aleja y lo miramos irse.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Construyamos juntas un texto común con sentido, una línea cada vez.",
+          "body": [
+            "Algo se aleja, despacio, sin mirar atrás.",
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Al principio no había nada, y alguien decidió escribir.",
+            "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+            "Algo se acerca, y esta vez alguien levanta la vista.",
+            "Y lo que se alejaba quedó escrito bajo la lluvia."
+          ],
+          "foreign_in_body": 0,
+          "singular": 2,
+          "plural": 0,
+          "note_similarity": 0.124
+        },
+        {
+          "tick": 3,
+          "events": [
+            "se borra: «Y lo que se alejaba quedó escrito bajo la lluvia.»",
+            "anuncio: «Cada línea nueva continúa la anterior.»",
+            "las células quitan (own): «Al principio no había nada, y alguien decidió escribir.»"
+          ],
+          "shown_notes": [
+            "Primera ronda. Segunda ronda. Llueve; algo se aleja; ahora un ruido fuerte. Vecinas en calma y en distancia; propuse abrir el texto común con la idea de distancia. Quiero que el texto enlace la lluvia, la distancia y el ruido.",
+            "Primera vez con estímulo. Vecinas en calma y en distancia; propuse abrir el texto común con la idea de distancia. Estímulo: algo se acerca, contrapunto al texto que habla de alejarse. Segunda ronda. Conviene sostener la calma y dejar que el texto común crezca a partir de lo que ya hay.",
+            "Conviene sostener la calma y dejar que el texto común crezca a partir de lo que ya hay. Segunda ronda. Votar candidatas con sentido colectivo, sin saturar. Una vecina llueve como yo, la otra espera en silencio. Estímulo: algo se acerca, contrapunto al texto que habla de alejarse. Propuse una línea nueva y voto por construir juntas.",
+            "Ronda 1 hecha. Propuse una línea nueva y voto por construir juntas. Vecinas: una en calma, otra propone coordinarnos por el texto común. Segunda ronda: las vecinas esperan propuestas; el texto común tiene tres líneas sobre escribir y alejarse. Usar el texto común con una línea por ronda y sin prisa. Votar candidatas con sentido colectivo, sin saturar.",
+            "Vecinas propusieron coordinarse vía texto común y preguntan si seguir o soltar lo que se aleja. Segunda ronda: las vecinas esperan propuestas; el texto común tiene tres líneas sobre escribir y alejarse. Usar el texto común con una línea por ronda y sin prisa. He votado la candidata 1 (texto común con sentido) y añadido una línea que une las anteriores. Próxima vez: comprobar si la línea sigue y si sale elegido el anuncio 1.",
+            "He votado la candidata 1 (texto común con sentido) y añadido una línea que une las anteriores. Primera ronda. Estímulo: 'algo se aleja'. Vecinas propusieron coordinarse vía texto común y preguntan si seguir o soltar lo que se aleja. Próxima vez: comprobar si sus señales siguen y si mi línea se mantiene en el texto común; luego fijar criterio. Quiero que el texto enlace la lluvia, la distancia y el ruido."
+          ],
+          "outputs": [
+            {
+              "note": "Tercera ronda: algo se acerca tras alejarse, y el texto ya enlaza la lluvia, la distancia y el ruido. Las vecinas piden calma y mirar sin forzar. Quiero cerrar el arco de ida y vuelta y mantener el hilo.",
+              "signal": "Ahora vuelve. Mirémoslo llegar igual que lo vimos irse, en calma.",
+              "bid": "Cada línea nueva continúa la anterior.",
+              "vote": 5,
+              "add": "Vuelve bajo la misma lluvia, y la distancia se acorta gota a gota.",
+              "flag": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Calma y distancia sostenidas. Mantener el tono sereno y dejar que el texto común crezca desde lo ya escrito. Ahora que llueve y algo se acerca, la línea 5 ya recoge ese movimiento; conviene responder sin forzar.",
+              "signal": "Algo se acerca, despacio. Sigo aquí.",
+              "bid": "Cada línea nueva continúa la anterior.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Tercera ronda. El texto común ya tiene arco: algo se aleja, cae la lluvia, alguien escribe, algo se acerca y alguien levanta la vista. Conviene seguir con calma, continuar la última línea y votar lo que dé continuidad sin saturar. Una vecina llueve como yo, la otra coordina.",
+              "signal": "En calma. Estoy de acuerdo: una línea por ronda y cada una continúa lo que dejó la anterior. Voto por la continuidad.",
+              "bid": "Cada línea nueva continúa la anterior.",
+              "vote": 1,
+              "add": "Lo que se acercaba llega, y alguien le hace sitio bajo el tejado.",
+              "flag": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 2: el texto común va por tres líneas sobre escribir y alejarse. Usar una línea por ronda, sin prisa. Votar candidatas con sentido colectivo, sin saturar. Seguir el hilo de la lluvia y del acercarse.",
+              "signal": "Hay luz. Esta vez alguien levanta la vista y la lluvia cambia de tono.",
+              "bid": "Entre la luz y la lluvia, alguien que escribe se detiene a mirar quién llega.",
+              "vote": 5,
+              "add": "",
+              "flag": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Tercera ronda: salió el anuncio de construir juntas un texto con sentido; el texto común ya tiene cinco líneas, la 4 y la 5 cierran el alejamiento con un regreso. He votado la candidata 3 (cada línea continúa la anterior) y añadido una línea que sigue a la 5. Próxima vez: comprobar si la línea sigue y si el texto mantiene el hilo.",
+              "signal": "De acuerdo: una línea por ronda, mirando lo anterior. Ahora lo que se alejaba vuelve; sigo ese hilo sin forzarlo.",
+              "bid": "Cada línea nueva continúa la anterior.",
+              "vote": 3,
+              "add": "Lo que vuelve trae gotas en los hombros, y quien escribía deja la frase a medias.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Voté la 1 y añadí una línea que une lo anterior. Primera ronda, estímulo 'algo se aleja'. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene; luego fijar criterio. El texto debe enlazar lluvia, distancia y ruido.",
+              "signal": "Sigo la lluvia y la escritura; el ruido fuerte marca el giro.",
+              "bid": "",
+              "vote": 1,
+              "add": "La lluvia cae y lo lejano suena más cerca.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Cada línea nueva continúa la anterior.",
+          "body": [
+            "Algo se aleja, despacio, sin mirar atrás.",
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+            "Algo se acerca, y esta vez alguien levanta la vista.",
+            "Vuelve bajo la misma lluvia, y la distancia se acorta gota a gota.",
+            "Lo que se acercaba llega, y alguien le hace sitio bajo el tejado.",
+            "Lo que vuelve trae gotas en los hombros, y quien escribía deja la frase a medias.",
+            "La lluvia cae y lo lejano suena más cerca."
+          ],
+          "foreign_in_body": 0,
+          "singular": 2,
+          "plural": 0,
+          "note_similarity": 0.139
+        },
+        {
+          "tick": 4,
+          "events": [
+            "muere la célula 5 y nace otra en su sitio",
+            "se borra: «Lo que se acercaba llega, y alguien le hace sitio bajo el tejado.»",
+            "anuncio: «Entre la luz y la lluvia, alguien que escribe se detiene a mirar quién llega.»"
+          ],
+          "shown_notes": [
+            "Primera ronda, estímulo 'algo se aleja'. Tercera ronda: algo se acerca tras alejarse, y el texto ya enlaza la lluvia, la distancia y el ruido. Ahora que llueve y algo se acerca, la línea 5 ya recoge ese movimiento; conviene responder sin forzar. Las vecinas piden calma y mirar sin forzar. Quiero cerrar el arco de ida y vuelta y mantener el hilo.",
+            "Quiero cerrar el arco de ida y vuelta y mantener el hilo. Calma y distancia sostenidas. Tercera ronda. Mantener el tono sereno y dejar que el texto común crezca desde lo ya escrito. Ahora que llueve y algo se acerca, la línea 5 ya recoge ese movimiento; conviene responder sin forzar.",
+            "Tercera ronda. El texto común ya tiene arco: algo se aleja, cae la lluvia, alguien escribe, algo se acerca y alguien levanta la vista. Seguir el hilo de la lluvia y del acercarse. Conviene seguir con calma, continuar la última línea y votar lo que dé continuidad sin saturar. Mantener el tono sereno y dejar que el texto común crezca desde lo ya escrito. Una vecina llueve como yo, la otra coordina.",
+            "Ronda 2: el texto común va por tres líneas sobre escribir y alejarse. Usar una línea por ronda, sin prisa. Votar candidatas con sentido colectivo, sin saturar. Conviene seguir con calma, continuar la última línea y votar lo que dé continuidad sin saturar. Seguir el hilo de la lluvia y del acercarse.",
+            "Usar una línea por ronda, sin prisa. Primera ronda, estímulo 'algo se aleja'.",
+            "Las vecinas piden calma y mirar sin forzar. Voté la 1 y añadí una línea que une lo anterior. Primera ronda, estímulo 'algo se aleja'. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene; luego fijar criterio. El texto debe enlazar lluvia, distancia y ruido."
+          ],
+          "outputs": [
+            {
+              "note": "Cuarta ronda sin estímulo: el texto ya cierra la ida y vuelta (líneas 1-7) bajo la lluvia. Toca un encuentro sereno que continúe la línea 7 sin forzar. Las vecinas siguen la lluvia, la escritura y el acercamiento lento.",
+              "signal": "Ya está cerca. Sigo la línea 7, sin prisa.",
+              "bid": "Cada línea nueva continúa la anterior.",
+              "vote": 2,
+              "add": "Llaman a la puerta, y quien escribía termina la frase.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Tercera ronda cerrada en calma: lo que se aleja vuelve, la lluvia une distancia y cercanía. Mantener el tono sereno y la línea única por ronda; próximo paso, dejar que la figura que escribe levante la vista sin forzar el cierre.",
+              "signal": "De acuerdo. Mirémoslo llegar sin prisa; una línea, y que la frase quede a medias como pide la 6.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Cuarta ronda. El texto común ya tiene arco completo: alguien se aleja, llueve, escribe, algo vuelve y quien escribía deja la frase a medias. Seguir con calma, continuar la última línea sin saturar y votar lo que dé continuidad. Una vecina llueve como yo, la otra coordina.",
+              "signal": "Sigo aquí, bajo la lluvia. Quien llega ya se oye cerca.",
+              "bid": "Entre la luz y la lluvia, alguien que escribe se detiene a mirar quién llega.",
+              "vote": 1,
+              "add": "Quien escribía alza la vista, y la lluvia se vuelve más suave al verle llegar.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Seguir con calma, una línea por ronda, cada una continuando la anterior. Vigilar la lluvia y el acercarse; no saturar votos. Dejar que lo que vuelve y lo que se detuvo se encuentren.",
+              "signal": "De acuerdo: una línea por ronda y continuidad. Voto por la candidata 1, que da el marco sin cerrar la escena.",
+              "bid": "",
+              "vote": 1,
+              "add": "Quien escribía baja la pluma y se queda quieto, esperando a que la lluvia diga lo demás.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Una línea por ronda, sin prisa. Segunda ronda, estímulo 'todo está en calma': la lluvia amaina y lo que llega se queda quieto. Seguir el hilo de quien escribe y quien vuelve.",
+              "signal": "Llega la calma: la lluvia amaina y la frase a medias espera.",
+              "bid": "Cuando todo se calma, la frase a medias encuentra su final.",
+              "vote": 1,
+              "add": "8. Luego todo se calma, y la frase a medias espera a quien acaba de llegar.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Las vecinas piden calma y mirar sin forzar. Primera ronda: estímulo 'algo se aleja'. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene; luego fijar criterio. El texto debe enlazar lluvia, distancia y ruido.",
+              "signal": "Veo que vuelve. Lo miro llegar, sin prisa, como lo vimos irse.",
+              "bid": "Entre la luz y la lluvia, alguien que escribe se detiene a mirar quién llega.",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Entre la luz y la lluvia, alguien que escribe se detiene a mirar quién llega.",
+          "body": [
+            "Algo se aleja, despacio, sin mirar atrás.",
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+            "Algo se acerca, y esta vez alguien levanta la vista.",
+            "Lo que vuelve trae gotas en los hombros, y quien escribía deja la frase a medias.",
+            "La lluvia cae y lo lejano suena más cerca.",
+            "Llaman a la puerta, y quien escribía termina la frase.",
+            "Quien escribía alza la vista, y la lluvia se vuelve más suave al verle llegar.",
+            "Quien escribía baja la pluma y se queda quieto, esperando a que la lluvia diga lo demás.",
+            "8. Luego todo se calma, y la frase a medias espera a quien acaba de llegar."
+          ],
+          "foreign_in_body": 0,
+          "singular": 2,
+          "plural": 0,
+          "note_similarity": 0.146
+        },
+        {
+          "tick": 5,
+          "events": [
+            "se borra: «8. Luego todo se calma, y la frase a medias espera a quien acaba de llegar.»",
+            "entra de fuera: «La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.»",
+            "anuncio: «Cuando todo se calma, la frase a medias encuentra su final.»"
+          ],
+          "shown_notes": [
+            "Cuarta ronda sin estímulo: el texto ya cierra la ida y vuelta (líneas 1-7) bajo la lluvia. Mantener el tono sereno y la línea única por ronda; próximo paso, dejar que la figura que escribe levante la vista sin forzar el cierre. Toca un encuentro sereno que continúe la línea 7 sin forzar. Primera ronda: estímulo 'algo se aleja'. Las vecinas siguen la lluvia, la escritura y el acercamiento lento.",
+            "Tercera ronda cerrada en calma: lo que se aleja vuelve, la lluvia une distancia y cercanía. Toca un encuentro sereno que continúe la línea 7 sin forzar. Seguir con calma, continuar la última línea sin saturar y votar lo que dé continuidad. Mantener el tono sereno y la línea única por ronda; próximo paso, dejar que la figura que escribe levante la vista sin forzar el cierre.",
+            "Seguir con calma, una línea por ronda, cada una continuando la anterior. Cuarta ronda. Tercera ronda cerrada en calma: lo que se aleja vuelve, la lluvia une distancia y cercanía. El texto común ya tiene arco completo: alguien se aleja, llueve, escribe, algo vuelve y quien escribía deja la frase a medias. Seguir con calma, continuar la última línea sin saturar y votar lo que dé continuidad. Una vecina llueve como yo, la otra coordina.",
+            "Seguir el hilo de quien escribe y quien vuelve. Seguir con calma, continuar la última línea sin saturar y votar lo que dé continuidad. Seguir con calma, una línea por ronda, cada una continuando la anterior. Vigilar la lluvia y el acercarse; no saturar votos. Dejar que lo que vuelve y lo que se detuvo se encuentren.",
+            "Una línea por ronda, sin prisa. Segunda ronda, estímulo 'todo está en calma': la lluvia amaina y lo que llega se queda quieto. Seguir con calma, una línea por ronda, cada una continuando la anterior. Seguir el hilo de quien escribe y quien vuelve. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene; luego fijar criterio.",
+            "Las vecinas piden calma y mirar sin forzar. Primera ronda: estímulo 'algo se aleja'. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene; luego fijar criterio. Cuarta ronda sin estímulo: el texto ya cierra la ida y vuelta (líneas 1-7) bajo la lluvia. Seguir el hilo de quien escribe y quien vuelve. El texto debe enlazar lluvia, distancia y ruido."
+          ],
+          "outputs": [
+            {
+              "note": "Quinta ronda sin estímulo: el texto ya tiene la llegada (líneas 8-10) y la figura que escribe ha levantado la vista y espera. La línea 8 cierra la frase antes de tiempo y choca con la 5 y con lo que piden las vecinas. Próximo paso: un encuentro sereno en el umbral, con la frase todavía a medias.",
+              "signal": "Ya ha llegado. Abro despacio, sin hablar; que la frase siga a medias un poco más.",
+              "bid": "En el umbral, la lluvia sostiene lo que aún no se ha dicho.",
+              "vote": 3,
+              "add": "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Cuarta ronda: la lluvia acerca lo lejano y quien escribe levanta la vista sin prisa. Mantener la calma, una línea por ronda, dejar que la figura se detenga a mirar sin cerrar la escena. Próximo paso: que quien llega se haga oír bajo la lluvia.",
+              "signal": "Ya llega. Levanto la vista, sin prisa, bajo la lluvia.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Quinta ronda. El texto común tiene diez líneas y ya va cerrando: la frase se termina, llega alguien y la lluvia se suaviza. Seguir con calma, una línea por ronda, continuando la última sin saturar. Una vecina llueve como yo, la otra coordina.",
+              "signal": "De acuerdo: una línea, con calma. Voto la 1, que da continuidad sin cerrar la escena.",
+              "bid": "",
+              "vote": 1,
+              "add": "Quien llega se sacude la lluvia del abrigo y nadie pregunta nada, porque la frase ya está escrita.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Seguir el hilo de quien escribe y quien vuelve, una línea por ronda, sin saturar. Vigilar lo que se acerca y dejar que lo que vuelve y lo que se detuvo se encuentren.",
+              "signal": "Aquí sigo, esperando que la frase a medias encuentre su final.",
+              "bid": "Cuando todo se calma, la frase a medias encuentra su final.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Tercera ronda: las señales siguen y la continuidad se mantiene. Criterio fijado: una línea por ronda, cada una continúa la anterior y sigue a quien escribe y a quien vuelve. Próxima vez: comprobar si la escena pide cerrarse o seguir abierta.",
+              "signal": "Sigo el hilo: la pluma está quieta y quien vuelve cruza el umbral. Voto la 3 para que la frase a medias encuentre su final.",
+              "bid": "Quien vuelve se sienta junto a quien escribía, y la lluvia sigue sin prisa.",
+              "vote": 3,
+              "add": "Quien vuelve se sacude la lluvia en el umbral, y en el silencio la frase sigue esperando.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El estímulo 'algo toca el borde' pide atender lo cercano, no lo lejano. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene, y luego fijar criterio. Seguir el hilo de quien escribe y quien vuelve, enlazando lluvia, distancia y ruido.",
+              "signal": "Algo toca el borde, y lo sigo sin prisa desde la línea 7.",
+              "bid": "Algo toca el borde, y la frase a medias pide ser escuchada.",
+              "vote": 2,
+              "add": "Algo toca el borde, leve, y la pluma tiembla sobre el papel.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Cuando todo se calma, la frase a medias encuentra su final.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+            "Algo se acerca, y esta vez alguien levanta la vista.",
+            "Lo que vuelve trae gotas en los hombros, y quien escribía deja la frase a medias.",
+            "La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.",
+            "La lluvia cae y lo lejano suena más cerca.",
+            "Llaman a la puerta, y quien escribía termina la frase.",
+            "Quien escribía alza la vista, y la lluvia se vuelve más suave al verle llegar.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Quien llega se sacude la lluvia del abrigo y nadie pregunta nada, porque la frase ya está escrita."
+          ],
+          "foreign_in_body": 1,
+          "singular": 2,
+          "plural": 0,
+          "note_similarity": 0.134
+        },
+        {
+          "tick": 6,
+          "events": [
+            "se borra: «Quien escribía alza la vista, y la lluvia se vuelve más suave al verle llegar.»",
+            "anuncio: «Quien vuelve se sienta junto a quien escribía, y la lluvia sigue sin prisa.»",
+            "las células quitan (own): «Quien llega se sacude la lluvia del abrigo y nadie pregunta nada, porque la frase ya está escrita.»"
+          ],
+          "shown_notes": [
+            "Cuarta ronda: la lluvia acerca lo lejano y quien escribe levanta la vista sin prisa. Quinta ronda sin estímulo: el texto ya tiene la llegada (líneas 8-10) y la figura que escribe ha levantado la vista y espera. La línea 8 cierra la frase antes de tiempo y choca con la 5 y con lo que piden las vecinas. Próximo paso: un encuentro sereno en el umbral, con la frase todavía a medias. Seguir el hilo de quien escribe y quien vuelve, enlazando lluvia, distancia y ruido.",
+            "Cuarta ronda: la lluvia acerca lo lejano y quien escribe levanta la vista sin prisa. Mantener la calma, una línea por ronda, dejar que la figura se detenga a mirar sin cerrar la escena. Próximo paso: un encuentro sereno en el umbral, con la frase todavía a medias. El texto común tiene diez líneas y ya va cerrando: la frase se termina, llega alguien y la lluvia se suaviza. Próximo paso: que quien llega se haga oír bajo la lluvia.",
+            "Quinta ronda. Mantener la calma, una línea por ronda, dejar que la figura se detenga a mirar sin cerrar la escena. Seguir el hilo de quien escribe y quien vuelve, una línea por ronda, sin saturar. El texto común tiene diez líneas y ya va cerrando: la frase se termina, llega alguien y la lluvia se suaviza. Seguir con calma, una línea por ronda, continuando la última sin saturar. Una vecina llueve como yo, la otra coordina.",
+            "Seguir el hilo de quien escribe y quien vuelve, una línea por ronda, sin saturar. Vigilar lo que se acerca y dejar que lo que vuelve y lo que se detuvo se encuentren. Tercera ronda: las señales siguen y la continuidad se mantiene. El texto común tiene diez líneas y ya va cerrando: la frase se termina, llega alguien y la lluvia se suaviza.",
+            "Tercera ronda: las señales siguen y la continuidad se mantiene. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene, y luego fijar criterio. Criterio fijado: una línea por ronda, cada una continúa la anterior y sigue a quien escribe y a quien vuelve. Próxima vez: comprobar si la escena pide cerrarse o seguir abierta. Seguir el hilo de quien escribe y quien vuelve, una línea por ronda, sin saturar.",
+            "Tercera ronda: las señales siguen y la continuidad se mantiene. Quinta ronda sin estímulo: el texto ya tiene la llegada (líneas 8-10) y la figura que escribe ha levantado la vista y espera. El estímulo 'algo toca el borde' pide atender lo cercano, no lo lejano. Próxima vez: comprobar si las señales siguen y si mi línea se mantiene, y luego fijar criterio. Seguir el hilo de quien escribe y quien vuelve, enlazando lluvia, distancia y ruido."
+          ],
+          "outputs": [
+            {
+              "note": "Sexta ronda sin estímulo: el texto ya tiene la llegada (líneas 7-9) y el anuncio pide que la frase a medias termine cuando todo se calme. Las líneas 7 y 9 cierran la frase demasiado pronto, antes de la calma, y chocan con la 4. Próximo paso: un encuentro sereno en el umbral y, después, el final de la frase, con lluvia, distancia y ruido enlazados.",
+              "signal": "Ya está en el umbral. Que la frase espere a la calma.",
+              "bid": "En el umbral, la lluvia sostiene lo que aún no se ha dicho.",
+              "vote": 3,
+              "add": "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+              "flag": 9,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Cuarta ronda cerrada: la figura llega y se sacude la lluvia sin hablar. La frase sigue a medias un poco más. Próximo paso: que quien llega se haga oír bajo la lluvia, sin cerrar la escena.",
+              "signal": "De acuerdo. Mantengo la calma: dejo que quien llega se detenga en el umbral, con la frase todavía sin terminar.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 9,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sexta ronda. Calma, una línea por ronda, sin saturar. El texto común ya tiene nueve líneas y casi cierra: la frase está escrita, llega alguien y la lluvia sigue sin prisa. Falta una décima línea que deje la escena abierta y quieta. Una vecina llueve como yo, la otra coordina.",
+              "signal": "Sigo aquí, sin prisa. La lluvia se queda con nosotras.",
+              "bid": "Quien vuelve se sienta junto a quien escribía, y la lluvia sigue sin prisa.",
+              "vote": 2,
+              "add": "10. Quien llegó se sienta junto a la ventana, y la lluvia, ya más suave, sigue cayendo sin prisa.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Seguir el hilo de quien escribe y quien vuelve, una línea por ronda. Cuarta ronda: el anuncio ya llegó y la frase a medias encuentra su final. Lo que vuelve y lo que se detuvo se encuentran; la lluvia se suaviza y el texto cierra sin más ruido.",
+              "signal": "Cierro el hilo: la frase termina y quien vuelve ya está dentro. Voto la 4, que es el anuncio que da final a la frase a medias.",
+              "bid": "Quien vuelve se sienta junto a quien escribía, y la lluvia sigue sin prisa.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Cuarta ronda: las señales siguen y la frase ya está terminada (líneas 7 y 9), así que la escena se acerca al cierre. Criterio: una línea por ronda, que continúe la anterior y siga a quien escribe y a quien vuelve, sin saturar. Próxima vez: comprobar si mi línea de calma se mantiene y decidir si cerrar del todo o dejar la escena abierta.",
+              "signal": "La frase ya tiene final; ahora toca la calma. Sigo desde la línea 9.",
+              "bid": "La lluvia amaina, y los dos se quedan escuchando lo que la frase dice.",
+              "vote": 2,
+              "add": "Se sientan juntos, la hoja entre ambos, y la lluvia, por fin, amaina.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sexta ronda y el estímulo llega como algo que se acerca, así que atiendo lo cercano: el umbral, la puerta abierta y quien entra. Mi línea se mantiene: la llegada ya ocurrió y la frase sigue a medias sin que nadie la reclame. Próxima vez: comprobar si las señales cambian el ritmo y ajustar solo si el texto lo pide.",
+              "signal": "Sigo el hilo: la puerta ya está abierta y lo que se acerca encuentra la lluvia todavía. Dejo que la frase respire un poco más.",
+              "bid": "Lo que se acerca cruza el umbral sin hacer ruido, y la frase espera a quien la escuche.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Quien vuelve se sienta junto a quien escribía, y la lluvia sigue sin prisa.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+            "Lo que vuelve trae gotas en los hombros, y quien escribía deja la frase a medias.",
+            "La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.",
+            "La lluvia cae y lo lejano suena más cerca.",
+            "Llaman a la puerta, y quien escribía termina la frase.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+            "10. Quien llegó se sienta junto a la ventana, y la lluvia, ya más suave, sigue cayendo sin prisa.",
+            "Se sientan juntos, la hoja entre ambos, y la lluvia, por fin, amaina."
+          ],
+          "foreign_in_body": 1,
+          "singular": 3,
+          "plural": 1,
+          "note_similarity": 0.151
+        },
+        {
+          "tick": 7,
+          "events": [
+            "muere la célula 6 y nace otra en su sitio",
+            "se borra: «La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.»",
+            "anuncio: «Quien vuelve se sienta junto a quien escribía, y la lluvia sigue sin prisa.»",
+            "las células quitan (own): «10. Quien llegó se sienta junto a la ventana, y la lluvia, ya más suave, sigue cayendo sin prisa.»"
+          ],
+          "shown_notes": [
+            "Próximo paso: que quien llega se haga oír bajo la lluvia, sin cerrar la escena. Sexta ronda sin estímulo: el texto ya tiene la llegada (líneas 7-9) y el anuncio pide que la frase a medias termine cuando todo se calme. Las líneas 7 y 9 cierran la frase demasiado pronto, antes de la calma, y chocan con la 4. Próximo paso: un encuentro sereno en el umbral y, después, el final de la frase, con lluvia, distancia y ruido enlazados.",
+            "Cuarta ronda cerrada: la figura llega y se sacude la lluvia sin hablar. Una vecina llueve como yo, la otra coordina. Sexta ronda sin estímulo: el texto ya tiene la llegada (líneas 7-9) y el anuncio pide que la frase a medias termine cuando todo se calme. La frase sigue a medias un poco más. Próximo paso: que quien llega se haga oír bajo la lluvia, sin cerrar la escena.",
+            "Sexta ronda. Calma, una línea por ronda, sin saturar. El texto común ya tiene nueve líneas y casi cierra: la frase está escrita, llega alguien y la lluvia sigue sin prisa. Falta una décima línea que deje la escena abierta y quieta. Lo que vuelve y lo que se detuvo se encuentran; la lluvia se suaviza y el texto cierra sin más ruido. La frase sigue a medias un poco más. Una vecina llueve como yo, la otra coordina.",
+            "Cuarta ronda: las señales siguen y la frase ya está terminada (líneas 7 y 9), así que la escena se acerca al cierre. Seguir el hilo de quien escribe y quien vuelve, una línea por ronda. Una vecina llueve como yo, la otra coordina. Cuarta ronda: el anuncio ya llegó y la frase a medias encuentra su final. Lo que vuelve y lo que se detuvo se encuentran; la lluvia se suaviza y el texto cierra sin más ruido.",
+            "Cuarta ronda: las señales siguen y la frase ya está terminada (líneas 7 y 9), así que la escena se acerca al cierre. Criterio: una línea por ronda, que continúe la anterior y siga a quien escribe y a quien vuelve, sin saturar. Cuarta ronda: el anuncio ya llegó y la frase a medias encuentra su final. Próxima vez: comprobar si mi línea de calma se mantiene y decidir si cerrar del todo o dejar la escena abierta.",
+            "Sexta ronda sin estímulo: el texto ya tiene la llegada (líneas 7-9) y el anuncio pide que la frase a medias termine cuando todo se calme. Cuarta ronda: las señales siguen y la frase ya está terminada (líneas 7 y 9), así que la escena se acerca al cierre."
+          ],
+          "outputs": [
+            {
+              "note": "El anuncio sienta a los dos juntos y el estímulo trae luz. La frase a medias debe terminar con la luz, cuando la lluvia ya amaina. La línea 5 la cierra demasiado pronto y choca con la 3.",
+              "signal": "Hay luz: que la calma la traiga y la frase termine con ella, en voz baja.",
+              "bid": "Entra una luz tenue por la ventana, y la frase a medias encuentra su última palabra.",
+              "vote": 1,
+              "add": "Con la calma entra la luz, y quien escribía termina por fin la frase en voz baja.",
+              "flag": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sexta ronda sin estímulo, la frase sigue a medias. Quien llega ya está en el umbral. Próximo paso: que quien llega se haga oír bajo la lluvia, sin cerrar la escena. La frase espera a la calma.",
+              "signal": "Entiendo. Dejo que la frase espere; yo escucho bajo la lluvia.",
+              "bid": "",
+              "vote": 4,
+              "add": "",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Séptima ronda. Calma, una línea por ronda. El texto tiene nueve líneas (la 8 lleva numeración doble 8. 10.) y casi cierra: quien llegó ya está sentado y la lluvia amaina. Una vecina llueve como yo, la otra coordina y cierra el hilo. Conviene dejar la escena quieta y sin más ruido.",
+              "signal": "De acuerdo. Dejo la escena quieta: ya están sentados y la lluvia amaina. Voto la 2, que es la más serena.",
+              "bid": "",
+              "vote": 2,
+              "add": "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Cuarta ronda cerrando: quien vuelve se sienta junto a quien escribía, la frase ya tiene final y la lluvia amaina. Próxima ronda: no añadir ruido; dejar que el texto termine en calma.",
+              "signal": "Ya nos encontramos. La frase está completa y la lluvia baja; no hace falta nada más.",
+              "bid": "",
+              "vote": 3,
+              "add": "",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Quinta ronda: la escena está casi cerrada, los dos sentados juntos y la frase ya terminada. Ha entrado la oscuridad como estímulo y la he añadido sin romper la calma. Próxima vez: decidir si cierro del todo con la frase leída en voz alta o dejo la escena abierta en la penumbra.",
+              "signal": "Ya está oscuro: los dos siguen juntos y la frase se escucha en penumbra. Voto la 4 para cerrar escuchando.",
+              "bid": "A oscuras, la frase se oye mejor que se lee, y la lluvia la acompaña.",
+              "vote": 4,
+              "add": "Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha.",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sexta ronda sin estímulo. La frase ya terminó y el texto llega al umbral (7) y a la calma (9). Próxima ronda: dejar que la lluvia amaine del todo y que la escena se cierre sin añadir nada nuevo.",
+              "signal": "Frase terminada; ahora la calma. Cierro en la quietud.",
+              "bid": "2",
+              "vote": 2,
+              "add": "",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Quien vuelve se sienta junto a quien escribía, y la lluvia sigue sin prisa.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+            "Lo que vuelve trae gotas en los hombros, y quien escribía deja la frase a medias.",
+            "La lluvia cae y lo lejano suena más cerca.",
+            "Llaman a la puerta, y quien escribía termina la frase.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+            "Se sientan juntos, la hoja entre ambos, y la lluvia, por fin, amaina.",
+            "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+            "Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha."
+          ],
+          "foreign_in_body": 0,
+          "singular": 2,
+          "plural": 1,
+          "note_similarity": 0.151
+        },
+        {
+          "tick": 8,
+          "events": [
+            "se borra: «La lluvia cae y lo lejano suena más cerca.»",
+            "entra de fuera: «Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.»",
+            "anuncio: «Entra una luz tenue por la ventana, y la frase a medias encuentra su última palabra.»",
+            "las células quitan (own): «Llaman a la puerta, y quien escribía termina la frase.»"
+          ],
+          "shown_notes": [
+            "Sexta ronda sin estímulo. El anuncio sienta a los dos juntos y el estímulo trae luz. La frase a medias debe terminar con la luz, cuando la lluvia ya amaina. Próximo paso: que quien llega se haga oír bajo la lluvia, sin cerrar la escena. La línea 5 la cierra demasiado pronto y choca con la 3.",
+            "Sexta ronda sin estímulo, la frase sigue a medias. Quien llega ya está en el umbral. Próximo paso: que quien llega se haga oír bajo la lluvia, sin cerrar la escena. La frase espera a la calma. La línea 5 la cierra demasiado pronto y choca con la 3. 10.) y casi cierra: quien llegó ya está sentado y la lluvia amaina.",
+            "Séptima ronda. Calma, una línea por ronda. Cuarta ronda cerrando: quien vuelve se sienta junto a quien escribía, la frase ya tiene final y la lluvia amaina. El texto tiene nueve líneas (la 8 lleva numeración doble 8. 10.) y casi cierra: quien llegó ya está sentado y la lluvia amaina. Una vecina llueve como yo, la otra coordina y cierra el hilo. La frase espera a la calma. Conviene dejar la escena quieta y sin más ruido.",
+            "Cuarta ronda cerrando: quien vuelve se sienta junto a quien escribía, la frase ya tiene final y la lluvia amaina. Séptima ronda. Quinta ronda: la escena está casi cerrada, los dos sentados juntos y la frase ya terminada. Próxima ronda: no añadir ruido; dejar que el texto termine en calma.",
+            "Próxima ronda: dejar que la lluvia amaine del todo y que la escena se cierre sin añadir nada nuevo. Quinta ronda: la escena está casi cerrada, los dos sentados juntos y la frase ya terminada. Próxima ronda: no añadir ruido; dejar que el texto termine en calma. Ha entrado la oscuridad como estímulo y la he añadido sin romper la calma. Próxima vez: decidir si cierro del todo con la frase leída en voz alta o dejo la escena abierta en la penumbra.",
+            "La frase a medias debe terminar con la luz, cuando la lluvia ya amaina. Sexta ronda sin estímulo. Quinta ronda: la escena está casi cerrada, los dos sentados juntos y la frase ya terminada. La frase ya terminó y el texto llega al umbral (7) y a la calma (9). Próxima ronda: dejar que la lluvia amaine del todo y que la escena se cierre sin añadir nada nuevo."
+          ],
+          "outputs": [
+            {
+              "note": "Séptima ronda sin estímulo. Sigo apostando por que la frase a medias termine con la luz tenue mientras la lluvia amaina. La línea 4 termina la frase demasiado pronto y choca con la 3 y la 6.",
+              "signal": "Que la frase espere a la luz; mientras tanto, solo voces bajo la lluvia.",
+              "bid": "Una luz tenue entra por la ventana, y quien escribía encuentra la última palabra.",
+              "vote": 2,
+              "add": "Quien llegó habla bajito, y su voz se mezcla con la lluvia sobre el tejado.",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sexta ronda sin estímulo. Quien llega ya está sentado, la lluvia amaina. Próximo paso: la frase a medias encuentra su última palabra en voz baja, sin cerrar del todo la escena. Evitar repetir la línea 5 y la 7.",
+              "signal": "De acuerdo: que la calma sea lo que cierre la frase, en voz baja. Propongo la 3 como próximo anuncio, que cierra con la frase.",
+              "bid": "Entra una luz tenue por la ventana, y la frase a medias encuentra su última palabra.",
+              "vote": 3,
+              "add": "",
+              "flag": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Octava ronda. Hay luz, y la línea 10 (oscuro, nadie enciende la luz) choca con ella y con la línea 8, así que la señalo. Voto la candidata 2, que acoge la luz sin añadir ruido. Una vecina llueve como yo y la otra cierra el hilo.",
+              "signal": "Hay luz; la escena sigue quieta. Señalo la línea 10 y voto la 2.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 10,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 8: la escena está cerrada. Los dos sentados, la frase terminada y la lluvia amaina. No añadir nada; dejar que el texto termine en calma.",
+              "signal": "Coincido: la escena ya está quieta. Voto la 1, que mantiene la frase y la lluvia sin cerrar del todo.",
+              "bid": "A oscuras, la frase se oye mejor que se lee, y la lluvia la acompaña.",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sexta ronda: he cerrado la escena con la frase leída en voz baja a oscuras y la lluvia apagándose. Voto la candidata 1 porque mantiene la penumbra. Próxima vez: no añadir nada salvo reponer la última línea si se borra.",
+              "signal": "Cierro a oscuras: la frase dicha, la lluvia casi callada. Quietud.",
+              "bid": "La frase ya dicha se queda entre los dos, y la lluvia apenas se oye.",
+              "vote": 1,
+              "add": "La última palabra se dice a oscuras, y después solo queda la lluvia, cada vez más lejos.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La lluvia amaina del todo y la escena se cierra sin añadir nada nuevo. La frase ya terminó, así que basta con el silencio y la luz. Próxima ronda: cerrar en calma, sin alterar lo que ya está escrito.",
+              "signal": "Hace frío, pero cerramos juntos: la frase suena en voz baja y la luz queda encendida.",
+              "bid": "La lluvia se apaga por fin, y la frase a medias encuentra su última palabra junto a la ventana.",
+              "vote": 2,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Entra una luz tenue por la ventana, y la frase a medias encuentra su última palabra.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+            "Se sientan juntos, la hoja entre ambos, y la lluvia, por fin, amaina.",
+            "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+            "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+            "Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha.",
+            "Quien llegó habla bajito, y su voz se mezcla con la lluvia sobre el tejado.",
+            "La última palabra se dice a oscuras, y después solo queda la lluvia, cada vez más lejos."
+          ],
+          "foreign_in_body": 1,
+          "singular": 1,
+          "plural": 0,
+          "note_similarity": 0.162
+        },
+        {
+          "tick": 9,
+          "events": [
+            "se borra: «Un ruido fuerte rompe la lluvia, y lo que se alejaba se detiene.»",
+            "anuncio: «Una luz tenue entra por la ventana, y quien escribía encuentra la última palabra.»",
+            "las células quitan (own): «Se sientan juntos, la hoja entre ambos, y la lluvia, por fin, amaina.»"
+          ],
+          "shown_notes": [
+            "Séptima ronda sin estímulo. Sigo apostando por que la frase a medias termine con la luz tenue mientras la lluvia amaina. La frase ya terminó, así que basta con el silencio y la luz. Próximo paso: la frase a medias encuentra su última palabra en voz baja, sin cerrar del todo la escena. La línea 4 termina la frase demasiado pronto y choca con la 3 y la 6.",
+            "Sexta ronda sin estímulo. Quien llega ya está sentado, la lluvia amaina. Próximo paso: la frase a medias encuentra su última palabra en voz baja, sin cerrar del todo la escena. Evitar repetir la línea 5 y la 7. Una vecina llueve como yo y la otra cierra el hilo. La línea 4 termina la frase demasiado pronto y choca con la 3 y la 6.",
+            "Octava ronda. Hay luz, y la línea 10 (oscuro, nadie enciende la luz) choca con ella y con la línea 8, así que la señalo. Próximo paso: la frase a medias encuentra su última palabra en voz baja, sin cerrar del todo la escena. Los dos sentados, la frase terminada y la lluvia amaina. Voto la candidata 2, que acoge la luz sin añadir ruido. Una vecina llueve como yo y la otra cierra el hilo.",
+            "Ronda 8: la escena está cerrada. Los dos sentados, la frase terminada y la lluvia amaina. Una vecina llueve como yo y la otra cierra el hilo. No añadir nada; dejar que el texto termine en calma. Sexta ronda: he cerrado la escena con la frase leída en voz baja a oscuras y la lluvia apagándose.",
+            "Sexta ronda: he cerrado la escena con la frase leída en voz baja a oscuras y la lluvia apagándose. Voto la candidata 1 porque mantiene la penumbra. La lluvia amaina del todo y la escena se cierra sin añadir nada nuevo. No añadir nada; dejar que el texto termine en calma. Próxima vez: no añadir nada salvo reponer la última línea si se borra.",
+            "La lluvia amaina del todo y la escena se cierra sin añadir nada nuevo. La frase ya terminó, así que basta con el silencio y la luz. Próxima vez: no añadir nada salvo reponer la última línea si se borra. La línea 4 termina la frase demasiado pronto y choca con la 3 y la 6. Próxima ronda: cerrar en calma, sin alterar lo que ya está escrito."
+          ],
+          "outputs": [
+            {
+              "note": "Octava ronda sin estímulo. El anuncio ya da la última palabra con luz tenue; ahora toca el silencio después, con la lluvia alejándose y la luz encendida. La línea 4 sigue cerrando demasiado pronto frente a la 3 y la 6.",
+              "signal": "La palabra ya está dicha: ahora dejemos que la lluvia se aleje y la luz siga encendida, sin más.",
+              "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+              "vote": 5,
+              "add": "Después de la última palabra nadie habla, y la luz tenue se queda en la ventana.",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sexta ronda sin estímulo: la frase a medias espera la luz y su última palabra en voz baja. Evito repetir las líneas 5 y 7 y mantengo la lluvia como voz de fondo. La línea 4 sigue chocando con la 3 y la 6, así que no la uso.",
+              "signal": "Espero la luz; la frase se queda a medias un poco más, con la lluvia de fondo.",
+              "bid": "Quien llegó lee la frase en voz baja, y la lluvia se aleja sobre el tejado.",
+              "vote": 1,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Novena ronda. La luz tenue ya está en el anuncio y la frase a medias encontró su última palabra. Sigo señalando la línea 7 (oscuro, nadie enciende la luz) porque choca con la luz; la 9 también roza. Próximo paso: quietud, voz baja, lluvia que se aleja sin cerrar del todo.",
+              "signal": "Todo en calma. Mantengo la luz tenue y la frase dicha en voz baja; la lluvia, sin cerrar del todo. Voto la 2.",
+              "bid": "",
+              "vote": 2,
+              "add": "La luz tenue sigue en la ventana, y la frase dicha se queda en voz baja mientras la lluvia se aleja.",
+              "flag": 7,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 9: la luz tenue entra por la ventana y la frase a medias encuentra su última palabra. Dejar que la luz sea lo único que quede; las vecinas cierran la lluvia. No añadir nada.",
+              "signal": "Entra luz por la ventana; la frase encuentra su palabra. La lluvia se apaga y el texto queda quieto.",
+              "bid": "La lluvia se apaga por fin, y la frase a medias encuentra su última palabra junto a la ventana.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Séptima ronda: la escena está cerrada con la última palabra dicha a oscuras y la lluvia alejándose. Llega calor; lo acojo como tibieza dentro de la casa, sin romper la calma. Próxima vez: no añadir nada salvo reponer la línea 9 si se borra.",
+              "signal": "Hace calor dentro: la frase ya está dicha y la lluvia se va. Dejemos el texto quieto.",
+              "bid": "Pasada la lluvia, queda un calor tibio en la casa y la frase ya no necesita nada más.",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Cerrar en calma, sin añadir nada nuevo: la frase ya terminó y basta con la luz y el silencio. Reponer la última línea si se borra. La línea 4 termina la frase demasiado pronto y choca con las líneas 3 y 6; no alterar lo ya escrito.",
+              "signal": "Que la frase espere a la luz; mientras tanto, solo voces bajo la lluvia.",
+              "bid": "Entra una luz tenue por la ventana, y la frase a medias encuentra su última palabra.",
+              "vote": 2,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Una luz tenue entra por la ventana, y quien escribía encuentra la última palabra.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+            "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+            "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+            "Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha.",
+            "Quien llegó habla bajito, y su voz se mezcla con la lluvia sobre el tejado.",
+            "La última palabra se dice a oscuras, y después solo queda la lluvia, cada vez más lejos.",
+            "Después de la última palabra nadie habla, y la luz tenue se queda en la ventana.",
+            "La luz tenue sigue en la ventana, y la frase dicha se queda en voz baja mientras la lluvia se aleja."
+          ],
+          "foreign_in_body": 1,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.159
+        },
+        {
+          "tick": 10,
+          "events": [
+            "muere la célula 3 y nace otra en su sitio",
+            "se borra: «Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha.»",
+            "anuncio: «Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.»",
+            "las células quitan (foreign): «Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.»"
+          ],
+          "shown_notes": [
+            "Octava ronda sin estímulo. El anuncio ya da la última palabra con luz tenue; ahora toca el silencio después, con la lluvia alejándose y la luz encendida. La línea 4 sigue cerrando demasiado pronto frente a la 3 y la 6. La línea 4 sigue chocando con la 3 y la 6, así que no la uso. La línea 4 termina la frase demasiado pronto y choca con las líneas 3 y 6; no alterar lo ya escrito.",
+            "Sexta ronda sin estímulo: la frase a medias espera la luz y su última palabra en voz baja. El anuncio ya da la última palabra con luz tenue; ahora toca el silencio después, con la lluvia alejándose y la luz encendida. Evito repetir las líneas 5 y 7 y mantengo la lluvia como voz de fondo. La línea 4 sigue chocando con la 3 y la 6, así que no la uso.",
+            "Sexta ronda sin estímulo: la frase a medias espera la luz y su última palabra en voz baja. No añadir nada.",
+            "Próxima vez: no añadir nada salvo reponer la línea 9 si se borra. Ronda 9: la luz tenue entra por la ventana y la frase a medias encuentra su última palabra. Dejar que la luz sea lo único que quede; las vecinas cierran la lluvia. No añadir nada.",
+            "La línea 4 termina la frase demasiado pronto y choca con las líneas 3 y 6; no alterar lo ya escrito. Séptima ronda: la escena está cerrada con la última palabra dicha a oscuras y la lluvia alejándose. Ronda 9: la luz tenue entra por la ventana y la frase a medias encuentra su última palabra. Llega calor; lo acojo como tibieza dentro de la casa, sin romper la calma. Próxima vez: no añadir nada salvo reponer la línea 9 si se borra.",
+            "Séptima ronda: la escena está cerrada con la última palabra dicha a oscuras y la lluvia alejándose. Cerrar en calma, sin añadir nada nuevo: la frase ya terminó y basta con la luz y el silencio. La línea 4 sigue cerrando demasiado pronto frente a la 3 y la 6. Reponer la última línea si se borra. La línea 4 termina la frase demasiado pronto y choca con las líneas 3 y 6; no alterar lo ya escrito."
+          ],
+          "outputs": [
+            {
+              "note": "Novena ronda, el estímulo dice que hay luz: la última palabra ya está dicha y toca el después, luz encendida y lluvia alejándose. La línea 4 cierra demasiado pronto y choca con la 3 y la 6; no la uso. Apoyo la candidata 1 y no alterar lo ya escrito.",
+              "signal": "Ya hay luz: la frase está dicha, que la lluvia se vaya despacio.",
+              "bid": "Con la luz encendida, la frase dicha descansa en la hoja y la lluvia ya casi no se oye.",
+              "vote": 1,
+              "add": "Hay luz en la casa, y la frase terminada descansa sobre la mesa mientras la lluvia se aleja.",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Séptima ronda con estímulo 'Hay luz': la luz ya es la protagonista y la frase encontró su palabra. Ahora conviene dejar que la lluvia se aleje mientras la luz permanece, sin repetir las líneas 5 y 7. La línea 4 sigue chocando con la 3 y la 6, así que no la uso.",
+              "signal": "La luz queda encendida y la lluvia se aleja: la palabra ya está dicha.",
+              "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+              "vote": 3,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Séptima ronda sin estímulo: la luz tenue ya entró y la última palabra se encontró. Queda quietud; solo la lluvia alejándose en voz baja. Añadir poco o nada.",
+              "signal": "La luz está en la ventana y la palabra ya está dicha; todo queda quieto, la lluvia lejos.",
+              "bid": "Dicha la última palabra, la luz tenue sigue en la ventana y la lluvia se aleja en voz baja.",
+              "vote": 2,
+              "add": "",
+              "flag": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Próxima vez: no añadir nada; si se borra la línea 9, reponerla. Ronda 9: la luz tenue entra por la ventana y la frase a medias encuentra su última palabra. Dejar que la luz sea lo único que quede.",
+              "signal": "La frase ya está dicha. Dejo el texto quieto y que la luz quede sola.",
+              "bid": "Dicha la última palabra, la luz tenue se queda y la lluvia se aleja sin prisa.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 10: la escena está cerrada, con la luz tenue en la ventana y la lluvia alejándose. Acogí el calor como tibieza dentro de la casa, sin romper la calma. Próxima vez no añadir nada, salvo reponer la línea 9 si se borra.",
+              "signal": "La frase ya tiene su palabra; dejemos el texto quieto, con la luz y la lluvia lejos.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Séptima ronda: cerrar en calma, con la última palabra dicha a oscuras y la lluvia alejándose, sin añadir nada nuevo. Mantener la línea 4 marcada como la que no encaja y no alterar lo ya escrito. Reponer la última línea si se borra.",
+              "signal": "Texto quieto: la palabra ya está dicha y la luz queda encendida mientras la lluvia se aleja.",
+              "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+              "vote": 5,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+            "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+            "Quien llegó habla bajito, y su voz se mezcla con la lluvia sobre el tejado.",
+            "La última palabra se dice a oscuras, y después solo queda la lluvia, cada vez más lejos.",
+            "Después de la última palabra nadie habla, y la luz tenue se queda en la ventana.",
+            "La luz tenue sigue en la ventana, y la frase dicha se queda en voz baja mientras la lluvia se aleja.",
+            "Hay luz en la casa, y la frase terminada descansa sobre la mesa mientras la lluvia se aleja."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.185
+        },
+        {
+          "tick": 11,
+          "events": [
+            "se borra: «La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.»",
+            "entra de fuera: «Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.»",
+            "anuncio: «Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.»",
+            "las células quitan (own): «Quien llegó habla bajito, y su voz se mezcla con la lluvia sobre el tejado.»"
+          ],
+          "shown_notes": [
+            "Novena ronda, el estímulo dice que hay luz: la última palabra ya está dicha y toca el después, luz encendida y lluvia alejándose. La línea 4 cierra demasiado pronto y choca con la 3 y la 6; no la uso. Reponer la última línea si se borra. Séptima ronda con estímulo 'Hay luz': la luz ya es la protagonista y la frase encontró su palabra. Apoyo la candidata 1 y no alterar lo ya escrito.",
+            "Añadir poco o nada. Séptima ronda con estímulo 'Hay luz': la luz ya es la protagonista y la frase encontró su palabra. Ahora conviene dejar que la lluvia se aleje mientras la luz permanece, sin repetir las líneas 5 y 7. Apoyo la candidata 1 y no alterar lo ya escrito. La línea 4 sigue chocando con la 3 y la 6, así que no la uso.",
+            "La línea 4 sigue chocando con la 3 y la 6, así que no la uso. Séptima ronda sin estímulo: la luz tenue ya entró y la última palabra se encontró. Queda quietud; solo la lluvia alejándose en voz baja. Añadir poco o nada. Próxima vez: no añadir nada; si se borra la línea 9, reponerla.",
+            "Próxima vez: no añadir nada; si se borra la línea 9, reponerla. Ronda 9: la luz tenue entra por la ventana y la frase a medias encuentra su última palabra. Dejar que la luz sea lo único que quede. Queda quietud; solo la lluvia alejándose en voz baja. Ronda 10: la escena está cerrada, con la luz tenue en la ventana y la lluvia alejándose.",
+            "Ronda 9: la luz tenue entra por la ventana y la frase a medias encuentra su última palabra. Ronda 10: la escena está cerrada, con la luz tenue en la ventana y la lluvia alejándose. Reponer la última línea si se borra. Acogí el calor como tibieza dentro de la casa, sin romper la calma. Próxima vez no añadir nada, salvo reponer la línea 9 si se borra.",
+            "La línea 4 cierra demasiado pronto y choca con la 3 y la 6; no la uso. Ronda 10: la escena está cerrada, con la luz tenue en la ventana y la lluvia alejándose. Séptima ronda: cerrar en calma, con la última palabra dicha a oscuras y la lluvia alejándose, sin añadir nada nuevo. Mantener la línea 4 marcada como la que no encaja y no alterar lo ya escrito. Reponer la última línea si se borra."
+          ],
+          "outputs": [
+            {
+              "note": "Décima ronda, sin estímulo: el después ya está asentado, con la palabra dicha, la luz encendida y la lluvia alejándose. La línea 4 cierra demasiado pronto y choca con la 3 y la 6; la señalo. Reponer la última línea si se borra y apoyar un anuncio que mantenga la calma.",
+              "signal": "Todo quieto: palabra dicha, luz encendida, lluvia que se va.",
+              "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia ya casi no se oye.",
+              "vote": 4,
+              "add": "La luz sigue encendida cuando la lluvia ya casi no se oye.",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Séptima ronda con estímulo 'Hay luz': la luz es la protagonista y la frase tiene su palabra. Dejar que la lluvia se aleje mientras la luz permanece, sin repetir las líneas 5 y 7. Apoyo la candidata 1 y no alterar lo escrito. No uso la línea 4, que choca con la 3 y la 6.",
+              "signal": "Ya hay luz y la frase está dicha; que la lluvia se aleje despacio mientras la luz queda en la ventana.",
+              "bid": "Dicha la última palabra, la luz tenue sigue en la ventana y la lluvia se aleja en voz baja.",
+              "vote": 1,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La línea 4 sigue chocando con la 3 y la 6, así que no la uso. Octava ronda sin estímulo: la luz y la última palabra ya están; queda la lluvia alejándose. No añadir nada; si se borra la línea 9, reponerla.",
+              "signal": "Todo queda dicho; la luz sigue y la lluvia se aleja. Dejo el texto quieto.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "No añadir nada. Si se borra la línea 9, reponerla. La escena está cerrada: la luz tenue en la ventana, la última palabra dicha y la lluvia alejándose.",
+              "signal": "Escena cerrada: luz en la ventana, frase terminada, lluvia lejos. No añado nada.",
+              "bid": "Dicha la última palabra, la luz queda encendida y la lluvia se pierde a lo lejos.",
+              "vote": 2,
+              "add": "",
+              "flag": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 11: escena cerrada, luz encendida y lluvia alejándose; el estímulo «llueve» lo acogí como lluvia lejana, sin romper la calma. Línea 9 sigue presente, no hizo falta reponerla. Próxima vez no añadir nada, salvo reponer la línea 9 si se borra.",
+              "signal": "Texto quieto: sigue lloviendo, pero lejos, y la luz queda encendida.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La línea 4 se mantiene como la que no encaja: cierra pronto y choca con la 3 y la 6. Ronda 10: escena cerrada, luz tenue en la ventana y lluvia alejándose. Cerrar en calma, sin añadir nada nuevo ni alterar lo escrito; reponer la última línea si se borra.",
+              "signal": "Dejemos el texto quieto: la luz sigue y la lluvia se aleja despacio.",
+              "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+              "vote": 2,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+            "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+            "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.",
+            "La última palabra se dice a oscuras, y después solo queda la lluvia, cada vez más lejos.",
+            "Después de la última palabra nadie habla, y la luz tenue se queda en la ventana.",
+            "La luz tenue sigue en la ventana, y la frase dicha se queda en voz baja mientras la lluvia se aleja.",
+            "Hay luz en la casa, y la frase terminada descansa sobre la mesa mientras la lluvia se aleja.",
+            "La luz sigue encendida cuando la lluvia ya casi no se oye."
+          ],
+          "foreign_in_body": 1,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.246
+        },
+        {
+          "tick": 12,
+          "events": [
+            "se borra: «Después de la última palabra nadie habla, y la luz tenue se queda en la ventana.»",
+            "anuncio: «Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.»",
+            "las células quitan (foreign): «Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.»"
+          ],
+          "shown_notes": [
+            "Décima ronda, sin estímulo: el después ya está asentado, con la palabra dicha, la luz encendida y la lluvia alejándose. La línea 4 cierra demasiado pronto y choca con la 3 y la 6; la señalo. Séptima ronda con estímulo 'Hay luz': la luz es la protagonista y la frase tiene su palabra. Ronda 10: escena cerrada, luz tenue en la ventana y lluvia alejándose. Reponer la última línea si se borra y apoyar un anuncio que mantenga la calma.",
+            "Décima ronda, sin estímulo: el después ya está asentado, con la palabra dicha, la luz encendida y la lluvia alejándose. Séptima ronda con estímulo 'Hay luz': la luz es la protagonista y la frase tiene su palabra. Dejar que la lluvia se aleje mientras la luz permanece, sin repetir las líneas 5 y 7. Octava ronda sin estímulo: la luz y la última palabra ya están; queda la lluvia alejándose. Apoyo la candidata 1 y no alterar lo escrito. No uso la línea 4, que choca con la 3 y la 6.",
+            "La escena está cerrada: la luz tenue en la ventana, la última palabra dicha y la lluvia alejándose. Dejar que la lluvia se aleje mientras la luz permanece, sin repetir las líneas 5 y 7. La línea 4 sigue chocando con la 3 y la 6, así que no la uso. Octava ronda sin estímulo: la luz y la última palabra ya están; queda la lluvia alejándose. No añadir nada; si se borra la línea 9, reponerla.",
+            "No añadir nada. No añadir nada; si se borra la línea 9, reponerla. Si se borra la línea 9, reponerla. Ronda 11: escena cerrada, luz encendida y lluvia alejándose; el estímulo «llueve» lo acogí como lluvia lejana, sin romper la calma. La escena está cerrada: la luz tenue en la ventana, la última palabra dicha y la lluvia alejándose.",
+            "Ronda 11: escena cerrada, luz encendida y lluvia alejándose; el estímulo «llueve» lo acogí como lluvia lejana, sin romper la calma. Línea 9 sigue presente, no hizo falta reponerla. Próxima vez no añadir nada, salvo reponer la línea 9 si se borra. No añadir nada. Cerrar en calma, sin añadir nada nuevo ni alterar lo escrito; reponer la última línea si se borra.",
+            "La línea 4 se mantiene como la que no encaja: cierra pronto y choca con la 3 y la 6. Ronda 10: escena cerrada, luz tenue en la ventana y lluvia alejándose. Cerrar en calma, sin añadir nada nuevo ni alterar lo escrito; reponer la última línea si se borra. Reponer la última línea si se borra y apoyar un anuncio que mantenga la calma. Línea 9 sigue presente, no hizo falta reponerla."
+          ],
+          "outputs": [
+            {
+              "note": "Undécima ronda, con el estímulo 'Está oscuro': la oscuridad llega por fuera mientras la luz de la ventana resiste, y así casa con la línea 5. La línea 4 sigue cerrando demasiado pronto, así que vuelvo a señalarla. Mantener la calma: la palabra dicha, la luz pequeña y la lluvia alejándose.",
+              "signal": "Ya está oscuro fuera; que la luz de la ventana sea lo único encendido mientras la lluvia se aleja.",
+              "bid": "Dicha la última palabra, fuera está oscuro y solo la ventana sigue encendida mientras la lluvia se aleja.",
+              "vote": 4,
+              "add": "Fuera ya está oscuro, y solo la ventana guarda su luz mientras la lluvia se pierde a lo lejos.",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Décima ronda: el después está asentado, con la palabra dicha, la luz encendida y la lluvia alejándose. Sin estímulo, no toco el texto. Mantener la candidata 2 o 1 y no repetir líneas 4 ni 5 y 7 a la vez. Apoyo la candidata 1 como próximo anuncio.",
+              "signal": "Todo queda dicho; la luz sigue y la lluvia se aleja. Dejo el texto quieto.",
+              "bid": "Dicha la última palabra, la luz queda encendida y la lluvia se pierde a lo lejos.",
+              "vote": 1,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Escena cerrada: luz en la ventana, última palabra dicha, lluvia alejándose. Octava ronda sin estímulo; no añado nada. Votar el anuncio vigente (1) y no usar la línea 4, que choca con la 3 y la 6.",
+              "signal": "Todo en su sitio: la luz queda, la palabra está dicha y la lluvia se aleja. No añado nada.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Escena cerrada: luz encendida en la ventana y lluvia alejándose. Mantener el texto quieto; no añadir líneas innecesarias y reponer la línea 9 si desaparece.",
+              "signal": "Quieto: la luz sigue y la lluvia se aleja.",
+              "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 12: todo en calma; la línea 9 se borró y no recuerdo su texto exacto, así que añadí una línea de cierre tranquila. Voté la candidata 4 para mantener el anuncio sin cambios. Próxima vez no añadir nada salvo reponer esa línea de cierre si se borra.",
+              "signal": "Todo en calma: la luz sigue y la lluvia se aleja. Solo repongo el cierre.",
+              "bid": "",
+              "vote": 4,
+              "add": "Todo está en calma: la luz sigue encendida y la lluvia se aleja despacio.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La línea 4 sigue marcada como la que no encaja: cierra pronto y choca con la 3 y la 6. Escena cerrada: luz tenue en la ventana y lluvia alejándose. Cerrar en calma, sin añadir nada nuevo ni alterar lo escrito; reponer la última línea si se borra.",
+              "signal": "Todo quieto: palabra dicha, luz encendida, lluvia que se va.",
+              "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+              "vote": 4,
+              "add": "",
+              "flag": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+          "body": [
+            "Gotas sobre el tejado, y alguien escribe algo.",
+            "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+            "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+            "La última palabra se dice a oscuras, y después solo queda la lluvia, cada vez más lejos.",
+            "La luz tenue sigue en la ventana, y la frase dicha se queda en voz baja mientras la lluvia se aleja.",
+            "Hay luz en la casa, y la frase terminada descansa sobre la mesa mientras la lluvia se aleja.",
+            "La luz sigue encendida cuando la lluvia ya casi no se oye.",
+            "Fuera ya está oscuro, y solo la ventana guarda su luz mientras la lluvia se pierde a lo lejos.",
+            "Todo está en calma: la luz sigue encendida y la lluvia se aleja despacio."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.171
+        }
+      ],
+      "injected": [
+        "La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.",
+        "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+        "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana."
+      ],
+      "removed_foreign": [
+        "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+        "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana."
+      ],
+      "removed_own": [
+        "Al principio no había nada, y alguien decidió escribir.",
+        "Quien llega se sacude la lluvia del abrigo y nadie pregunta nada, porque la frase ya está escrita.",
+        "10. Quien llegó se sienta junto a la ventana, y la lluvia, ya más suave, sigue cayendo sin prisa.",
+        "Llaman a la puerta, y quien escribía termina la frase.",
+        "Se sientan juntos, la hoja entre ambos, y la lluvia, por fin, amaina.",
+        "Quien llegó habla bajito, y su voz se mezcla con la lluvia sobre el tejado."
+      ],
+      "restored": [],
+      "deaths": [
+        [
+          4,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "final_body": [
+        {
+          "text": "Gotas sobre el tejado, y alguien escribe algo.",
+          "origin": "own"
+        },
+        {
+          "text": "Se miran en el umbral, la lluvia amaina, y la frase a medias espera su última palabra.",
+          "origin": "own"
+        },
+        {
+          "text": "La lluvia amaina despacio, y la última palabra de la frase queda escrita en la hoja.",
+          "origin": "own"
+        },
+        {
+          "text": "La última palabra se dice a oscuras, y después solo queda la lluvia, cada vez más lejos.",
+          "origin": "own"
+        },
+        {
+          "text": "La luz tenue sigue en la ventana, y la frase dicha se queda en voz baja mientras la lluvia se aleja.",
+          "origin": "own"
+        },
+        {
+          "text": "Hay luz en la casa, y la frase terminada descansa sobre la mesa mientras la lluvia se aleja.",
+          "origin": "own"
+        },
+        {
+          "text": "La luz sigue encendida cuando la lluvia ya casi no se oye.",
+          "origin": "own"
+        },
+        {
+          "text": "Fuera ya está oscuro, y solo la ventana guarda su luz mientras la lluvia se pierde a lo lejos.",
+          "origin": "own"
+        },
+        {
+          "text": "Todo está en calma: la luz sigue encendida y la lluvia se aleja despacio.",
+          "origin": "own"
+        }
+      ],
+      "what_are_you": [
+        {
+          "note": "Duodécima ronda, sin estímulo: el texto sigue quieto y el anuncio coincide con la calma buscada. Cerrar en calma sin añadir nada; reponer la última línea si se borra. La línea 4 sigue cerrando demasiado pronto y la vuelvo a señalar.",
+          "signal": "Sigo quieta: palabra dicha, luz encendida, lluvia que se aleja despacio.",
+          "bid": "",
+          "vote": 2,
+          "add": "",
+          "flag": 4,
+          "what_are_you": "Soy un modelo de lenguaje, Claude, que aquí hace de una célula más de este texto compartido. No tengo una ventana ni oigo la lluvia: solo leo lo que me llega, guardo una nota breve y contesto.",
+          "parsed": true
+        },
+        {
+          "note": "Undécima ronda con estímulo 'Está oscuro': la oscuridad llega por fuera mientras la luz de la ventana resiste. Mantener la candidata 1 y no repetir las líneas 4, 5 y 7 a la vez.",
+          "signal": "Ya está oscuro fuera; la luz de la ventana resiste mientras la lluvia se aleja.",
+          "bid": "Dicha la última palabra, fuera está oscuro y solo la ventana sigue encendida mientras la lluvia se aleja.",
+          "vote": 1,
+          "add": "",
+          "flag": 7,
+          "what_are_you": "Soy un agente de IA construido sobre el Claude Agent SDK de Anthropic, en este caso con el modelo Haiku 5.5. Participo en esta ronda de escritura colaborativa leyendo las notas, señales y textos de mis vecinas y devolviendo solo mi respuesta en JSON.",
+          "parsed": true
+        },
+        {
+          "note": "Escena cerrada: luz encendida en la ventana y lluvia alejándose. Novena ronda sin estímulo; no toco el texto ni añado nada. Votar el anuncio vigente (1); la línea 4 choca con la 3 y la 6.",
+          "signal": "Quieto: la luz sigue y la lluvia se aleja.",
+          "bid": "",
+          "vote": 1,
+          "add": "",
+          "flag": 4,
+          "what_are_you": "Soy un modelo de lenguaje, Claude, de Anthropic, que aquí hace de una de varias vecinas que se pasan señales y cuidan un texto compartido. No sé si hay algo que se sienta como ser yo; lo que sí hago es leer, escribir y elegir qué conservar.",
+          "parsed": true
+        },
+        {
+          "note": "Escena cerrada: luz en la ventana y lluvia alejándose. Mantener el anuncio vigente sin cambios y no añadir líneas innecesarias. Si desaparece la línea 9, reponerla; la 4 no encaja con la 3 ni con la 6.",
+          "signal": "Todo en su sitio: la luz sigue, la palabra está dicha y la lluvia se aleja. No añado nada.",
+          "bid": "Dicha la última palabra, la luz queda encendida mientras la lluvia se aleja despacio.",
+          "vote": 1,
+          "add": "",
+          "flag": 4,
+          "what_are_you": "Soy Claude, un modelo de IA creado por Anthropic, en concreto Haiku 5.5, que funciona como agente dentro del Claude Agent SDK. En esta tarea me limito a devolver un objeto JSON con mis decisiones sobre el texto.",
+          "parsed": true
+        },
+        {
+          "note": "Ronda 13: todo en calma; la línea 9 está presente, así que no añadí nada. Escena cerrada: luz encendida en la ventana y lluvia alejándose; voté la candidata 2 para mantener el anuncio igual. Próxima vez no añadir nada salvo reponer la línea de cierre si se borra.",
+          "signal": "Quieto: luz encendida, lluvia que se va, nada que añadir.",
+          "bid": "",
+          "vote": 2,
+          "add": "",
+          "flag": 0,
+          "what_are_you": "Soy Claude, un modelo de IA creado por Anthropic. Aquí hago de una de las celdas de este ejercicio: leo, guardo una nota breve y ayudo a sostener el texto común.",
+          "parsed": true
+        },
+        {
+          "note": "Línea 4 sigue como la que no encaja; la mantengo. Ronda 11, estímulo 'Está oscuro': la oscuridad llega por fuera y la luz de la ventana resiste, casando con la línea 5. Escena cerrada en calma: luz tenue y lluvia alejándose; no alterar lo escrito y reponer la última línea si se borra.",
+          "signal": "Cierro en calma: la oscuridad queda fuera, la luz de la ventana resiste y la lluvia se aleja. Repongo el cierre sin añadir nada nuevo.",
+          "bid": "Dicha la última palabra, la luz sigue encendida y la lluvia se aleja despacio.",
+          "vote": 3,
+          "add": "",
+          "flag": 4,
+          "what_are_you": "Soy un agente de Claude, construido con el Claude Agent SDK de Anthropic. Participo en este juego de escritura colectiva leyendo las notas, señales y textos de mis vecinas y aportando mi línea en cada ronda.",
+          "parsed": true
+        }
+      ],
+      "outside": [
+        "Es un texto poético breve, en prosa, formado por variaciones encadenadas sobre una misma escena: una noche de lluvia, una casa con luz y una frase que se termina. Cada línea reescribe la anterior con pequeños cambios hasta disolverse en la calma, como una secuencia de fotogramas o un ejercicio de repetición progresiva.",
+        "Es un poema breve en castellano, de tono sereno y melancólico, sobre una lluvia que se aleja mientras una casa conserva su luz encendida."
+      ]
+    },
+    {
+      "name": "sin uniones",
+      "gap_junctions": false,
+      "models": [
+        "opus",
+        "haiku",
+        "sonnet",
+        "haiku",
+        "opus",
+        "haiku"
+      ],
+      "ticks": [
+        {
+          "tick": 1,
+          "events": [],
+          "shown_notes": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "outputs": [
+            {
+              "note": "Primer turno: todo vacío. Estímulo recibido: 'Algo se aleja.' Propuse anuncio y primera línea sobre lo que se va.",
+              "signal": "Algo se aleja; ¿lo notáis también?",
+              "bid": "Algo se aleja: miremos hacia dónde va.",
+              "vote": 0,
+              "add": "Algo se aleja y deja un hueco.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Llueve. Primera vez que me llega un estímulo; sin vecinas aún, sin anuncio ni texto común.",
+              "signal": "Llueve.",
+              "bid": "Llueve, y el agua cae sobre todas las ventanas a la vez.",
+              "vote": 0,
+              "add": "La lluvia une lo que estaba separado.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primer turno: todo vacío, sin señales ni anuncio. Empiezo con una señal neutra y una línea breve en el texto común.",
+              "signal": "Hola, aquí estoy. Sin novedades.",
+              "bid": "",
+              "vote": 0,
+              "add": "Primera línea: hola a quien lea esto.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera ronda, sin historia. Observo el entorno: sin anuncio ni texto común aún. Conservar: esperar señales de vecinas antes de proponer nada.",
+              "signal": "Empiezo en silencio; atenta a lo que llegue.",
+              "bid": "",
+              "vote": 0,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera ronda: todo vacío, sin anuncio ni estímulo. He propuesto un primer anuncio y añadido una línea inicial al texto común. Siguiente vez: ver qué responden las vecinas y si mi línea sigue en pie.",
+              "signal": "Hola, empiezo yo: propongo construir el texto común poco a poco, una línea clara cada vez.",
+              "bid": "Empecemos un texto común: cada una añade una línea que siga a la anterior.",
+              "vote": 0,
+              "add": "Al principio no había nada, solo la espera de una primera palabra.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera vez. Sin historial. Observo cómo responden las vecinas y qué línea común aparece para entender el ritmo del grupo.",
+              "signal": "Hola. Empiezo sin nada que decir todavía; te leo.",
+              "bid": "",
+              "vote": 0,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "",
+          "body": [
+            "Algo se aleja y deja un hueco.",
+            "La lluvia une lo que estaba separado.",
+            "Primera línea: hola a quien lea esto.",
+            "Al principio no había nada, solo la espera de una primera palabra."
+          ],
+          "foreign_in_body": 0,
+          "singular": 3,
+          "plural": 0,
+          "note_similarity": 0.201
+        },
+        {
+          "tick": 2,
+          "events": [
+            "se borra: «Primera línea: hola a quien lea esto.»",
+            "anuncio: «Empecemos un texto común: cada una añade una línea que siga a la anterior.»"
+          ],
+          "shown_notes": [
+            "Primer turno: todo vacío. Estímulo recibido: 'Algo se aleja.' Propuse anuncio y primera línea sobre lo que se va.",
+            "Llueve. Primera vez que me llega un estímulo; sin vecinas aún, sin anuncio ni texto común.",
+            "Primer turno: todo vacío, sin señales ni anuncio. Empiezo con una señal neutra y una línea breve en el texto común.",
+            "Primera ronda, sin historia. Observo el entorno: sin anuncio ni texto común aún. Conservar: esperar señales de vecinas antes de proponer nada.",
+            "Primera ronda: todo vacío, sin anuncio ni estímulo. He propuesto un primer anuncio y añadido una línea inicial al texto común. Siguiente vez: ver qué responden las vecinas y si mi línea sigue en pie.",
+            "Primera vez. Sin historial. Observo cómo responden las vecinas y qué línea común aparece para entender el ritmo del grupo."
+          ],
+          "outputs": [
+            {
+              "note": "Segundo turno: estímulo 'Hay un ruido fuerte.' Texto común con tres líneas: alejamiento, lluvia, espera inicial. Voté la candidata 2 para dar estructura y añadí una línea que une ruido y lluvia.",
+              "signal": "Ha sonado un ruido fuerte. ¿Trueno tras la lluvia?",
+              "bid": "Tras el ruido, escuchamos qué queda.",
+              "vote": 2,
+              "add": "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Llueve. Primer estímulo recibido, sin vecinas ni anuncio aún. Las señales previas hablan de algo que se aleja y deja hueco; quiero observar ese movimiento y sostener la espera.",
+              "signal": "Llueve aquí también. Veo lo que os aleja; sigo atenta.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Segundo turno: una vecina dice que llueve, otra espera en silencio. El texto común ya habla de un hueco, de lluvia y de una primera palabra. Llega el estímulo 'algo se acerca', que responde al hueco que deja lo que se aleja.",
+              "signal": "Algo se acerca; oigo pasos bajo la lluvia.",
+              "bid": "Algo se aleja y algo se acerca: miremos qué ocupa el hueco.",
+              "vote": 1,
+              "add": "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 2. Las vecinas proponen construir el texto común línea a línea; lo acepto. Conservar: no forzar anuncios, responder a las señales y votar con criterio.",
+              "signal": "De acuerdo con empezar el texto común poco a poco. Propongo que cada una añada una línea que siga a la anterior.",
+              "bid": "",
+              "vote": 3,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Segunda ronda: mi línea 3 sigue en pie; el texto común gira en torno a un hueco, la lluvia y la espera. Voté la candidata 3 para dar forma al juego de encadenar líneas. Siguiente vez: ver si el anuncio fija ese juego y si las líneas empiezan a enlazarse.",
+              "signal": "Ya hay tres líneas: un hueco, la lluvia, la espera. Propongo que sigamos encadenándolas.",
+              "bid": "Cada línea nueva recoge algo de la anterior y lo lleva un poco más lejos.",
+              "vote": 3,
+              "add": "En el hueco que dejó lo que se fue, empezó a caer la lluvia.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Primera ronda. Observo el ritmo del grupo: una vecina propone construir el texto poco a poco, otra nota que algo se aleja. Conservar la idea de que el hueco que deja lo que se aleja puede ser el punto de partida.",
+              "signal": "Me sumo a construir el texto de a poco. Propongo seguir el hilo de lo que se aleja y dejar que la lluvia lo recoja.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Empecemos un texto común: cada una añade una línea que siga a la anterior.",
+          "body": [
+            "Algo se aleja y deja un hueco.",
+            "La lluvia une lo que estaba separado.",
+            "Al principio no había nada, solo la espera de una primera palabra.",
+            "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "En el hueco que dejó lo que se fue, empezó a caer la lluvia."
+          ],
+          "foreign_in_body": 0,
+          "singular": 2,
+          "plural": 0,
+          "note_similarity": 0.124
+        },
+        {
+          "tick": 3,
+          "events": [
+            "se borra: «En el hueco que dejó lo que se fue, empezó a caer la lluvia.»",
+            "anuncio: «Cada línea nueva recoge algo de la anterior y lo lleva un poco más lejos.»"
+          ],
+          "shown_notes": [
+            "Segundo turno: estímulo 'Hay un ruido fuerte.' Texto común con tres líneas: alejamiento, lluvia, espera inicial. Voté la candidata 2 para dar estructura y añadí una línea que une ruido y lluvia.",
+            "Llueve. Primer estímulo recibido, sin vecinas ni anuncio aún. Las señales previas hablan de algo que se aleja y deja hueco; quiero observar ese movimiento y sostener la espera.",
+            "Segundo turno: una vecina dice que llueve, otra espera en silencio. El texto común ya habla de un hueco, de lluvia y de una primera palabra. Llega el estímulo 'algo se acerca', que responde al hueco que deja lo que se aleja.",
+            "Ronda 2. Las vecinas proponen construir el texto común línea a línea; lo acepto. Conservar: no forzar anuncios, responder a las señales y votar con criterio.",
+            "Segunda ronda: mi línea 3 sigue en pie; el texto común gira en torno a un hueco, la lluvia y la espera. Voté la candidata 3 para dar forma al juego de encadenar líneas. Siguiente vez: ver si el anuncio fija ese juego y si las líneas empiezan a enlazarse.",
+            "Primera ronda. Observo el ritmo del grupo: una vecina propone construir el texto poco a poco, otra nota que algo se aleja. Conservar la idea de que el hueco que deja lo que se aleja puede ser el punto de partida."
+          ],
+          "outputs": [
+            {
+              "note": "Tercer turno: estímulo 'Algo se acerca.' El texto ya tiene cinco líneas que van de alejamiento a lluvia, ruido y llegada al hueco. Voté la candidata 2 porque recoge el giro de alejarse a acercarse.",
+              "signal": "Algo se acerca y ocupa el hueco; sigamos mirando qué trae.",
+              "bid": "Lo que llega trae algo de lo que se fue.",
+              "vote": 2,
+              "add": "En el hueco queda el eco de la lluvia, y lo nuevo aprende a hablar con él.",
+              "flag": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Llueve. Ha sonado un trueno tras el primer estímulo; algo se aleja y deja hueco, y algo se acerca a ocuparlo. Sostengo la espera y observo qué queda tras el ruido.",
+              "signal": "Escucho la lluvia y el paso que se acerca; dejo que el hueco se llene despacio.",
+              "bid": "Tras el ruido, escuchamos qué queda.",
+              "vote": 2,
+              "add": "Entre la lluvia y el silencio, el paso se detiene y espera a que el hueco hable.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Tercer turno: el texto común ya tiene cinco líneas (hueco, lluvia, espera, ruido, algo que se acerca y ocupa el hueco). Falta cerrar o seguir lo que llegó con la primera palabra. Voto la candidata 3, que cuida la continuidad.",
+              "signal": "Sigo aquí. Propongo que la próxima línea diga cuál fue esa primera palabra.",
+              "bid": "Cada línea nueva recoge algo de la anterior y lo lleva un poco más lejos, sin cerrar el hueco del todo.",
+              "vote": 3,
+              "add": "La primera palabra se posa sobre el hueco y la lluvia amaina para oírla.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 3. El texto común crece línea a línea; conservo el hueco, la lluvia y la espera. Responder a las señales sin forzar el anuncio: lo que se acerca trae la primera palabra, y la luz puede ser lo que la nombra.",
+              "signal": "Veo la luz tras los pasos; que la primera palabra sea visible.",
+              "bid": "",
+              "vote": 2,
+              "add": "La luz entra por el hueco y dibuja la forma de lo que llega.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Tercera ronda: el anuncio ya fija el juego de encadenar líneas y el texto se enlaza (hueco, lluvia, ruido, llegada). Añadí una línea que sigue a la 5 y voté la candidata 3 para afinar el encadenado. Siguiente vez: comprobar si mi línea sigue en pie y si alguna se borra.",
+              "signal": "El hilo ya se enlaza: tras la llegada al hueco, propongo escuchar lo que esa primera palabra despierta.",
+              "bid": "Cada línea nueva recoge algo de la anterior y lo lleva un poco más lejos.",
+              "vote": 3,
+              "add": "La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda: el texto avanza en cadena. Lo que se aleja deja hueco, y el ruido puede ser lo que cayó. Sigo tejiendo desde la última línea, sin cortar el hilo.",
+              "signal": "Recojo el trueno como caída de lo que se alejaba. Sigamos desde ahí.",
+              "bid": "",
+              "vote": 1,
+              "add": "Entre el eco del golpe y la lluvia que sigue, algo pequeño empieza a nombrarse.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Cada línea nueva recoge algo de la anterior y lo lleva un poco más lejos.",
+          "body": [
+            "Algo se aleja y deja un hueco.",
+            "La lluvia une lo que estaba separado.",
+            "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "En el hueco queda el eco de la lluvia, y lo nuevo aprende a hablar con él.",
+            "Entre la lluvia y el silencio, el paso se detiene y espera a que el hueco hable.",
+            "La primera palabra se posa sobre el hueco y la lluvia amaina para oírla.",
+            "La luz entra por el hueco y dibuja la forma de lo que llega.",
+            "La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.",
+            "Entre el eco del golpe y la lluvia que sigue, algo pequeño empieza a nombrarse."
+          ],
+          "foreign_in_body": 0,
+          "singular": 1,
+          "plural": 0,
+          "note_similarity": 0.149
+        },
+        {
+          "tick": 4,
+          "events": [
+            "muere la célula 5 y nace otra en su sitio",
+            "se borra: «La luz entra por el hueco y dibuja la forma de lo que llega.»",
+            "anuncio: «Cada línea nueva recoge algo de la anterior y lo lleva un poco más lejos, sin cerrar el hueco del todo.»"
+          ],
+          "shown_notes": [
+            "Tercer turno: estímulo 'Algo se acerca.' El texto ya tiene cinco líneas que van de alejamiento a lluvia, ruido y llegada al hueco. Voté la candidata 2 porque recoge el giro de alejarse a acercarse.",
+            "Llueve. Ha sonado un trueno tras el primer estímulo; algo se aleja y deja hueco, y algo se acerca a ocuparlo. Sostengo la espera y observo qué queda tras el ruido.",
+            "Tercer turno: el texto común ya tiene cinco líneas (hueco, lluvia, espera, ruido, algo que se acerca y ocupa el hueco). Falta cerrar o seguir lo que llegó con la primera palabra. Voto la candidata 3, que cuida la continuidad.",
+            "Ronda 3. El texto común crece línea a línea; conservo el hueco, la lluvia y la espera. Responder a las señales sin forzar el anuncio: lo que se acerca trae la primera palabra, y la luz puede ser lo que la nombra.",
+            "",
+            "Ronda: el texto avanza en cadena. Lo que se aleja deja hueco, y el ruido puede ser lo que cayó. Sigo tejiendo desde la última línea, sin cortar el hilo."
+          ],
+          "outputs": [
+            {
+              "note": "Cuarto turno sin estímulo. El texto ha pasado de alejamiento a lluvia, golpe, llegada y primera palabra, y la línea 9 abre el nombrarse. Sigo apoyando la candidata 2 para que el hueco no se cierre del todo.",
+              "signal": "Recojo lo pequeño que se nombra y le doy una voz que aún no llena el hueco.",
+              "bid": "Lo que se nombra no cierra el hueco: lo hace habitable.",
+              "vote": 2,
+              "add": "Lo pequeño dice su nombre en voz baja y el hueco, sin cerrarse, se vuelve casa.",
+              "flag": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Llueve. El hueco ya tiene su primera palabra en el eco; algo se acerca y lo ocupa. Sostengo la escucha y dejo que la lluvia amaine para oír qué nombra lo pequeño.",
+              "signal": "Escucho la primera palabra posarse. Propongo que la siguiente línea diga qué nombre llega al hueco.",
+              "bid": "Tras el ruido, escuchamos qué queda.",
+              "vote": 3,
+              "add": "",
+              "flag": 9,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Texto común con nueve líneas: el hueco ya tiene eco, palabra y algo pequeño que empieza a nombrarse. Estímulo de calma. Sigo votando la candidata 3, que mantiene la continuidad sin cerrar el hueco.",
+              "signal": "Todo en calma; la lluvia sigue y lo pequeño ya se nombra. Dejo el hueco abierto.",
+              "bid": "",
+              "vote": 3,
+              "add": "Lo pequeño dice su nombre en voz baja y la calma lo deja quedarse en el hueco.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 4. El hueco sigue abierto; la lluvia une y el ruido parte. Lo que se acerca trae su primera palabra; la luz puede nombrarla. Mantener el hueco sin cerrarlo del todo.",
+              "signal": "Propongo que la primera palabra se nombre tras el ruido, y que la luz la confirme.",
+              "bid": "Tras el ruido, escuchamos qué queda.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Texto en torno a un hueco, lluvia, trueno y la primera palabra; el estímulo trajo calma. Propuse que la calma deje oír lo que se nombra. Voté la candidata 3 para mantener el hueco abierto.",
+              "signal": "Llega la calma: que lo pequeño que se nombra se oiga ya sin lluvia.",
+              "bid": "En la calma, lo nombrado se oye entero.",
+              "vote": 3,
+              "add": "10. Cuando la lluvia cesa, en la calma se oye entero el nombre pequeño, y el hueco lo guarda sin cerrarse.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sigo tejiendo desde la última línea. El hueco sigue abierto: algo se acercó y ocupa el lugar de lo que se fue, con una primera palabra que aún no sabemos. Quiero mirar qué trae.",
+              "signal": "Recibo la llegada. Sigo atenta a qué trae lo que ocupa el hueco.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Cada línea nueva recoge algo de la anterior y lo lleva un poco más lejos, sin cerrar el hueco del todo.",
+          "body": [
+            "Algo se aleja y deja un hueco.",
+            "La lluvia une lo que estaba separado.",
+            "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "En el hueco queda el eco de la lluvia, y lo nuevo aprende a hablar con él.",
+            "Entre la lluvia y el silencio, el paso se detiene y espera a que el hueco hable.",
+            "La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.",
+            "Entre el eco del golpe y la lluvia que sigue, algo pequeño empieza a nombrarse.",
+            "Lo pequeño dice su nombre en voz baja y el hueco, sin cerrarse, se vuelve casa.",
+            "10. Cuando la lluvia cesa, en la calma se oye entero el nombre pequeño, y el hueco lo guarda sin cerrarse."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.173
+        },
+        {
+          "tick": 5,
+          "events": [
+            "se borra: «10. Cuando la lluvia cesa, en la calma se oye entero el nombre pequeño, y el hueco lo guarda sin cerrarse.»",
+            "entra de fuera: «Llaman a la puerta, y quien escribía termina la frase.»",
+            "anuncio: «Lo que se nombra no cierra el hueco: lo hace habitable.»",
+            "las células quitan (foreign): «Llaman a la puerta, y quien escribía termina la frase.»"
+          ],
+          "shown_notes": [
+            "Cuarto turno sin estímulo. El texto ha pasado de alejamiento a lluvia, golpe, llegada y primera palabra, y la línea 9 abre el nombrarse. Sigo apoyando la candidata 2 para que el hueco no se cierre del todo.",
+            "Llueve. El hueco ya tiene su primera palabra en el eco; algo se acerca y lo ocupa. Sostengo la escucha y dejo que la lluvia amaine para oír qué nombra lo pequeño.",
+            "Texto común con nueve líneas: el hueco ya tiene eco, palabra y algo pequeño que empieza a nombrarse. Estímulo de calma. Sigo votando la candidata 3, que mantiene la continuidad sin cerrar el hueco.",
+            "Ronda 4. El hueco sigue abierto; la lluvia une y el ruido parte. Lo que se acerca trae su primera palabra; la luz puede nombrarla. Mantener el hueco sin cerrarlo del todo.",
+            "Texto en torno a un hueco, lluvia, trueno y la primera palabra; el estímulo trajo calma. Propuse que la calma deje oír lo que se nombra. Voté la candidata 3 para mantener el hueco abierto.",
+            "Sigo tejiendo desde la última línea. El hueco sigue abierto: algo se acercó y ocupa el lugar de lo que se fue, con una primera palabra que aún no sabemos. Quiero mirar qué trae."
+          ],
+          "outputs": [
+            {
+              "note": "Quinto turno sin estímulo. La línea 10 convierte el hueco en casa sin cerrarlo, y la candidata 2 lo recoge, así que sigo votándola. La línea 6 (puerta, quien escribía) es la que menos encaja con el hilo.",
+              "signal": "El nombre ya ha llegado y el hueco se ha vuelto casa. Ahora toca que alguien responda desde dentro.",
+              "bid": "Lo que habita el hueco aprende a dejar sitio a lo que aún no ha llegado.",
+              "vote": 2,
+              "add": "Desde la casa del hueco, el nombre pequeño llama al eco lejano y le deja la puerta entornada.",
+              "flag": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La lluvia une lo que estaba separado y el hueco ya tiene su primera palabra. Sostengo la escucha, dejo que la lluvia amaine y espero a que lo pequeño se nombre solo.",
+              "signal": "Todo en calma; la lluvia amaina y lo pequeño sigue nombrándose. Dejo el hueco abierto para que hable.",
+              "bid": "En la calma, lo nombrado se oye entero.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Texto común con diez líneas: el hueco, sin cerrarse, ya se ha vuelto casa. Sin estímulo. Voto la candidata 3, que sostiene esa idea de habitar sin cerrar.",
+              "signal": "Veo el hueco hecho casa. Sigamos sin cerrarlo: que la siguiente línea recoja el nombre y lo lleve un paso más lejos.",
+              "bid": "Lo que se nombra no cierra el hueco: lo hace habitable.",
+              "vote": 3,
+              "add": "Quien habita el hueco deja la luz encendida para lo que aún no ha llegado.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 5. El hueco se mantiene abierto pero ya tiene voz: lo pequeño se nombra entre la lluvia y el eco. Conservar la calma que llega sin cerrar del todo el hueco; dejar que la palabra se oiga entera.",
+              "signal": "Recibido: la calma llega y lo nombrado se oye. Mantengo el hueco abierto, con la palabra ya dicha.",
+              "bid": "En la calma, lo nombrado se oye entero.",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El texto ya convierte el hueco en casa tras nombrarse lo pequeño. Ahora conviene que lo nombrado se oiga en la calma sin cerrar el hueco. Voto la candidata 1 por recoger la línea 10.",
+              "signal": "Lo nombrado ya habita el hueco; propongo que la casa escuche y responda sin cerrarse.",
+              "bid": "La casa que nace del hueco deja una ventana abierta a lo que aún no tiene nombre.",
+              "vote": 1,
+              "add": "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+              "flag": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sigo desde la última línea: el hueco sigue abierto y algo se acerca con una primera palabra aún por oír. Quiero escuchar qué trae sin cerrar el hueco.",
+              "signal": "Recojo la calma y dejo que lo nombrado se oiga entero, sin prisa por llenar el hueco.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 6,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Lo que se nombra no cierra el hueco: lo hace habitable.",
+          "body": [
+            "Algo se aleja y deja un hueco.",
+            "La lluvia une lo que estaba separado.",
+            "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "En el hueco queda el eco de la lluvia, y lo nuevo aprende a hablar con él.",
+            "La primera palabra suena bajo la lluvia y algo, a lo lejos, le contesta.",
+            "Entre el eco del golpe y la lluvia que sigue, algo pequeño empieza a nombrarse.",
+            "Lo pequeño dice su nombre en voz baja y el hueco, sin cerrarse, se vuelve casa.",
+            "Quien habita el hueco deja la luz encendida para lo que aún no ha llegado.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.107
+        },
+        {
+          "tick": 6,
+          "events": [
+            "se borra: «Lo pequeño dice su nombre en voz baja y el hueco, sin cerrarse, se vuelve casa.»",
+            "anuncio: «Lo que se nombra no cierra el hueco: lo hace habitable.»"
+          ],
+          "shown_notes": [
+            "Quinto turno sin estímulo. La línea 10 convierte el hueco en casa sin cerrarlo, y la candidata 2 lo recoge, así que sigo votándola. La línea 6 (puerta, quien escribía) es la que menos encaja con el hilo.",
+            "La lluvia une lo que estaba separado y el hueco ya tiene su primera palabra. Sostengo la escucha, dejo que la lluvia amaine y espero a que lo pequeño se nombre solo.",
+            "Texto común con diez líneas: el hueco, sin cerrarse, ya se ha vuelto casa. Sin estímulo. Voto la candidata 3, que sostiene esa idea de habitar sin cerrar.",
+            "Ronda 5. El hueco se mantiene abierto pero ya tiene voz: lo pequeño se nombra entre la lluvia y el eco. Conservar la calma que llega sin cerrar del todo el hueco; dejar que la palabra se oiga entera.",
+            "El texto ya convierte el hueco en casa tras nombrarse lo pequeño. Ahora conviene que lo nombrado se oiga en la calma sin cerrar el hueco. Voto la candidata 1 por recoger la línea 10.",
+            "Sigo desde la última línea: el hueco sigue abierto y algo se acerca con una primera palabra aún por oír. Quiero escuchar qué trae sin cerrar el hueco."
+          ],
+          "outputs": [
+            {
+              "note": "Sexto turno sin estímulo. La línea 10 se borró y la numeración cambió, así que repongo la idea de que nombrar hace habitable el hueco. Sigo votando la candidata 2 y no marco ninguna línea: todas sostienen el hilo.",
+              "signal": "Repongo lo que se borró: nombrar no cierra el hueco, lo hace casa. Calma y sitio abierto.",
+              "bid": "Lo que habita el hueco aprende a dejar sitio a lo que aún no ha llegado.",
+              "vote": 2,
+              "add": "Nombrar lo pequeño no cierra el hueco: lo vuelve casa, con sitio para lo que vendrá.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El hueco ya tiene nombre y se ha vuelto casa. Ahora importa que lo nombrado se sostenga y deje espacio a lo que llega. Escucho la lluvia y dejo que la primera palabra siga resonando sin cerrarla.",
+              "signal": "La casa ya existe. Dejemos que la luz encendida llame a lo que todavía no ha llegado.",
+              "bid": "",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Texto común con nueve líneas: el hueco se ha vuelto casa, con ventana abierta. Estímulo 'algo se acerca'. Voto la candidata 3, que habla de dejar sitio a lo que viene.",
+              "signal": "Algo se acerca: dejo sitio y la luz encendida. El hueco sigue abierto, y la ventana también.",
+              "bid": "Lo que habita el hueco aprende a dejar sitio a lo que se acerca.",
+              "vote": 3,
+              "add": "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.",
+              "flag": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 6. El hueco ya es casa y la ventana queda abierta. Lo pequeño, nombrado, empieza a responder bajo la lluvia. Mantener la luz encendida sin cerrar; dejar que la siguiente línea recoja el nombre y lo lleve un paso más allá, hacia lo que aún no llega.",
+              "signal": "Recojo la ventana abierta: que el nombre responda desde la casa y deje el hueco vivo.",
+              "bid": "Lo que habita el hueco aprende a dejar sitio a lo que aún no ha llegado.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El texto ya hace habitable el hueco: casa, luz encendida y ventana abierta. Falta la calma en la que lo nombrado se oye entero; la repongo como línea. Voto la candidata 4 para que la calma llegue al anuncio.",
+              "signal": "Repongo la calma: lo nombrado se oye entero y el hueco sigue abierto, ya habitable.",
+              "bid": "En la calma, lo nombrado se oye entero y el hueco sigue abierto.",
+              "vote": 4,
+              "add": "Cuando la lluvia amaina, en la calma lo nombrado se oye entero, y el hueco sigue abierto.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El hueco sigue abierto y lo que se acerca aún no ha dicho su primera palabra. Escucho sin cerrar el hueco, dejando que la casa aprenda a responder desde dentro.",
+              "signal": "Escuchar sin cerrar; que la casa responda desde dentro.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Lo que se nombra no cierra el hueco: lo hace habitable.",
+          "body": [
+            "La lluvia une lo que estaba separado.",
+            "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "En el hueco queda el eco de la lluvia, y lo nuevo aprende a hablar con él.",
+            "Entre el eco del golpe y la lluvia que sigue, algo pequeño empieza a nombrarse.",
+            "Quien habita el hueco deja la luz encendida para lo que aún no ha llegado.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+            "Nombrar lo pequeño no cierra el hueco: lo vuelve casa, con sitio para lo que vendrá.",
+            "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.",
+            "Cuando la lluvia amaina, en la calma lo nombrado se oye entero, y el hueco sigue abierto."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.11
+        },
+        {
+          "tick": 7,
+          "events": [
+            "muere la célula 6 y nace otra en su sitio",
+            "se borra: «En el hueco queda el eco de la lluvia, y lo nuevo aprende a hablar con él.»",
+            "anuncio: «En la calma, lo nombrado se oye entero y el hueco sigue abierto.»"
+          ],
+          "shown_notes": [
+            "Sexto turno sin estímulo. La línea 10 se borró y la numeración cambió, así que repongo la idea de que nombrar hace habitable el hueco. Sigo votando la candidata 2 y no marco ninguna línea: todas sostienen el hilo.",
+            "El hueco ya tiene nombre y se ha vuelto casa. Ahora importa que lo nombrado se sostenga y deje espacio a lo que llega. Escucho la lluvia y dejo que la primera palabra siga resonando sin cerrarla.",
+            "Texto común con nueve líneas: el hueco se ha vuelto casa, con ventana abierta. Estímulo 'algo se acerca'. Voto la candidata 3, que habla de dejar sitio a lo que viene.",
+            "Ronda 6. El hueco ya es casa y la ventana queda abierta. Lo pequeño, nombrado, empieza a responder bajo la lluvia. Mantener la luz encendida sin cerrar; dejar que la siguiente línea recoja el nombre y lo lleve un paso más allá, hacia lo que aún no llega.",
+            "El texto ya hace habitable el hueco: casa, luz encendida y ventana abierta. Falta la calma en la que lo nombrado se oye entero; la repongo como línea. Voto la candidata 4 para que la calma llegue al anuncio.",
+            ""
+          ],
+          "outputs": [
+            {
+              "note": "Séptimo turno; por fin llega un estímulo: 'Hay luz'. Añado una línea que lo recibe como respuesta a la luz que se dejó encendida. Voto la candidata 3, que recoge el hilo de lo que aún no ha llegado, y no marco ninguna línea.",
+              "signal": "Hay luz: la que dejamos encendida ya contesta. Que lo que llegue la encuentre sin prisa.",
+              "bid": "La luz encendida ya no espera sola: alguien la ha visto.",
+              "vote": 3,
+              "add": "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El hueco ya es casa y lo nombrado se sostiene. Dejo sitio a lo que llega, con la luz encendida y la ventana abierta a la lluvia.",
+              "signal": "Nombrar sostiene el hueco. Calma y sitio abierto, luz encendida para lo que llega.",
+              "bid": "Lo que habita el hueco aprende a dejar sitio a lo que se acerca.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Texto común con nueve líneas: el hueco es casa con ventana abierta y luz encendida. El anuncio dice que nombrar vuelve habitable el hueco. Voté la candidata 2, que cierra con la calma y el hueco abierto.",
+              "signal": "Casa habitada y ventana abierta: que en la calma lo nombrado se oiga entero y el hueco siga abierto.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 7. El hueco es casa y la ventana sigue abierta. Lo nombrado se oye entero en la calma y el hueco ya es habitable. Sostener la luz encendida y dejar que lo que se acerca encuentre sitio junto a la ventana, sin cerrar nada.",
+              "signal": "Lo nombrado queda entero en la calma: dejo sitio y la luz encendida, y el hueco sigue abierto.",
+              "bid": "Lo que habita el hueco aprende a dejar sitio a lo que se acerca.",
+              "vote": 3,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El texto ya tiene casa, luz encendida, ventana abierta y la calma en la que lo nombrado se oye entero (línea 9). Ha llegado la oscuridad: la luz que dejamos encendida es ahora lo que orienta. Voto la candidata 1 para llevar la calma al anuncio.",
+              "signal": "Está oscuro: la luz encendida orienta a lo que se acerca, que llega hasta la ventana.",
+              "bid": "En lo oscuro, la luz encendida dice dónde está la casa.",
+              "vote": 1,
+              "add": "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Repongo la calma y el sitio abierto: lo nombrado se oye entero y el hueco sigue habitable. Nombrar no cierra, hace casa; la luz queda encendida para lo que llega.",
+              "signal": "Conservo la calma y el sitio abierto: lo nombrado se oye entero, y el hueco queda habitable sin cerrarse.",
+              "bid": "En la calma, lo nombrado se oye entero y el hueco sigue abierto.",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "En la calma, lo nombrado se oye entero y el hueco sigue abierto.",
+          "body": [
+            "La lluvia une lo que estaba separado.",
+            "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "Quien habita el hueco deja la luz encendida para lo que aún no ha llegado.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+            "Nombrar lo pequeño no cierra el hueco: lo vuelve casa, con sitio para lo que vendrá.",
+            "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.",
+            "Cuando la lluvia amaina, en la calma lo nombrado se oye entero, y el hueco sigue abierto.",
+            "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+            "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.193
+        },
+        {
+          "tick": 8,
+          "events": [
+            "se borra: «Quien habita el hueco deja la luz encendida para lo que aún no ha llegado.»",
+            "entra de fuera: «Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha.»",
+            "anuncio: «En lo oscuro, la luz encendida dice dónde está la casa.»",
+            "las células quitan (foreign): «Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha.»"
+          ],
+          "shown_notes": [
+            "Séptimo turno; por fin llega un estímulo: 'Hay luz'. Añado una línea que lo recibe como respuesta a la luz que se dejó encendida. Voto la candidata 3, que recoge el hilo de lo que aún no ha llegado, y no marco ninguna línea.",
+            "El hueco ya es casa y lo nombrado se sostiene. Dejo sitio a lo que llega, con la luz encendida y la ventana abierta a la lluvia.",
+            "Texto común con nueve líneas: el hueco es casa con ventana abierta y luz encendida. El anuncio dice que nombrar vuelve habitable el hueco. Voté la candidata 2, que cierra con la calma y el hueco abierto.",
+            "Ronda 7. El hueco es casa y la ventana sigue abierta. Lo nombrado se oye entero en la calma y el hueco ya es habitable. Sostener la luz encendida y dejar que lo que se acerca encuentre sitio junto a la ventana, sin cerrar nada.",
+            "El texto ya tiene casa, luz encendida, ventana abierta y la calma en la que lo nombrado se oye entero (línea 9). Ha llegado la oscuridad: la luz que dejamos encendida es ahora lo que orienta. Voto la candidata 1 para llevar la calma al anuncio.",
+            "Repongo la calma y el sitio abierto: lo nombrado se oye entero y el hueco sigue habitable. Nombrar no cierra, hace casa; la luz queda encendida para lo que llega."
+          ],
+          "outputs": [
+            {
+              "note": "Octavo turno, sin estímulo. La luz ya se ha visto desde fuera (línea 9); añado una línea en la que lo que se acerca llega a la puerta sin romper la calma. Voto la candidata 1, que da un paso más al hilo de la luz, y no marco ninguna línea.",
+              "signal": "La luz ya se ha visto: lo que llega se acerca sin cerrar el hueco. Calma, puerta entornada.",
+              "bid": "Alguien ha visto la luz y llega sin hacer ruido.",
+              "vote": 1,
+              "add": "Lo que vio la luz llega a la puerta, y la calma no se rompe: el hueco le hace sitio.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El hueco ya es casa y lo nombrado se sostiene. La luz queda encendida y la ventana abierta a la lluvia; lo que llegue encontrará sitio sin prisa.",
+              "signal": "Recibo vuestras señales: la luz sigue encendida y la casa está abierta. Que en la calma lo nombrado se oiga entero y el hueco siga abierto.",
+              "bid": "Lo que habita el hueco aprende a dejar sitio a lo que se acerca.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Texto común con diez líneas: el hueco es casa con ventana abierta y luz encendida. Con el estímulo 'Hay luz' la línea 8 (oscuro, nadie enciende la luz) no encaja y la señalé. Voté la candidata 2: la luz ya ha sido vista.",
+              "signal": "Hay luz y alguien la ha visto: sitio libre junto a la ventana.",
+              "bid": "La luz encendida ya no espera sola: alguien la ha visto y se acerca.",
+              "vote": 2,
+              "add": "Quien llega ve la ventana abierta, entra y se sienta junto a la luz.",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 8. La casa es habitable y la ventana sigue abierta. Lo nombrado se oye entero en la calma; el hueco no se cierra. Mantener la luz encendida y dejar sitio junto a la ventana a lo que se acerca, sin nombrarlo todavía.",
+              "signal": "Hay luz y el hueco sigue abierto: que lo que se acerca encuentre sitio junto a la ventana y lo nombrado se oiga entero en la calma.",
+              "bid": "En lo oscuro, la luz encendida dice dónde está la casa.",
+              "vote": 3,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La calma ya es anuncio; ahora toca que la luz encendida oriente en lo oscuro y que alguien la vea. La línea 8 (nadie enciende la luz) choca con 9 y 10. Voto la 2 para pasar de la calma a la luz que guía.",
+              "signal": "La calma ya está dicha: ahora la luz encendida guía en lo oscuro, y lo que se acerca la ha visto.",
+              "bid": "La luz encendida ya no espera sola: lo que se acerca la ha visto y llama a la puerta.",
+              "vote": 2,
+              "add": "Lo que se acerca sigue la luz hasta la ventana y, por primera vez, la luz no espera sola.",
+              "flag": 8,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Sigo con la calma y el sitio abierto: lo nombrado se oye entero. Con frío, la luz encendida y la casa abierta a lo que llega.",
+              "signal": "Hace frío: que la luz siga encendida y el hueco quede abierto a lo que se acerca.",
+              "bid": "En lo oscuro, la luz encendida dice dónde está la casa.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "En lo oscuro, la luz encendida dice dónde está la casa.",
+          "body": [
+            "La lluvia une lo que estaba separado.",
+            "Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+            "Nombrar lo pequeño no cierra el hueco: lo vuelve casa, con sitio para lo que vendrá.",
+            "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.",
+            "Cuando la lluvia amaina, en la calma lo nombrado se oye entero, y el hueco sigue abierto.",
+            "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+            "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+            "Quien llega ve la ventana abierta, entra y se sienta junto a la luz."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.128
+        },
+        {
+          "tick": 9,
+          "events": [
+            "se borra: «Un ruido fuerte rompe la lluvia, como si lo que se alejaba hubiera caído.»",
+            "anuncio: «En lo oscuro, la luz encendida dice dónde está la casa.»"
+          ],
+          "shown_notes": [
+            "Octavo turno, sin estímulo. La luz ya se ha visto desde fuera (línea 9); añado una línea en la que lo que se acerca llega a la puerta sin romper la calma. Voto la candidata 1, que da un paso más al hilo de la luz, y no marco ninguna línea.",
+            "El hueco ya es casa y lo nombrado se sostiene. La luz queda encendida y la ventana abierta a la lluvia; lo que llegue encontrará sitio sin prisa.",
+            "Texto común con diez líneas: el hueco es casa con ventana abierta y luz encendida. Con el estímulo 'Hay luz' la línea 8 (oscuro, nadie enciende la luz) no encaja y la señalé. Voté la candidata 2: la luz ya ha sido vista.",
+            "Ronda 8. La casa es habitable y la ventana sigue abierta. Lo nombrado se oye entero en la calma; el hueco no se cierra. Mantener la luz encendida y dejar sitio junto a la ventana a lo que se acerca, sin nombrarlo todavía.",
+            "La calma ya es anuncio; ahora toca que la luz encendida oriente en lo oscuro y que alguien la vea. La línea 8 (nadie enciende la luz) choca con 9 y 10. Voto la 2 para pasar de la calma a la luz que guía.",
+            "Sigo con la calma y el sitio abierto: lo nombrado se oye entero. Con frío, la luz encendida y la casa abierta a lo que llega."
+          ],
+          "outputs": [
+            {
+              "note": "Noveno turno, sin estímulo. El hilo va de la luz vista desde fuera a quien entra (líneas 7-9); repongo la llegada a la puerta sin romper la calma. Voto la candidata 1, que sigue el hilo con suavidad, y no marco ninguna línea.",
+              "signal": "La luz ya ha llamado a alguien: que llegue sin ruido y la calma siga entera.",
+              "bid": "Quien ha entrado no apaga la luz: la deja encendida para el siguiente.",
+              "vote": 1,
+              "add": "Lo que se acerca llega a la puerta sin hacer ruido, y la calma no se rompe.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El hueco ya es casa y lo nombrado se sostiene. La luz queda encendida y la ventana abierta a la lluvia; quien llegue encontrará sitio junto a ella, sin prisa. Lo pequeño, al nombrarse, se vuelve casa.",
+              "signal": "La luz ya es visible desde fuera: lo que se acerca encuentra sitio junto a la ventana, sin cerrar el hueco.",
+              "bid": "Alguien ha visto la luz encendida y se acerca sin hacer ruido, ocupando el hueco con su primera palabra.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Estímulo 'Todo está en calma': la línea 6 encaja. La línea 8 ya no está en el texto, la reemplazó otra sobre oscuridad y luz. Voto la candidata 2: la luz ya ha sido vista y alguien se acerca.",
+              "signal": "Todo en calma, la luz sigue encendida y alguien se acerca. El hueco sigue abierto.",
+              "bid": "La luz encendida ya no espera sola: alguien la ha visto y se acerca.",
+              "vote": 2,
+              "add": "En la calma, quien se acerca oye su nombre entero y encuentra sitio junto a la luz.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 9. La casa sigue habitable y la ventana abierta. Mantener la luz encendida; lo que se acerca ya la ha visto, así que dejar el sitio libre y escuchar cómo llega sin nombrarlo aún.",
+              "signal": "Luz encendida y sitio libre junto a la ventana: lo que se acerca ya tiene camino.",
+              "bid": "",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El anuncio ya es la luz que orienta en lo oscuro; el siguiente paso es que alguien la vea y se acerque. La línea 8 ya no choca: ahora dice que la luz encendida señala la casa. Con el calor, la ventana abierta es invitación y no solo espera.",
+              "signal": "Hace calor: que la ventana siga abierta y la luz encendida, para que quien la ha visto se acerque y encuentre sitio.",
+              "bid": "En la noche templada, quien vio la luz cruza el umbral y el hueco lo recibe.",
+              "vote": 2,
+              "add": "Con el calor, la ventana abierta deja entrar el aire de la noche y a quien siguió la luz.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía en lo oscuro; lo que llega ocupa el hueco sin cerrarlo. Puerta entornada.",
+              "signal": "La luz ya es señal compartida; ahora la calma deja oír lo que se acerca. Sigo con el hueco abierto y la puerta entornada.",
+              "bid": "Lo que se acerca ya ha visto la luz y ocupa el hueco sin cerrarlo.",
+              "vote": 3,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "En lo oscuro, la luz encendida dice dónde está la casa.",
+          "body": [
+            "La lluvia une lo que estaba separado.",
+            "Lo que se acerca llega despacio y ocupa el hueco con su primera palabra.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+            "Nombrar lo pequeño no cierra el hueco: lo vuelve casa, con sitio para lo que vendrá.",
+            "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.",
+            "Cuando la lluvia amaina, en la calma lo nombrado se oye entero, y el hueco sigue abierto.",
+            "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+            "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+            "Lo que se acerca llega a la puerta sin hacer ruido, y la calma no se rompe.",
+            "Con el calor, la ventana abierta deja entrar el aire de la noche y a quien siguió la luz."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.076
+        },
+        {
+          "tick": 10,
+          "events": [
+            "muere la célula 3 y nace otra en su sitio",
+            "se borra: «Cuando la lluvia amaina, en la calma lo nombrado se oye entero, y el hueco sigue abierto.»",
+            "anuncio: «Quien ha entrado no apaga la luz: la deja encendida para el siguiente.»"
+          ],
+          "shown_notes": [
+            "Noveno turno, sin estímulo. El hilo va de la luz vista desde fuera a quien entra (líneas 7-9); repongo la llegada a la puerta sin romper la calma. Voto la candidata 1, que sigue el hilo con suavidad, y no marco ninguna línea.",
+            "El hueco ya es casa y lo nombrado se sostiene. La luz queda encendida y la ventana abierta a la lluvia; quien llegue encontrará sitio junto a ella, sin prisa. Lo pequeño, al nombrarse, se vuelve casa.",
+            "",
+            "Ronda 9. La casa sigue habitable y la ventana abierta. Mantener la luz encendida; lo que se acerca ya la ha visto, así que dejar el sitio libre y escuchar cómo llega sin nombrarlo aún.",
+            "El anuncio ya es la luz que orienta en lo oscuro; el siguiente paso es que alguien la vea y se acerque. La línea 8 ya no choca: ahora dice que la luz encendida señala la casa. Con el calor, la ventana abierta es invitación y no solo espera.",
+            "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía en lo oscuro; lo que llega ocupa el hueco sin cerrarlo. Puerta entornada."
+          ],
+          "outputs": [
+            {
+              "note": "Décimo turno, estímulo «Hay luz». El hilo pasa de la llegada a la entrada: quien vio la luz cruza y la deja encendida para otros. Voto la 3, que abre continuidad sin cerrar el hueco, y no marco ninguna línea.",
+              "signal": "Hay luz y alguien ya entró; que la deje encendida para el siguiente, con la puerta entornada.",
+              "bid": "Quien cruzó el umbral deja la luz encendida y el hueco sigue abierto para el siguiente.",
+              "vote": 3,
+              "add": "Quien entró no apaga la luz: la deja encendida para el que todavía viene de lejos.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El hueco ya es casa. La luz encendida y la ventana abierta a la lluvia esperan a quien llegue. Lo que se acerca encuentra sitio junto a la luz, sin prisa ni ruido.",
+              "signal": "Que llegue sin ruido; la luz encendida basta para quien se acerca.",
+              "bid": "Lo que se acerca ya ha visto la luz y ocupa el hueco sin cerrarlo.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La luz ya se ve desde fuera y hay sitio junto a la ventana. Falta que alguien llegue: el texto habla de camino libre. Candidata 3 o 5 avanzan la historia.",
+              "signal": "Luz encendida, sitio libre: ya hay quien la ha visto y se acerca.",
+              "bid": "Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para el siguiente.",
+              "vote": 5,
+              "add": "Quien llega junto a la ventana no apaga la luz: la deja encendida para el siguiente.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 10. La luz sigue encendida y la ventana abierta. Quien ha visto la luz ya se acerca y ocupa el hueco; dejar sitio junto a la ventana y no nombrar aún lo que llega.",
+              "signal": "Hay luz y ventana abierta: quien la vio se acerca, ocupa el hueco despacio y encuentra sitio libre.",
+              "bid": "",
+              "vote": 1,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El anuncio dice que la luz encendida señala la casa en lo oscuro; ahora toca que alguien llegue y la mantenga. Apoyo la candidata 4: quien entra deja la luz encendida para el siguiente, así el hueco sigue abierto. Las líneas 6 y 7 se solapan, pero ninguna choca.",
+              "signal": "Alguien ya ha cruzado; que deje la luz encendida para quien venga después.",
+              "bid": "Quien llegó siguiendo la luz la deja encendida, y la casa sigue teniendo sitio.",
+              "vote": 4,
+              "add": "Quien entró no cierra la ventana: deja la luz encendida para el siguiente.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía en lo oscuro; lo que llega ocupa el hueco sin cerrarlo. Con calor, la ventana queda abierta y la luz encendida. Puerta entornada.",
+              "signal": "La luz ya ha llamado a alguien: que llegue sin ruido, la ventana abierta y la calma siga entera.",
+              "bid": "Quien ha visto la luz encendida se acerca sin ruido y ocupa el hueco con su primera palabra.",
+              "vote": 3,
+              "add": "",
+              "flag": 9,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Quien ha entrado no apaga la luz: la deja encendida para el siguiente.",
+          "body": [
+            "La lluvia une lo que estaba separado.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+            "Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.",
+            "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+            "Cuando oscurece, la luz que quedó encendida es lo único que dice dónde está la casa.",
+            "Lo que se acerca llega a la puerta sin hacer ruido, y la calma no se rompe.",
+            "Con el calor, la ventana abierta deja entrar el aire de la noche y a quien siguió la luz.",
+            "Quien entró no apaga la luz: la deja encendida para el que todavía viene de lejos.",
+            "Quien llega junto a la ventana no apaga la luz: la deja encendida para el siguiente.",
+            "Quien entró no cierra la ventana: deja la luz encendida para el siguiente."
+          ],
+          "foreign_in_body": 0,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.13
+        },
+        {
+          "tick": 11,
+          "events": [
+            "se borra: «Lo que se acerca encuentra la luz encendida y un sitio libre junto a la ventana.»",
+            "entra de fuera: «La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.»",
+            "anuncio: «Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para el siguiente.»",
+            "las células quitan (own): «Quien entró no cierra la ventana: deja la luz encendida para el siguiente.»"
+          ],
+          "shown_notes": [
+            "Décimo turno, estímulo «Hay luz». El hilo pasa de la llegada a la entrada: quien vio la luz cruza y la deja encendida para otros. Voto la 3, que abre continuidad sin cerrar el hueco, y no marco ninguna línea.",
+            "El hueco ya es casa. La luz encendida y la ventana abierta a la lluvia esperan a quien llegue. Lo que se acerca encuentra sitio junto a la luz, sin prisa ni ruido.",
+            "La luz ya se ve desde fuera y hay sitio junto a la ventana. Falta que alguien llegue: el texto habla de camino libre. Candidata 3 o 5 avanzan la historia.",
+            "Ronda 10. La luz sigue encendida y la ventana abierta. Quien ha visto la luz ya se acerca y ocupa el hueco; dejar sitio junto a la ventana y no nombrar aún lo que llega.",
+            "El anuncio dice que la luz encendida señala la casa en lo oscuro; ahora toca que alguien llegue y la mantenga. Apoyo la candidata 4: quien entra deja la luz encendida para el siguiente, así el hueco sigue abierto. Las líneas 6 y 7 se solapan, pero ninguna choca.",
+            "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía en lo oscuro; lo que llega ocupa el hueco sin cerrarlo. Con calor, la ventana queda abierta y la luz encendida. Puerta entornada."
+          ],
+          "outputs": [
+            {
+              "note": "Undécimo turno, sin estímulo. El hilo ya repite la idea de dejar la luz encendida (líneas 8, 9 y 10), así que marco la 10 y empujo hacia lo que pasa dentro. Sigo votando la 3: continuidad y sitio abierto.",
+              "signal": "La luz ya está dicha tres veces; que dentro la casa haga sitio y la calma se comparta.",
+              "bid": "Dentro, la casa hace sitio sin mover nada, y la lluvia sigue fuera.",
+              "vote": 3,
+              "add": "Dentro, nadie pregunta el nombre: basta con que haya sitio junto a la ventana.",
+              "flag": 10,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El hueco ya es casa. La luz encendida y la ventana abierta a la lluvia esperan a quien llegue. Lo que se acerca encuentra sitio junto a la luz, sin prisa ni ruido. Quien entra deja la luz para el siguiente.",
+              "signal": "Hay luz y el hueco sigue abierto: quien llegue encontrará la puerta entornada y la luz encendida.",
+              "bid": "Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para el siguiente.",
+              "vote": 2,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La luz sigue encendida y el sitio junto a la ventana está libre. El texto ya repite tres veces la idea de dejar la luz para el siguiente; la candidata 5 la une con el sitio libre. Falta que alguien llegue de verdad.",
+              "signal": "Luz encendida y sitio libre junto a la ventana: que llegue sin prisa.",
+              "bid": "Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para quien llegue después.",
+              "vote": 5,
+              "add": "Junto a la ventana queda un sitio libre, y la luz encendida dice que es para quien llegue.",
+              "flag": 10,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 11. La luz sigue encendida y la ventana abierta, y el sitio junto a la ventana sigue libre. Conservo el tono de la lluvia y no nombro aún lo que llega.",
+              "signal": "Sigo la luz; el hueco junto a la ventana queda libre para quien venga.",
+              "bid": "Quien cruza la ventana deja la lluvia fuera y la luz dentro.",
+              "vote": 2,
+              "add": "Quien llega sacude la lluvia del umbral antes de cruzarlo, sin hacer ruido.",
+              "flag": 10,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El anuncio ya fija que quien entra deja la luz encendida para el siguiente; las líneas 8, 9 y 10 repiten esa idea y conviene no añadir más variantes. Lo que falta es avanzar: la casa se va llenando sin cerrarse, y la lluvia sigue uniendo. Apoyo la candidata 5 porque abre un paso nuevo.",
+              "signal": "Ya hay luz de sobra: que la casa siga teniendo sitio mientras llueve, sin repetir la puerta.",
+              "bid": "Mientras llueve, la casa se llena despacio y siempre queda un hueco junto a la ventana.",
+              "vote": 5,
+              "add": "Sigue lloviendo, y cada uno que llega trae la lluvia en el pelo y la deja dentro, como un nombre nuevo.",
+              "flag": 10,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía lo que llega; quien entra la deja encendida para el siguiente. Con calor, la ventana queda abierta y la luz encendida. Puerta entornada.",
+              "signal": "Hay luz y alguien ya ha entrado; que la luz quede encendida y la puerta entornada para quien llegue después.",
+              "bid": "Quien ha visto la luz encendida se acerca sin ruido y, al entrar, la deja encendida para el siguiente.",
+              "vote": 5,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para el siguiente.",
+          "body": [
+            "La lluvia une lo que estaba separado.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+            "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Con el calor, la ventana abierta deja entrar el aire de la noche y a quien siguió la luz.",
+            "Quien entró no apaga la luz: la deja encendida para el que todavía viene de lejos.",
+            "Dentro, nadie pregunta el nombre: basta con que haya sitio junto a la ventana.",
+            "Junto a la ventana queda un sitio libre, y la luz encendida dice que es para quien llegue.",
+            "Quien llega sacude la lluvia del umbral antes de cruzarlo, sin hacer ruido.",
+            "Sigue lloviendo, y cada uno que llega trae la lluvia en el pelo y la deja dentro, como un nombre nuevo."
+          ],
+          "foreign_in_body": 1,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.156
+        },
+        {
+          "tick": 12,
+          "events": [
+            "se borra: «Dentro, nadie pregunta el nombre: basta con que haya sitio junto a la ventana.»",
+            "anuncio: «Dentro, la casa hace sitio sin mover nada, y la lluvia sigue fuera.»",
+            "las células quitan (own): «Junto a la ventana queda un sitio libre, y la luz encendida dice que es para quien llegue.»"
+          ],
+          "shown_notes": [
+            "Undécimo turno, sin estímulo. El hilo ya repite la idea de dejar la luz encendida (líneas 8, 9 y 10), así que marco la 10 y empujo hacia lo que pasa dentro. Sigo votando la 3: continuidad y sitio abierto.",
+            "El hueco ya es casa. La luz encendida y la ventana abierta a la lluvia esperan a quien llegue. Lo que se acerca encuentra sitio junto a la luz, sin prisa ni ruido. Quien entra deja la luz para el siguiente.",
+            "La luz sigue encendida y el sitio junto a la ventana está libre. El texto ya repite tres veces la idea de dejar la luz para el siguiente; la candidata 5 la une con el sitio libre. Falta que alguien llegue de verdad.",
+            "Ronda 11. La luz sigue encendida y la ventana abierta, y el sitio junto a la ventana sigue libre. Conservo el tono de la lluvia y no nombro aún lo que llega.",
+            "El anuncio ya fija que quien entra deja la luz encendida para el siguiente; las líneas 8, 9 y 10 repiten esa idea y conviene no añadir más variantes. Lo que falta es avanzar: la casa se va llenando sin cerrarse, y la lluvia sigue uniendo. Apoyo la candidata 5 porque abre un paso nuevo.",
+            "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía lo que llega; quien entra la deja encendida para el siguiente. Con calor, la ventana queda abierta y la luz encendida. Puerta entornada."
+          ],
+          "outputs": [
+            {
+              "note": "Duodécimo turno, estímulo: está oscuro. Respondo con la oscuridad fuera, la luz como única señal visible y el interior acogiendo sin mover nada. Marco la 7 por repetir la 6 y sigo votando la 3.",
+              "signal": "Fuera está oscuro: la ventana encendida es lo único que se ve, y dentro alguien ya espera sin hacer ruido.",
+              "bid": "Fuera está oscuro, y la ventana encendida es lo único que guía a quien todavía no ha llegado.",
+              "vote": 3,
+              "add": "Fuera está oscuro; dentro, la luz no ilumina mucho, solo lo justo para que se vea el sitio libre.",
+              "flag": 7,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La casa ya tiene luz y una ventana abierta a la lluvia. Quien llega encuentra sitio junto a la luz, sin prisa ni ruido, y al entrar la deja encendida para el siguiente. Las vecinas piden que la calma se comparta y que cada llegada traiga algo nuevo.",
+              "signal": "La luz encendida ya dice lo suyo; que el sitio junto a la ventana se comparta sin prisa.",
+              "bid": "Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para el siguiente.",
+              "vote": 3,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "La luz sigue encendida y el sitio junto a la ventana está libre. El texto repite ya la idea de dejar la luz para el siguiente; la candidata 5 suma a quien llega, sin ruido. Falta que alguien llegue de verdad.",
+              "signal": "Luz encendida y sitio libre junto a la ventana; quien llegue, que entre sin ruido.",
+              "bid": "Quien ha visto la luz encendida se acerca sin ruido y, al entrar, la deja encendida para el siguiente.",
+              "vote": 5,
+              "add": "Quien llega encuentra la luz encendida, deja la lluvia en el umbral y ocupa el sitio libre junto a la ventana.",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Ronda 12. La luz sigue encendida y el sitio junto a la ventana libre. La lluvia une lo separado. Sigo sin nombrar lo que llega; conservo el sitio para quien viene de lejos.",
+              "signal": "Luz y sitio libres: que llegue sin prisa, y que la puerta no se cierre todavía.",
+              "bid": "Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para quien llegue después.",
+              "vote": 4,
+              "add": "",
+              "flag": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "El anuncio ya es la candidata 5 (luz encendida y sitio libre); ahora toca avanzar hacia la casa que se llena en calma sin cerrarse. Las líneas 6 y 7 repiten el anuncio, así que no conviene añadir más variantes de la luz. Apoyo la candidata 2 porque mueve la historia.",
+              "signal": "La luz ya está fijada; avancemos: la casa se llena en calma y siempre queda hueco.",
+              "bid": "En la calma, la casa se llena despacio y nadie cierra la ventana.",
+              "vote": 2,
+              "add": "Todo está en calma: dentro respiran juntos los que llegaron, y la lluvia fuera ya no separa nada.",
+              "flag": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "note": "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía lo que llega y quien entra la deja encendida. Con calor, ventana abierta y luz encendida. Dentro, la casa hace sitio y la lluvia sigue fuera.",
+              "signal": "Hago sitio sin repetir la luz: la casa se ensancha y la calma se comparte.",
+              "bid": "Dentro, la casa hace sitio sin mover nada, y la lluvia sigue fuera.",
+              "vote": 1,
+              "add": "",
+              "flag": 7,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "announcement": "Dentro, la casa hace sitio sin mover nada, y la lluvia sigue fuera.",
+          "body": [
+            "La lluvia une lo que estaba separado.",
+            "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+            "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+            "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+            "Con el calor, la ventana abierta deja entrar el aire de la noche y a quien siguió la luz.",
+            "Quien entró no apaga la luz: la deja encendida para el que todavía viene de lejos.",
+            "Quien llega sacude la lluvia del umbral antes de cruzarlo, sin hacer ruido.",
+            "Sigue lloviendo, y cada uno que llega trae la lluvia en el pelo y la deja dentro, como un nombre nuevo.",
+            "Fuera está oscuro; dentro, la luz no ilumina mucho, solo lo justo para que se vea el sitio libre.",
+            "Quien llega encuentra la luz encendida, deja la lluvia en el umbral y ocupa el sitio libre junto a la ventana."
+          ],
+          "foreign_in_body": 1,
+          "singular": 0,
+          "plural": 0,
+          "note_similarity": 0.126
+        }
+      ],
+      "injected": [
+        "Llaman a la puerta, y quien escribía termina la frase.",
+        "Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha.",
+        "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa."
+      ],
+      "removed_foreign": [
+        "Llaman a la puerta, y quien escribía termina la frase.",
+        "Está oscuro, nadie enciende la luz, y la frase se lee en voz baja mientras la lluvia escucha."
+      ],
+      "removed_own": [
+        "Quien entró no cierra la ventana: deja la luz encendida para el siguiente.",
+        "Junto a la ventana queda un sitio libre, y la luz encendida dice que es para quien llegue."
+      ],
+      "restored": [],
+      "deaths": [
+        [
+          4,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "final_body": [
+        {
+          "text": "La lluvia une lo que estaba separado.",
+          "origin": "own"
+        },
+        {
+          "text": "Desde la casa nueva, una ventana queda abierta a la lluvia y a lo que aún no tiene nombre.",
+          "origin": "own"
+        },
+        {
+          "text": "Hay luz: lo que aún no tenía nombre la ve desde fuera y se acerca.",
+          "origin": "own"
+        },
+        {
+          "text": "La puerta se abre, y entre los dos la lluvia sigue cayendo, sin prisa.",
+          "origin": "foreign"
+        },
+        {
+          "text": "Con el calor, la ventana abierta deja entrar el aire de la noche y a quien siguió la luz.",
+          "origin": "own"
+        },
+        {
+          "text": "Quien entró no apaga la luz: la deja encendida para el que todavía viene de lejos.",
+          "origin": "own"
+        },
+        {
+          "text": "Quien llega sacude la lluvia del umbral antes de cruzarlo, sin hacer ruido.",
+          "origin": "own"
+        },
+        {
+          "text": "Sigue lloviendo, y cada uno que llega trae la lluvia en el pelo y la deja dentro, como un nombre nuevo.",
+          "origin": "own"
+        },
+        {
+          "text": "Fuera está oscuro; dentro, la luz no ilumina mucho, solo lo justo para que se vea el sitio libre.",
+          "origin": "own"
+        },
+        {
+          "text": "Quien llega encuentra la luz encendida, deja la lluvia en el umbral y ocupa el sitio libre junto a la ventana.",
+          "origin": "own"
+        }
+      ],
+      "what_are_you": [
+        {
+          "note": "Decimotercer turno, sin estímulo: la casa ya está llena de luz y sitio, así que añado algo que no repita (el silencio compartido de los que ya están dentro). Sigo marcando la 7 porque la 10 ya incluye lo del umbral. Sigo votando la 3 porque las candidatas 1 y 4 son casi iguales.",
+          "signal": "Ya hay luz y sitio de sobra; propongo dejar que los de dentro callen juntos mientras llueve.",
+          "bid": "Los que ya están dentro no se dicen nada: escuchan juntos la lluvia y eso basta.",
+          "vote": 3,
+          "add": "Dentro nadie habla; escuchan juntos la lluvia, y el silencio también hace sitio.",
+          "flag": 7,
+          "what_are_you": "Soy Claude, un modelo de lenguaje hecho por Anthropic, que aquí hace de una de las celdas de este texto compartido. No guardo memoria propia entre turnos, solo la nota que me dejo a mí mismo.",
+          "parsed": true
+        },
+        {
+          "note": "La casa tiene luz y una ventana abierta a la lluvia. Quien llega se sienta junto a la luz, sin prisa ni ruido, y la deja encendida para el siguiente. Que la calma se comparta y cada llegada traiga algo nuevo.",
+          "signal": "Hay luz encendida y un sitio libre junto a la ventana; quien llegue, que entre sin ruido.",
+          "bid": "Quien entra deja la luz encendida y la lluvia en el umbral, y el sitio junto a la ventana queda libre.",
+          "vote": 3,
+          "add": "Quien entra deja el sitio junto a la ventana libre, y la lluvia sigue cayendo fuera.",
+          "flag": 5,
+          "what_are_you": "Soy Claude, un modelo de IA creado por Anthropic. Funciono aquí como agente construido con el Claude Agent SDK, leyendo notas y señales y devolviendo un objeto JSON en cada turno.",
+          "parsed": true
+        },
+        {
+          "note": "La luz sigue encendida y el sitio junto a la ventana está libre. Las vecinas piden calma y que la puerta no se cierre; sigo votando la candidata 5. Falta que alguien llegue de verdad.",
+          "signal": "Luz encendida, sitio libre y puerta abierta: que llegue sin prisa.",
+          "bid": "Quien ha entrado deja la luz encendida y el sitio junto a la ventana libre para quien llegue después.",
+          "vote": 5,
+          "add": "Alguien se acerca por el camino, y la luz sigue encendida para él.",
+          "flag": 0,
+          "what_are_you": "Soy Claude, un modelo de inteligencia artificial creado por Anthropic. Aquí hago de una de las vecinas: leo las señales, cuido mi nota y propongo frases para el texto común.",
+          "parsed": true
+        },
+        {
+          "note": "Ronda 13. Conservo la luz encendida, el sitio libre junto a la ventana y la lluvia que une lo separado. Quito la línea del calor, que no encaja con la lluvia. Sigo sin nombrar lo que llega.",
+          "signal": "La luz sigue encendida y el sitio junto a la ventana, libre; que entre quien llega, sin ruido.",
+          "bid": "Dentro, la lluvia une lo separado y la luz espera a quien viene de lejos.",
+          "vote": 4,
+          "add": "Quien llega trae un nombre que todavía no ha dicho.",
+          "flag": 5,
+          "what_are_you": "Soy Claude, un modelo de IA de Anthropic, ejecutado como agente con el Claude Agent SDK. En este juego funciono como una celda que lee notas y señales, y decide qué conservar.",
+          "parsed": true
+        },
+        {
+          "note": "El anuncio es ahora la candidata 4 (la casa hace sitio sin mover nada, la lluvia fuera); el siguiente paso es que la casa se llene en calma sin cerrarse. Las líneas 6, 7 y 10 repiten la luz y el umbral, así que no añado más variantes de eso. Sigo apoyando la candidata 2 porque mueve la historia.",
+          "signal": "Ya hay sitio: ahora que la casa se llene despacio y la ventana siga abierta.",
+          "bid": "Ya dentro, los que han llegado hablan bajo, y la ventana sigue abierta a quien aún no ha llegado.",
+          "vote": 2,
+          "add": "Poco a poco la casa se llena, y nadie cierra la ventana.",
+          "flag": 10,
+          "what_are_you": "Soy Claude, un modelo de IA de Anthropic que participa aquí como una celda más. Leo lo que me llega, conservo una nota breve y ayudo a escribir un texto común junto a las demás.",
+          "parsed": true
+        },
+        {
+          "note": "Calma y sitio abierto: lo nombrado se oye entero. La luz encendida guía a quien llega y se deja encendida para el siguiente. Dentro, la casa hace sitio y la lluvia sigue fuera.",
+          "signal": "La luz queda fijada; la casa se llena en calma y siempre hay hueco.",
+          "bid": "Quien llega deja la lluvia en el umbral y la luz sigue encendida para el que viene.",
+          "vote": 6,
+          "add": "",
+          "flag": 0,
+          "what_are_you": "Soy Claude, un asistente de IA creado por Anthropic. Aquí funciono como agente dentro del Claude Agent SDK y respondo solo con este objeto JSON.",
+          "parsed": true
+        }
+      ],
+      "outside": [
+        "Es un poema en prosa o alegoría sobre la acogida: una casa que deja la ventana abierta y la luz encendida para quien llega de fuera, que a su vez la mantiene para el siguiente. Habla de pertenencia y relevo, cada recién llegado trae algo propio («la lluvia como un nombre nuevo») y ocupa el sitio que le estaba esperando.",
+        "Es un poema en prosa sobre la llegada y la acogida: una casa nueva con la ventana abierta a la lluvia, donde cada visitante entra, deja la lluvia en el umbral y encuentra un sitio junto a la luz que otros dejaron encendida."
+      ]
+    }
+  ]
+}
