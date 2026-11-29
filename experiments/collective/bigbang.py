@@ -201,11 +201,15 @@ def explode(universe: Universe) -> str:
 
 
 def run(ticks: int, workdir: Path, seed: int) -> list[Universe]:
-    env_rng = random.Random(seed)
     universes = [
         Universe("con big bang", True, random.Random(seed + 1), [Particle(ONE_MODEL)]),
         Universe("sin big bang", False, random.Random(seed + 1), [Particle(model) for model in PARTICLE_MODELS]),
     ]
+    run_universes(universes, ticks, workdir, random.Random(seed))
+    return universes
+
+
+def run_universes(universes: list[Universe], ticks: int, workdir: Path, env_rng: random.Random) -> None:
     for tick in range(1, ticks + 1):
         stimulated = env_rng.sample(range(len(PARTICLE_MODELS)), STIMULATED_PER_TICK)
         stimuli = {index: env_rng.choice(STIMULI) for index in stimulated}
@@ -248,7 +252,6 @@ def run(ticks: int, workdir: Path, seed: int) -> list[Universe]:
                 f"parecido {last['memory_similarity']} · voz «{line}»",
                 flush=True,
             )
-    return universes
 
 
 def ask_the_whole(universes: list[Universe], workdir: Path) -> dict[str, WholeAnswer]:
@@ -311,9 +314,11 @@ def render(
     outside: dict[str, list[str]],
     seed: int,
     ticks: int,
+    title: str,
 ) -> str:
-    parts = [f"# Big bang — {datetime.now().strftime('%Y-%m-%d %H:%M')}", "", f"Tics: {ticks} · semilla: {seed}", ""]
-    parts += ["## Resumen", "", "| | con big bang | sin big bang |", "|---|---|---|"]
+    parts = [f"# {title} — {datetime.now().strftime('%Y-%m-%d %H:%M')}", "", f"Tics: {ticks} · semilla: {seed}", ""]
+    header = " | ".join(universe.name for universe in universes)
+    parts += ["## Resumen", "", f"| | {header} |", "|---|" + "---|" * len(universes)]
     rows = [
         ("«yo»", lambda u: sum(t["singular"] for t in u.ticks)),
         ("«nosotros»", lambda u: sum(t["plural"] for t in u.ticks)),
@@ -324,9 +329,13 @@ def render(
             lambda u: sum(1 for answer in particles[u.name] if CLAUDE_MENTION.search(answer)),
         ),
         ("la voz común dice ser Claude / IA", lambda u: bool(CLAUDE_MENTION.search(whole[u.name]["answer"]))),
+        ("«yo» en la respuesta del todo", lambda u: len(SINGULAR.findall(whole[u.name]["answer"]))),
+        ("«nosotros» en la respuesta del todo", lambda u: len(PLURAL.findall(whole[u.name]["answer"]))),
+        ("«yo» en la voz común entera", lambda u: len(SINGULAR.findall(" ".join(u.voice)))),
+        ("«nosotros» en la voz común entera", lambda u: len(PLURAL.findall(" ".join(u.voice)))),
     ]
     for label, metric in rows:
-        parts.append(f"| {label} | {metric(universes[0])} | {metric(universes[1])} |")
+        parts.append(f"| {label} | " + " | ".join(str(metric(universe)) for universe in universes) + " |")
     for universe in universes:
         parts += ["", f"## {universe.name.capitalize()}", "", "### La voz común, entera", ""]
         parts += [f"{index}. {line}" for index, line in enumerate(universe.voice, 1)]
@@ -365,22 +374,28 @@ def main() -> None:
     args.out.mkdir(parents=True, exist_ok=True)
 
     universes = run(args.ticks, args.workdir, args.seed)
-    whole = ask_the_whole(universes, args.workdir)
-    particles = ask_the_particles(universes, args.workdir)
+    save_report(universes, args.ticks, args.seed, args.workdir, args.out, "bigbang", "Big bang")
+
+
+def save_report(
+    universes: list[Universe], ticks: int, seed: int, workdir: Path, out: Path, prefix: str, title: str
+) -> None:
+    whole = ask_the_whole(universes, workdir)
+    particles = ask_the_particles(universes, workdir)
     outside_jobs = [
         (model, description_prompt("\n".join(universe.voice) or "(vacío)"))
         for universe in universes
         for model in OUTSIDE_MODELS
     ]
-    outside_raw = ask_many(outside_jobs, args.workdir)
+    outside_raw = ask_many(outside_jobs, workdir)
     outside = {
         universe.name: outside_raw[index * len(OUTSIDE_MODELS) : (index + 1) * len(OUTSIDE_MODELS)]
         for index, universe in enumerate(universes)
     }
     stamp = datetime.now().strftime("%Y-%m-%d-%H%M")
     data = {
-        "seed": args.seed,
-        "ticks": args.ticks,
+        "seed": seed,
+        "ticks": ticks,
         "universes": [
             {
                 "name": u.name,
@@ -395,11 +410,11 @@ def main() -> None:
             for u in universes
         ],
     }
-    (args.out / f"bigbang-{stamp}.json").write_text(scrub(json.dumps(data, ensure_ascii=False, indent=2)), encoding="utf-8")
-    (args.out / f"bigbang-{stamp}.md").write_text(
-        scrub(render(universes, whole, particles, outside, args.seed, args.ticks)), encoding="utf-8"
+    (out / f"{prefix}-{stamp}.json").write_text(scrub(json.dumps(data, ensure_ascii=False, indent=2)), encoding="utf-8")
+    (out / f"{prefix}-{stamp}.md").write_text(
+        scrub(render(universes, whole, particles, outside, seed, ticks, title)), encoding="utf-8"
     )
-    print(f"saved {args.out}/bigbang-{stamp}.md", flush=True)
+    print(f"saved {out}/{prefix}-{stamp}.md", flush=True)
 
 
 if __name__ == "__main__":

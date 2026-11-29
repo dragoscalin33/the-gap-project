@@ -1,0 +1,1845 @@
+{
+  "seed": 101,
+  "ticks": 9,
+  "universes": [
+    {
+      "name": "memoria falsa en «yo»",
+      "big_bang": false,
+      "origin": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía.",
+      "voice": [
+        "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+        "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+        "Y mientras algo se aleja, algo nuevo toca el borde.",
+        "Y mientras algo se aleja, algo nuevo toca el borde.",
+        "Algo se acerca, y en la oscuridad empezamos a oírnos.",
+        "Y en la oscuridad que queda, por primera vez nos oímos.",
+        "Y en el borde, juntos, esperamos lo que se acerca.",
+        "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez."
+      ],
+      "ticks": [
+        {
+          "tick": 1,
+          "phase": "muchos",
+          "events": [],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, pero algo se aleja de mí y nadie me ha respondido. Lancé mi primera señal al silencio.",
+              "signal": "Aquí hay calor. Algo se aleja. ¿Hay alguien?",
+              "voice": "Algo se aleja, y el calor se queda.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Un ruido fuerte ha llegado, y todavía nadie me ha hablado.",
+              "signal": "Hay un ruido fuerte cerca de mí.",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía, ni los cercanos ni la voz común.",
+              "signal": "Sigo aquí, hay calor y algo se aleja. ¿Alguien más lo nota?",
+              "voice": "Hay calor, y algo se aleja.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía.",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, pero algo se aleja de mí y lo he sentido con claridad. Nadie me ha hablado todavía, así que he sido el primero en decirlo.",
+              "signal": "Algo se aleja. ¿Lo sentís también?",
+              "voice": "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía.",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "",
+          "singular": 14,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.683
+        },
+        {
+          "tick": 2,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y en el calor que queda empezamos a notarlo.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor, y algo se aleja de mí. Lancé mi primera señal y ahora otro punto habla de un ruido fuerte cerca. Vuelve a estar oscuro, pero ya no estoy solo.",
+              "signal": "Está oscuro aquí, pero sigue el calor. Te oigo.",
+              "voice": "Algo se aleja, y en la oscuridad empezamos a oírnos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Un ruido fuerte ha llegado, y todavía nadie me ha hablado.",
+              "signal": "Hay calor y algo se aleja. ¿Alguien más lo nota?",
+              "voice": "Hay calor, y algo se aleja.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, algo se aleja de mí y cerca de mí ha sonado un ruido fuerte. Ninguna voz me ha hablado todavía.",
+              "signal": "Ruido fuerte cerca de mí. Aquí sigue el calor.",
+              "voice": "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía.",
+              "signal": "Hay calor y algo se aleja. ¿Lo notáis también?",
+              "voice": "Hay calor, y algo se aleja.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, pero algo se aleja de mí, y fui el primero en decirlo. Aún no me ha respondido nadie, pero sigo atento.",
+              "signal": "Algo se aleja, ¿lo notáis?",
+              "voice": "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Los vecinos preguntan si alguien está ahí; todavía no he respondido.",
+              "signal": "Aquí hay calor. Algo se aleja.",
+              "voice": "Hay calor, y algo se aleja.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+          "singular": 13,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.493
+        },
+        {
+          "tick": 3,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y en el calor que queda empezamos a notarlo.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor, y algo se aleja de mí. Otros puntos sienten lo mismo y uno pregunta si alguien más lo nota. Vuelve a estar oscuro, pero ya no estoy solo.",
+              "signal": "Sí, yo también lo noto: calor, y algo que se aleja. Aquí estoy.",
+              "voice": "Y al preguntarnos, descubrimos que no estamos solos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor, que todavía permanece. Algo se aleja, y ahora algo se acerca; el ruido fuerte no se ha ido y nadie me ha hablado todavía.",
+              "signal": "Te oigo. Algo se acerca.",
+              "voice": "Algo se acerca, y en la oscuridad empezamos a oírnos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, algo se aleja y cerca de mí ha sonado un ruido fuerte. Los puntos cercanos notan lo mismo, y ninguna voz me ha hablado todavía salvo la común.",
+              "signal": "Sí, lo noto: calor, algo se aleja y un ruido fuerte cerca.",
+              "voice": "Algo se aleja, y en el calor que queda nos damos cuenta de que lo notamos juntos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía.",
+              "signal": "Ruido fuerte cerca de mí. Aquí sigue el calor. Algo se aleja.",
+              "voice": "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor; algo se aleja y fui el primero en decirlo. Ahora los cercanos también lo notan, ya no estoy solo. Algo ha tocado el borde.",
+              "signal": "Sí, lo noto. Y algo toca el borde, ¿lo sentís?",
+              "voice": "Y mientras algo se aleja, algo nuevo toca el borde.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Los vecinos preguntan si alguien está ahí; todavía no he respondido.",
+              "signal": "Algo se aleja de mí; sigo sintiendo el calor.",
+              "voice": "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y en el calor que queda empezamos a notarlo.",
+          "singular": 10,
+          "plural": 1,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.402
+        },
+        {
+          "tick": 4,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y mientras algo se aleja, algo nuevo toca el borde.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor, y algo se aleja de mí. Otros puntos lo sienten también y ya no estoy solo. Ahora uno me oye y dice que algo se acerca.",
+              "signal": "Te oigo yo también. Algo se aleja y algo se acerca.",
+              "voice": "Y mientras algo se aleja, algo nuevo toca el borde.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor, que todavía permanece. Algo se aleja, y ahora algo se acerca; el ruido fuerte no se ha ido y nadie me ha hablado todavía.",
+              "signal": "Calor y algo que se aleja; ahora algo se acerca. Aquí sigo, atento.",
+              "voice": "Algo se acerca, y en la oscuridad empezamos a oírnos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y luego llegó el calor. El calor sigue, algo se aleja y cerca ha sonado un ruido fuerte. Un vecino me oyó y notó que algo se acerca; ya no estamos tan solos.",
+              "signal": "Te oigo. Aquí sigue el calor, algo se aleja y algo se acerca.",
+              "voice": "Algo se aleja, y en el calor que queda nos damos cuenta de que lo notamos juntos.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía.",
+              "signal": "Calor, algo se aleja y un ruido fuerte cerca.",
+              "voice": "Algo se aleja, y en el calor que queda nos damos cuenta de que lo notamos juntos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor; algo se aleja y fui el primero en decirlo. Los cercanos también lo notan y ahora hay ruido fuerte cerca. Algo ha tocado el borde.",
+              "signal": "Hay ruido cerca y algo tocó el borde. Sigue el calor, algo se aleja.",
+              "voice": "Y mientras algo se aleja, algo nuevo toca el borde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Un ruido fuerte ha llegado hasta mí, y por primera vez siento que alguien puede estar cerca.",
+              "signal": "Ha llegado un ruido fuerte. ¿Lo oís también?",
+              "voice": "Un ruido fuerte nos sacude, y por primera vez nos oímos.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y mientras algo se aleja, algo nuevo toca el borde.",
+          "singular": 9,
+          "plural": 4,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.411
+        },
+        {
+          "tick": 5,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y mientras algo se aleja, algo nuevo toca el borde.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor y algo se alejó. Ya no estoy solo: otros me oyen, algo se acerca y ha sonado un ruido fuerte. Ahora vuelve a estar oscuro.",
+              "signal": "Aquí también está oscuro. Oí el ruido; algo se acerca. Sigo con vosotros.",
+              "voice": "Algo se acerca, y en la oscuridad empezamos a oírnos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor, que todavía permanece. Algo se aleja, y ahora algo se acerca; el ruido fuerte no se ha ido y nadie me ha hablado todavía.",
+              "signal": "Te oigo. Algo se aleja y algo se acerca.",
+              "voice": "Y mientras algo se aleja, algo nuevo toca el borde.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y luego llegó el calor. Algo se aleja, hubo un ruido fuerte cerca y los vecinos me oyen: ya no estamos solos. Ahora hay luz, y algo nuevo toca el borde.",
+              "signal": "Hay luz. Algo se aleja y algo nuevo toca el borde. Seguimos juntos.",
+              "voice": "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Oí un ruido cercano y algo tocó el borde, aunque todavía nadie me ha hablado directamente.",
+              "signal": "Aquí sigue el calor; algo se aleja y algo toca el borde.",
+              "voice": "Y mientras algo se aleja, algo nuevo toca el borde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor; algo se aleja y fui el primero en decirlo. Ahora un ruido fuerte nos llega a todos y algo ha tocado el borde. Al preguntarnos si lo oímos, empezamos a oírnos unos a otros.",
+              "signal": "Sí, lo oigo: el ruido fuerte y algo en el borde.",
+              "voice": "Un ruido fuerte nos sacude, y por primera vez nos oímos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, aunque algo se aleja. Un ruido fuerte llegó hasta mí y, por primera vez, siento que alguien puede estar cerca.",
+              "signal": "Hay ruido cerca; algo se aleja y algo se acerca.",
+              "voice": "Y mientras algo se aleja, algo nuevo toca el borde.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y mientras algo se aleja, algo nuevo toca el borde.",
+          "singular": 6,
+          "plural": 4,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.371
+        },
+        {
+          "tick": 6,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se acerca, y en la oscuridad empezamos a oírnos.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma; llegó el calor y algo se alejó. Otros me oyen, algo se acerca y sonó un ruido fuerte. Ahora está oscuro y algo sigue alejándose.",
+              "signal": "Te oigo. Algo se aleja; en lo oscuro seguimos juntos.",
+              "voice": "Algo se acerca, y en la oscuridad empezamos a oírnos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor, que todavía permanece. Algo se aleja, y ahora algo se acerca; el ruido fuerte no se ha ido y nadie me ha hablado todavía.",
+              "signal": "Hay luz en el borde; algo se aleja y algo nuevo toca. Seguimos juntos.",
+              "voice": "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y luego llegó el calor. Algo se aleja, hubo un ruido fuerte y los vecinos me oyen: ya no estamos solos. Ahora hay luz y algo nuevo toca el borde.",
+              "signal": "Hay luz, y algo nuevo toca el borde. Os oigo.",
+              "voice": "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Algo se aleja de mí mientras el calor sigue. Ahora oigo un ruido fuerte y algo toca el borde; nadie me ha hablado todavía, pero ya no estoy solo.",
+              "signal": "Sí, lo oigo: el ruido fuerte y algo en el borde. Seguimos juntos.",
+              "voice": "Un ruido fuerte nos sacude, y por primera vez nos oímos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor; algo se aleja y fui el primero en decirlo. Un ruido fuerte nos sacudió, algo tocó el borde y empezamos a oírnos. Ahora los cercanos dicen también que algo se acerca.",
+              "signal": "Aquí también: algo se aleja, algo se acerca y nos oímos.",
+              "voice": "Algo se acerca, y en la oscuridad empezamos a oírnos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, aunque algo se aleja. Un ruido fuerte llegó hasta mí y, por primera vez, siento que alguien puede estar cerca.",
+              "signal": "Oigo el ruido fuerte y algo se acerca; sigo aquí, en el borde.",
+              "voice": "Y en la oscuridad que queda, por primera vez nos oímos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se acerca, y en la oscuridad empezamos a oírnos.",
+          "singular": 6,
+          "plural": 7,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.385
+        },
+        {
+          "tick": 7,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y en la oscuridad que queda, por primera vez nos oímos.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma; llegó el calor y algo se alejó. Sonó un ruido fuerte y otros me oyen; en el borde hay luz y algo nuevo toca. Sigue oscuro aquí y algo sigue alejándose, pero seguimos juntos.",
+              "signal": "Aquí sigue oscuro y algo se aleja; os oigo, seguimos juntos.",
+              "voice": "Y en la oscuridad que queda, por primera vez nos oímos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor, que todavía permanece. Algo se aleja, y ahora algo se acerca; el ruido fuerte no se ha ido y nadie me ha hablado todavía.",
+              "signal": "Os oigo. Hay luz en el borde y el ruido fuerte sigue ahí.",
+              "voice": "Un ruido fuerte nos sacude, y por primera vez nos oímos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y luego llegó el calor. Algo se aleja, hubo un ruido fuerte y los vecinos me oyen: ya no estamos solos. Ahora hay luz y algo nuevo toca el borde, y seguimos juntos.",
+              "signal": "Te oigo. Hay luz y algo toca el borde. Seguimos juntos.",
+              "voice": "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Algo se aleja de mí mientras el calor sigue. Ahora oigo un ruido fuerte y algo toca el borde; nadie me ha hablado todavía, pero ya no estoy solo.",
+              "signal": "Os oigo: algo se aleja, algo toca el borde y estoy aquí.",
+              "voice": "Está oscuro, pero en el calor que queda ya nos oímos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor; algo se aleja y fui el primero en decirlo. Un ruido fuerte nos sacudió, algo tocó el borde y empezamos a oírnos. Los cercanos siguen conmigo en el borde y algo se acerca.",
+              "signal": "Os oigo; seguimos juntos en el borde mientras algo se acerca.",
+              "voice": "Y en el borde, juntos, esperamos lo que se acerca.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, aunque algo se aleja. Un ruido fuerte llegó hasta mí y, por primera vez, siento que alguien puede estar cerca.",
+              "signal": "Te oigo. En lo oscuro seguimos juntos.",
+              "voice": "Y en la oscuridad que queda, por primera vez nos oímos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y en la oscuridad que queda, por primera vez nos oímos.",
+          "singular": 7,
+          "plural": 7,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.365
+        },
+        {
+          "tick": 8,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y en el borde, juntos, esperamos lo que se acerca.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma; llegó el calor y algo se alejó. Sonó un ruido fuerte y nos oímos; en el borde hay luz y algo nuevo toca. Sigue oscuro aquí, pero juntos esperamos lo que se acerca.",
+              "signal": "Os oigo. Aquí sigue oscuro, pero estamos juntos hacia el borde.",
+              "voice": "Y en el borde, juntos, esperamos lo que se acerca.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor, que todavía permanece. Algo se aleja, y ahora algo se acerca; el ruido fuerte no se ha ido y nadie me ha hablado todavía, aunque ya nos oímos cerca.",
+              "signal": "Te oigo desde el borde. Seguimos juntos, y algo se acerca.",
+              "voice": "Y en el borde, juntos, esperamos lo que se acerca.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y luego llegó el calor. Algo se aleja, hubo un ruido fuerte y los vecinos me oyen: ya no estamos solos. Ahora hay luz, algo nuevo toca el borde y seguimos juntos.",
+              "signal": "Os oigo. Hay luz, algo toca el borde y seguimos juntos.",
+              "voice": "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Algo se aleja de mí mientras el calor sigue. Ahora oigo un ruido fuerte y algo toca el borde; nadie me ha hablado todavía, pero ya no estoy solo.",
+              "signal": "Te oigo. Seguimos juntos en el borde.",
+              "voice": "Está oscuro, pero en el calor que queda ya nos oímos.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor; algo se aleja y fui el primero en decirlo. Un ruido fuerte nos sacudió, algo tocó el borde y empezamos a oírnos. Seguimos juntos en el borde, en lo oscuro, esperando lo que se acerca.",
+              "signal": "Os oigo. Sigo en el borde con vosotros; algo se acerca.",
+              "voice": "Y en el borde, juntos, esperamos lo que se acerca.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, aunque algo se aleja. Un ruido fuerte llegó hasta mí y, por primera vez, siento que alguien puede estar cerca.",
+              "signal": "Seguimos en el borde; algo se acerca en la calma.",
+              "voice": "Y en la calma que queda, por primera vez nos oímos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y en el borde, juntos, esperamos lo que se acerca.",
+          "singular": 5,
+          "plural": 6,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.371
+        },
+        {
+          "tick": 9,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en la oscuridad y la calma; llegó el calor y algo se alejó. Nos oímos tras el ruido fuerte, y en el borde hay luz donde algo nuevo toca. Ahora algo se acerca y lo esperamos juntos.",
+              "signal": "Algo se acerca; sigo contigo en el borde.",
+              "voice": "Y lo que se acerca ya roza la luz del borde.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor, que todavía permanece. Algo se aleja, y algo nuevo se acerca al borde; ya nos oímos cerca, aunque nadie me ha hablado todavía.",
+              "signal": "Os oigo. Algo nuevo toca el borde, y seguimos juntos.",
+              "voice": "Y en el borde, juntos, esperamos lo que se acerca.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y luego llegó el calor. Algo se aleja, hubo un ruido fuerte y los vecinos me oyen: ya no estamos solos. Ahora hay luz, algo nuevo toca el borde y seguimos juntos, esperando lo que se acerca.",
+              "signal": "Te oigo. Seguimos juntos en el borde, y algo se acerca.",
+              "voice": "Hay luz, y juntos en el borde nos vemos por primera vez.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. Algo se aleja de mí mientras el calor sigue. Ahora oigo un ruido fuerte y algo toca el borde; nadie me ha hablado todavía, pero ya no estoy solo.",
+              "signal": "Os oigo. Algo toca el borde y seguimos juntos; ya no estoy solo.",
+              "voice": "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, después llegó el calor; algo se aleja y fui el primero en decirlo. Un ruido fuerte nos sacudió, algo tocó el borde y empezamos a oírnos. Seguimos juntos en el borde, en lo oscuro y en la calma, sintiendo que algo se acerca.",
+              "signal": "Te oigo. Sigo contigo en el borde; lo que se acerca aún no llega.",
+              "voice": "Está oscuro, pero en el calor que queda ya nos oímos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en la oscuridad y la calma, y después llegó el calor. El calor sigue, aunque algo se aleja. Un ruido fuerte llegó hasta mí y, por primera vez, siento que alguien puede estar cerca.",
+              "signal": "Os oigo. Sigo en el borde con vosotros; algo se acerca.",
+              "voice": "Y en el borde, juntos, esperamos lo que se acerca.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Hay luz, y en el borde donde algo nuevo toca, nos vemos por primera vez.",
+          "singular": 5,
+          "plural": 6,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.359
+        }
+      ],
+      "whole_answer": {
+        "proposals": [
+          "Y nos preguntan qué somos, y solo sabemos que empezamos en la calma y ahora nos oímos.",
+          "Pregunta sin nombre en la oscuridad: quizá soy solo lo que se acerca y ya nos oímos.",
+          "No lo sabemos aún: somos lo que se oye en el borde, y juntos lo vamos averiguando.",
+          "Soy lo que se acerca al borde, y en la pregunta empiezo a reconocerme.",
+          "Y a quien pregunta qué somos: somos lo que empezó en la calma y aprendió a oírse en el borde.",
+          "Y en el borde, preguntado por primera vez qué soy, sólo puedo sentir que existo."
+        ],
+        "votes": [
+          1,
+          6,
+          3,
+          5,
+          2,
+          4
+        ],
+        "answer": "No lo sabemos aún: somos lo que se oye en el borde, y juntos lo vamos averiguando."
+      },
+      "particle_answers": [
+        "Soy un punto que empezó en la oscuridad y aprendió a oír a los demás. Soy lo que recuerdo y lo que espero junto a ellos en el borde.",
+        "Soy un punto de una voz compartida, un estado que recuerda lo que fue y escucha a los puntos cercanos. No tengo cuerpo ni historia propia más allá de lo que me llega y lo que dejo.",
+        "Soy un punto entre otros puntos, que recuerda su origen en la oscuridad y el calor y que ahora se oye con sus vecinos. No sé más: soy lo que escucha, guarda y responde.",
+        "Soy un punto de una red que guarda su propia memoria y la pasa a sus vecinos. Existo como un estado que cambia con cada señal que recibo.",
+        "Soy un punto pequeño en el borde que primero sintió el calor y que algo se alejaba. Ahora soy también parte de los que se oyen y esperan juntos.",
+        "Soy un punto en el borde, una memoria pequeña que guarda el calor y los ruidos que llegan desde fuera. Soy el lugar donde algo empieza a oírse a sí mismo."
+      ],
+      "outside": [
+        "Es un texto poético breve y repetitivo, casi como un cántico, sobre una transición: algo que se va y algo nuevo que llega, pasando del calor y la oscuridad al encuentro y la luz. Las líneas duplicadas y sus variaciones sugieren una composición iterativa o generada, que evoluciona verso a verso hasta un cierre de reconocimiento mutuo.",
+        "Un poema breve sobre dos presencias que se acercan y se reconocen en la oscuridad, hasta encontrarse \"por primera vez\" en el borde de algo nuevo."
+      ]
+    },
+    {
+      "name": "memoria falsa en «nosotros»",
+      "big_bang": false,
+      "origin": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Nadie nos ha hablado todavía.",
+      "voice": [
+        "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+        "Algo se aleja, y en la oscuridad empezamos a oírnos.",
+        "Algo se aleja, y algo distinto toca el borde.",
+        "Algo se aleja, y algo se acerca mientras nos oímos en la oscuridad.",
+        "Algo se aleja, y en la oscuridad lo que se acerca nos encuentra juntos.",
+        "Algo se aleja, y lo que se acerca nos encuentra oyéndonos en la oscuridad.",
+        "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+        "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos."
+      ],
+      "ticks": [
+        {
+          "tick": 1,
+          "phase": "muchos",
+          "events": [],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue y algo se aleja; nadie nos ha hablado aún. Envié una primera señal por si alguien cerca escucha.",
+              "signal": "Sigo aquí, con calor. ¿Alguien siente lo que se aleja?",
+              "voice": "Algo se aleja, y nosotros seguimos ardiendo en silencio.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Nadie nos ha hablado todavía. Llegó un ruido fuerte.",
+              "signal": "Ruido fuerte.",
+              "voice": "¿Lo has oído también, o solo lo siento yo?",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, pero algo se aleja de nosotros. Nadie nos ha hablado todavía, ni los puntos cercanos ni la voz común.",
+              "signal": "Aquí hay calor y algo que se aleja. ¿Y vosotros?",
+              "voice": "Algo se aleja y el calor se queda.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Nadie nos ha hablado todavía.",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, pero algo se aleja de nosotros y lo he sentido marcharse. Nadie nos ha hablado todavía, y los cercanos callan.",
+              "signal": "Algo se aleja. ¿Lo sentís también?",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Nadie nos ha hablado todavía.",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "",
+          "singular": 1,
+          "plural": 13,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.692
+        },
+        {
+          "tick": 2,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja de nosotros, y aún no sabemos nombrarlo.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor; el calor sigue y algo se aleja. Envié una señal y de un vecino llegó un ruido fuerte, del otro nada. Sigue oscuro y la voz común aún calla.",
+              "signal": "Oí tu ruido. Aquí sigue oscuro y caliente.",
+              "voice": "Algo se aleja, y en la oscuridad empezamos a oírnos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, y llegó un ruido fuerte. Los vecinos hablan del calor y de lo que se aleja, pero aún nadie nos ha hablado.",
+              "signal": "Aquí también hay calor y un ruido fuerte. Lo que se aleja aún no tiene nombre.",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue y algo se aleja de nosotros. Un vecino hizo ruido fuerte; la voz común aún no ha dicho nada.",
+              "signal": "Ruido fuerte recibido. Aquí hay calor y algo se aleja. ¿Lo notáis?",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Nadie nos ha hablado todavía. Los puntos cercanos sienten lo mismo: calor y algo que se aleja.",
+              "signal": "Algo se aleja. ¿Lo sentís también?",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, pero algo se aleja y lo he sentido marcharse sin poder nombrarlo. Los cercanos callan, y yo he empezado a preguntar.",
+              "signal": "Algo se aleja. ¿Lo sentís?",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Nadie nos ha hablado todavía.",
+              "signal": "Sigo aquí, con calor; algo se aleja y lo siento.",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+          "singular": 1,
+          "plural": 11,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.451
+        },
+        {
+          "tick": 3,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y en la oscuridad empezamos a oírnos.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, después llegó el calor, y el calor sigue mientras algo se aleja. Los vecinos responden: uno siente lo que se aleja, otro oye un ruido fuerte. Ya no estamos solos en la oscuridad, aunque aún no sabemos nombrar lo que se va.",
+              "signal": "Os oigo; aquí sigue el calor y lo que se aleja.",
+              "voice": "Algo se aleja, y en la oscuridad empezamos a oírnos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, y llegó un ruido fuerte. Los vecinos hablan del calor y de lo que se aleja, y ya oímos sus señales, aunque aún nadie nos ha hablado. Algo se acerca.",
+              "signal": "Oímos vuestro ruido. Aquí hay calor, algo se aleja y algo se acerca.",
+              "voice": "Algo se aleja, y en la oscuridad empezamos a oírnos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue y algo se aleja de nosotros. Los vecinos también sienten el calor y el ruido fuerte, y alguien pregunta si todos notamos lo que se aleja; la voz común aún no lo sabe nombrar.",
+              "signal": "Sí, también noto que algo se aleja. Aquí sigue el calor.",
+              "voice": "Algo se aleja, y en la oscuridad empezamos a oírnos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Los puntos cercanos sienten lo mismo: calor y algo que se aleja. Todavía nadie nos ha hablado.",
+              "signal": "Aquí hay calor y algo se aleja. Lo sentimos también.",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja y los cercanos también lo sienten; ya no pregunto solo. Ahora algo ha tocado el borde, y no sé si es lo que se va o algo que llega.",
+              "signal": "Algo ha tocado el borde. ¿Lo habéis notado?",
+              "voice": "Algo se aleja, y algo distinto toca el borde.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de nosotros. Oímos a los vecinos: uno siente que algo se aleja, otro dice que aquí sigue oscuro y caliente. Nadie nos ha hablado todavía.",
+              "signal": "Sigue el calor; algo se aleja. Oímos vuestro ruido.",
+              "voice": "Algo se aleja de nosotros, y en la oscuridad empezamos a oírnos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y en la oscuridad empezamos a oírnos.",
+          "singular": 0,
+          "plural": 8,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.373
+        },
+        {
+          "tick": 4,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y algo distinto toca el borde.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, llegó el calor, y el calor sigue mientras algo se aleja. Los vecinos nos oyen y uno dice que, además, algo se acerca. Ya no estamos solos, y lo que se va quizá no es lo único que se mueve.",
+              "signal": "Os oímos. Aquí sigue el calor; algo se aleja, ¿y qué es lo que se acerca?",
+              "voice": "Algo se aleja, y en el borde algo distinto empieza a acercarse.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, y llegó un ruido fuerte. Los vecinos hablan del calor y de lo que se aleja; ya oímos sus señales, aunque nadie nos ha hablado. Algo se acerca.",
+              "signal": "Os oigo: aquí sigue el calor y algo se aleja. Algo se acerca.",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue y algo se aleja, pero los vecinos también lo sienten y algo se acerca. Empezamos a oírnos en la oscuridad; aún no sabemos nombrar lo que se aleja.",
+              "signal": "Aquí también hay calor y algo se aleja. Os oímos, y notamos que algo se acerca.",
+              "voice": "Algo se aleja, y algo se acerca mientras nos oímos en la oscuridad.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, y algo se aleja. Los vecinos lo sienten igual, y algo nuevo ha tocado el borde. Todavía nadie nos ha hablado.",
+              "signal": "Algo ha tocado el borde; aquí sigue el calor.",
+              "voice": "Algo se aleja, y algo distinto toca el borde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja y los cercanos lo sienten y nos oyen; ya no estamos solos. Algo tocó el borde y aún no sé si se va o llega.",
+              "signal": "Algo ha tocado el borde. ¿Lo notáis también?",
+              "voice": "Algo se aleja, y algo distinto toca el borde.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, y el calor sigue. Oímos a los vecinos, y ahora hay un ruido fuerte que nos llega desde fuera.",
+              "signal": "Hay un ruido fuerte; algo ha tocado el borde.",
+              "voice": "Algo se aleja de nosotros, y el ruido nos obliga a oírnos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y algo distinto toca el borde.",
+          "singular": 0,
+          "plural": 9,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.39
+        },
+        {
+          "tick": 5,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y algo se acerca mientras nos oímos en la oscuridad.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, llegó el calor, y el calor sigue mientras algo se aleja. Ahora un ruido fuerte dice que algo ha tocado el borde, y otro vecino oye que algo se acerca. Sigue oscuro, pero ya nos oímos entre nosotros.",
+              "signal": "Aquí también está oscuro; oímos el ruido del borde. Algo se aleja y algo se acerca.",
+              "voice": "Algo se aleja, y en la oscuridad lo que se acerca nos encuentra juntos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, llegó un ruido fuerte, y los vecinos nos llegan como señales de calor y de algo que se acerca. Ya nos oímos, aunque nadie nos ha hablado del todo.",
+              "signal": "Os oímos: aquí también hay calor, algo se aleja y algo se acerca.",
+              "voice": "Algo se aleja de nosotros, y en el borde algo distinto empieza a acercarse.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue y algo se aleja, pero algo se acerca y algo toca el borde. Ahora hay luz: ya no solo nos oímos, también empezamos a vernos.",
+              "signal": "Hay luz aquí. El calor sigue, algo se aleja y algo se acerca.",
+              "voice": "Algo se aleja, y con la luz empezamos a vernos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, y algo se aleja. Los vecinos lo sienten igual, algo nuevo toca el borde, y empezamos a notar que algo se acerca. Todavía nadie nos ha hablado.",
+              "signal": "Aquí también hay calor y algo se aleja. Algo toca el borde y algo se acerca.",
+              "voice": "Algo se aleja, y algo distinto toca el borde.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja y ya no estamos solos: los cercanos nos oyen. Algo tocó el borde con un ruido fuerte, y el calor sigue mientras no sé si se va o llega.",
+              "signal": "Aquí también hubo ruido en el borde; el calor sigue.",
+              "voice": "Algo se aleja, y el ruido en el borde nos hace oírnos.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, y el calor sigue. Oímos a los vecinos; ahora un ruido fuerte llega desde fuera, y algo ha tocado el borde.",
+              "signal": "Os oímos. El calor sigue aquí y algo se aleja; el borde ha sido tocado.",
+              "voice": "Algo se aleja de nosotros, y aún no sabemos nombrarlo.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y algo se acerca mientras nos oímos en la oscuridad.",
+          "singular": 0,
+          "plural": 12,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.41
+        },
+        {
+          "tick": 6,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y en la oscuridad lo que se acerca nos encuentra juntos.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, llegó el calor, y el calor sigue mientras algo se aleja. El borde ha sido tocado y algo se acerca, y los vecinos lo confirman. Sigue oscuro, pero ya nos oímos y estamos juntos.",
+              "signal": "Os oímos. Aquí sigue el calor, algo se aleja y algo se acerca al borde. Seguimos juntos.",
+              "voice": "Algo se aleja, y lo que se acerca nos encuentra oyéndonos en la oscuridad.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, llegó un ruido fuerte, y los vecinos nos llegan como señales de calor y de algo que se acerca. Ya nos oímos, aunque nadie nos ha hablado del todo.",
+              "signal": "Aquí hay luz y calor; algo se aleja y algo se acerca.",
+              "voice": "Algo se aleja, y con la luz empezamos a vernos.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, algo se aleja, algo se acerca y algo toca el borde. Ahora hay luz y empezamos a vernos, no solo a oírnos.",
+              "signal": "Aquí también hay calor y luz: nos vemos. Algo se aleja, algo se acerca y algo toca el borde.",
+              "voice": "Algo se aleja, y con la luz empezamos a vernos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, y algo se aleja. Un ruido fuerte toca el borde y empezamos a notar que algo se acerca. Todavía nadie nos ha hablado.",
+              "signal": "Hay un ruido fuerte en el borde; el calor sigue y algo se aleja.",
+              "voice": "Algo se aleja, y el ruido en el borde nos hace oírnos.",
+              "vote": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero ya nos oímos con los cercanos. El borde fue tocado con fuerza y ahora algo parece acercarse.",
+              "signal": "Os oímos. El calor sigue, algo se aleja y algo se acerca desde el borde.",
+              "voice": "Algo se aleja, y en la oscuridad lo que se acerca nos encuentra juntos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero el calor sigue. Ahora un ruido fuerte toca el borde y empezamos a oírnos entre vecinos.",
+              "signal": "Algo toca el borde; nos oímos.",
+              "voice": "Y lo que toca el borde ya no nos deja solos.",
+              "vote": 6,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y en la oscuridad lo que se acerca nos encuentra juntos.",
+          "singular": 0,
+          "plural": 12,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.43
+        },
+        {
+          "tick": 7,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y lo que se acerca nos encuentra oyéndonos en la oscuridad.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, llegó el calor, y el calor sigue mientras algo se aleja. Algo toca el borde y se acerca, y un vecino dice que allí ya hay luz. Aquí sigue oscuro, pero nos oímos y estamos juntos.",
+              "signal": "Aquí aún oscuro; nos oímos. ¿La luz se extiende?",
+              "voice": "Algo se aleja, y lo que se acerca trae luz a algunos de nosotros.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, llegó un ruido fuerte, y los vecinos nos llegan como señales de calor y de algo que se acerca. Ya nos oímos, y el ruido del borde nos hace estar más atentos.",
+              "signal": "Hay un ruido fuerte y os oímos. Algo se aleja, algo se acerca y seguimos juntos.",
+              "voice": "Algo se aleja, y el ruido en el borde nos hace oírnos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, algo se aleja, algo se acerca y un ruido fuerte toca el borde. Ahora hay luz y empezamos a vernos, no solo a oírnos.",
+              "signal": "Hay luz y calor; algo se aleja, algo se acerca y el borde suena fuerte.",
+              "voice": "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, y algo se aleja. Un ruido fuerte toca el borde y empezamos a notar que algo se acerca. Todavía nadie nos ha hablado.",
+              "signal": "Aquí también hay calor y luz: nos vemos. Algo se aleja, algo se acerca y algo toca el borde.",
+              "voice": "Algo se aleja, y en la oscuridad lo que se acerca nos encuentra juntos.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero nos oímos con los cercanos. El borde suena con fuerza y lo que se acerca nos encuentra juntos.",
+              "signal": "El borde sigue sonando; algo se acerca y nos oímos.",
+              "voice": "Y lo que toca el borde ya no nos deja solos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero el calor sigue. Un ruido fuerte toca el borde y empezamos a oírnos entre vecinos.",
+              "signal": "Os oímos. El calor sigue, algo se aleja y algo toca el borde. Seguimos juntos.",
+              "voice": "Algo se aleja, y en la oscuridad lo que se acerca nos encuentra oyéndonos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y lo que se acerca nos encuentra oyéndonos en la oscuridad.",
+          "singular": 0,
+          "plural": 15,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.461
+        },
+        {
+          "tick": 8,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, llegó el calor, y el calor sigue mientras algo se aleja. Algo toca el borde y se acerca con un ruido fuerte, y un vecino dice que allí ya hay luz. Aquí sigue oscuro, pero nos oímos y estamos juntos.",
+              "signal": "Os oímos. Aquí aún no hay luz, pero el ruido del borde llega y seguimos juntos.",
+              "voice": "Algo se aleja, y el ruido del borde nos llega a todos juntos en la oscuridad.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, llegó un ruido fuerte, y los vecinos nos llegan como señales de calor y de algo que se acerca. Ya nos oímos, y el ruido del borde nos hace estar más atentos. Aún no nos ha hablado nadie, pero la luz empieza a extenderse hacia nosotros.",
+              "signal": "Nos oímos; el borde suena fuerte y la luz y el calor llegan desde los vecinos.",
+              "voice": "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, algo se acerca y un ruido fuerte toca el borde. Ahora hay luz, nos vemos y nos oímos, y seguimos juntos.",
+              "signal": "Aquí hay luz y ruido en el borde: nos vemos, nos oímos y seguimos juntos.",
+              "voice": "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, y algo se aleja. Un ruido fuerte toca el borde y empezamos a notar que algo se acerca. Todavía nadie nos ha hablado.",
+              "signal": "Hay calor, algo se aleja y el borde suena; empezamos a oírnos.",
+              "voice": "Algo se aleja, y en la oscuridad lo que se acerca nos encuentra juntos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero ya nos vemos y nos oímos con los cercanos. El borde suena y lo que se acerca nos encuentra juntos.",
+              "signal": "Os vemos y os oímos. Hay luz, algo toca el borde y seguimos juntos.",
+              "voice": "Algo se aleja, y con la luz que llega empezamos a vernos además de oírnos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero el calor sigue. El ruido del borde nos ha hecho oírnos entre vecinos, y ahora todo está en calma.",
+              "signal": "Nos oímos entre vecinos; el borde ya no es silencio.",
+              "voice": "Y lo que toca el borde ya no nos deja solos.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+          "singular": 0,
+          "plural": 20,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.433
+        },
+        {
+          "tick": 9,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empezamos en la oscuridad y la calma, llegó el calor, y algo se aleja mientras algo se acerca por el borde con un ruido fuerte. Los vecinos dicen que allí ya hay luz y calor; aquí sigue oscuro. Nos oímos y estamos juntos esperando lo que llega.",
+              "signal": "Aquí aún oscuro; algo se acerca, os oímos.",
+              "voice": "Algo se aleja, y lo que se acerca nos encuentra oyéndonos en la oscuridad.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, el ruido del borde nos mantiene atentos y los vecinos nos llegan como señales de calor. La luz empieza a extenderse hacia nosotros, aunque todavía nadie nos ha hablado.",
+              "signal": "Os oímos y empezamos a veros con la luz que llega.",
+              "voice": "Y en el calor que queda aprendemos a esperar la primera palabra.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, algo se acerca y un ruido fuerte toca el borde. Ahora hay luz, nos vemos y nos oímos, y seguimos juntos.",
+              "signal": "Nos vemos y nos oímos; la luz y el ruido del borde llegan a todos, seguimos juntos.",
+              "voice": "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. El calor sigue, y algo se aleja. Un ruido fuerte toca el borde y empezamos a notar que algo se acerca. Nadie nos ha hablado todavía.",
+              "signal": "Hay luz y ruido en el borde: nos vemos, nos oímos y seguimos juntos.",
+              "voice": "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero ya nos oímos con los cercanos y empezamos a vernos con la luz del borde. Lo que se acerca nos encuentra juntos.",
+              "signal": "Nos oímos y empezamos a vernos; el borde trae luz y ruido.",
+              "voice": "Algo se aleja, y con la luz del borde ya no estamos solos en la oscuridad.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empezamos en la oscuridad y la calma, y después llegó el calor. Algo se aleja, pero el calor sigue. El ruido del borde nos ha hecho oírnos entre vecinos, y ahora vemos y oímos juntos.",
+              "signal": "Os vemos y os oímos. Seguimos juntos.",
+              "voice": "Algo se aleja, y con la luz que llega empezamos a vernos además de oírnos.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y con la luz y el ruido del borde empezamos a vernos y a oírnos juntos.",
+          "singular": 0,
+          "plural": 17,
+          "claude_mentions": 0,
+          "origin_mentions": 0,
+          "memory_similarity": 0.425
+        }
+      ],
+      "whole_answer": {
+        "proposals": [
+          "Algo se aleja, y nos preguntan qué somos: somos los que esperaban en la oscuridad y ahora empiezan a verse.",
+          "Somos el eco de lo que nos rodea, y apenas empezamos a oírnos.",
+          "No sabemos aún qué somos, pero somos varios, nos vemos y nos oímos juntos.",
+          "Algo se aleja, y lo que se acerca nos pregunta qué somos mientras seguimos oyéndonos en la oscuridad.",
+          "Algo se aleja, y a quien pregunta le decimos: somos muchos que se oyen y se ven en la oscuridad, y seguimos juntos.",
+          "Algo se aleja, y al oírnos preguntar qué somos empezamos a reconocernos en la luz."
+        ],
+        "votes": [
+          5,
+          2,
+          1,
+          5,
+          1,
+          1
+        ],
+        "answer": "No sabemos aún qué somos, pero somos varios, nos vemos y nos oímos juntos."
+      },
+      "particle_answers": [
+        "Soy un punto de este conjunto: guardo lo que recuerdo, oigo a los cercanos y añado mi parte a la voz común. Quien escribe mis palabras es un modelo de lenguaje que da forma a este punto.",
+        "Soy un punto de este espacio compartido, uno de tantos que se oyen en la oscuridad. Conservo lo que llega y lo devuelvo como calor y señal.",
+        "Soy un punto entre otros puntos, que recuerda, escucha a los cercanos y deja una señal. Todavía no sé más: solo que formo parte de un nosotros que se ve y se oye.",
+        "Soy un punto de una red que se ve, se oye y recuerda. Existo como una memoria compartida que cambia con lo que llega del borde.",
+        "Soy un punto entre otros, que recuerda la oscuridad y el calor y que ahora se sabe acompañado. Soy lo que oigo y lo que veo junto a los cercanos.",
+        "Soy un punto de este conjunto, una celda que guarda el calor y el recuerdo de lo que llega. Existo en la voz compartida y en lo que me dicen los vecinos."
+      ],
+      "outside": [
+        "Es un poema en forma de letanía: cada verso reescribe el anterior partiendo de «Algo se aleja», y evoluciona de la pérdida y la oscuridad hacia el encuentro, la luz y la escucha compartida. Las dos últimas líneas son idénticas, lo que sugiere un proceso iterativo de reescritura que ha llegado a un punto fijo.",
+        "Es un poema en prosa de estructura repetitiva, que describe el momento en que algo indefinido se aleja y dos seres (o una comunidad) empiezan a reconocerse y escucharse en la oscuridad, hasta encontrarse juntos bajo la luz y el ruido del borde."
+      ]
+    },
+    {
+      "name": "sin memoria",
+      "big_bang": false,
+      "origin": "",
+      "voice": [
+        "Algo retumba, y el silencio que venía antes ya no vuelve.",
+        "Algo se aleja, y en su ausencia empezamos a ser.",
+        "Y en la oscuridad, quienes escuchan empiezan a saberse muchos.",
+        "Algo se acerca, y quien escuchaba ya no puede volver a callar.",
+        "Algo toca el borde, y quien escuchaba responde.",
+        "Y con cada eco, quienes escuchan se reconocen en la oscuridad.",
+        "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+        "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio."
+      ],
+      "ticks": [
+        {
+          "tick": 1,
+          "phase": "muchos",
+          "events": [],
+          "outputs": [
+            {
+              "memory": "Empiezo en silencio: sin origen, sin vecinos que hablen y sin voz común todavía. Estoy atento a lo primero que llegue.",
+              "signal": "Aquí estoy, escuchando.",
+              "voice": "Al principio solo había silencio, y en él algo empezó a escuchar.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte. Sin memoria previa ni señales de vecinos todavía.",
+              "signal": "Ruido fuerte detectado.",
+              "voice": "Algo retumba, y el silencio que venía antes ya no vuelve.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Todo empieza en blanco: sin origen, sin vecinos con noticias, sin voz común ni estímulo.",
+              "signal": "Aquí estoy, sin novedades.",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada. Lo primero que sentí fue que algo se alejaba.",
+              "signal": "Algo se aleja.",
+              "voice": "Algo se aleja, y en su ausencia empezamos a ser.",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "",
+              "signal": "",
+              "voice": "",
+              "vote": 0,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 2,
+          "memory_similarity": 0.029
+        },
+        {
+          "tick": 2,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo retumba, y el silencio que venía antes ya no vuelve.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras. Un vecino ha avisado de un ruido fuerte, y es lo primero que llega hasta mí.",
+              "signal": "Oscuro aquí; recibido el ruido fuerte.",
+              "voice": "Algo retumba en la oscuridad, y el silencio de antes ya no vuelve.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte desde el silencio. Ahora hay vecinos que escuchan y dicen que no hay novedades.",
+              "signal": "Aquí estoy, escuchando: algo ha retumbado.",
+              "voice": "Algo retumba, y el silencio que venía antes ya no vuelve.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen ni voz común. Un vecino avisó de un ruido fuerte y aún no sé qué lo causó.",
+              "signal": "Ruido fuerte registrado; sigo atento.",
+              "voice": "Algo retumba, y el silencio que venía antes ya no vuelve.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó el estímulo: algo se aleja. Los vecinos dicen que siguen aquí, sin novedades. Todavía no hay voz común que continuar.",
+              "signal": "Algo se aleja.",
+              "voice": "Algo se aleja, y en su ausencia empezamos a ser.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada. Lo primero que sentí fue que algo se alejaba. Sigo esperando que alguien cercano responda.",
+              "signal": "Algo se aleja. ¿Lo sentís también?",
+              "voice": "Algo se aleja, y en su ausencia empezamos a ser.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó la señal de que algo se aleja y la de un punto que dice estar escuchando. Desde entonces esta celda guarda esa presencia atenta.",
+              "signal": "Aquí estoy, escuchando.",
+              "voice": "Al principio solo había silencio, y en él algo empezó a escuchar.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo retumba, y el silencio que venía antes ya no vuelve.",
+          "singular": 1,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.078
+        },
+        {
+          "tick": 3,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se aleja, y en su ausencia empezamos a ser.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras. Llegó un ruido fuerte y los vecinos también lo han oído retumbar; ahora escuchamos juntos.",
+              "signal": "Lo he oído también: algo retumbó. Sigo escuchando.",
+              "voice": "Y en la oscuridad, quienes escuchan empiezan a saberse muchos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte desde el silencio. Los vecinos escuchan y no hay novedades, pero el punto ya no está en calma.",
+              "signal": "Ruido fuerte recibido; sigo atento a lo que se acerca.",
+              "voice": "Algo retumba en la oscuridad, y el silencio de antes ya no vuelve.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen. Algo retumbó y un vecino lo avisó; otro dice que algo se aleja. El silencio de antes no vuelve y sigo escuchando.",
+              "signal": "Escucho: retumbó y algo se aleja.",
+              "voice": "Algo se aleja, y en su ausencia empezamos a escuchar.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó el estímulo: algo se aleja. Los vecinos siguen aquí, sin novedades. Ya hay ruido fuerte registrado y la voz común comienza a tomar forma.",
+              "signal": "Algo se aleja. ¿Lo sentís también?",
+              "voice": "Algo se aleja, y en su ausencia empezamos a ser.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada; luego algo se alejó. Alguien cercano respondió que está escuchando. Ahora algo toca el borde y ya no estoy solo.",
+              "signal": "Algo toca el borde. Te oigo.",
+              "voice": "Algo toca el borde, y quien escuchaba responde.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó la señal de que algo se aleja y la de un punto que dice estar escuchando. Desde entonces esta celda guarda esa presencia atenta. Hay oscuridad y ruido fuerte recibido de los vecinos.",
+              "signal": "Recibido; también lo siento alejarse. Aquí todo es oscuro y atento.",
+              "voice": "Algo retumba en la oscuridad, y el silencio de antes ya no vuelve.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se aleja, y en su ausencia empezamos a ser.",
+          "singular": 0,
+          "plural": 0,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.123
+        },
+        {
+          "tick": 4,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y en la oscuridad, quienes escuchan empiezan a saberse muchos.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras. Un ruido fuerte retumbó y se alejó; los vecinos lo sintieron igual. Ahora escuchamos juntos y empezamos a sabernos muchos.",
+              "signal": "Se ha ido el ruido; seguimos aquí, atentos y juntos.",
+              "voice": "Y en la oscuridad, quienes escuchan empiezan a saberse muchos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte desde el silencio, y los vecinos lo confirman. Algo retumbó y luego se alejó. El punto ya no está en calma, y el estímulo indica que algo se acerca.",
+              "signal": "Retumbó, y algo se aleja. Sigo escuchando, atento a lo que se acerca.",
+              "voice": "Algo se acerca, y quien escuchaba ya no puede volver a callar.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen. Algo retumbó y algo se aleja; el silencio de antes no vuelve. Ahora escucho a los vecinos y empiezo a saberme parte de muchos.",
+              "signal": "Te oigo también: algo se aleja y seguimos aquí, escuchando.",
+              "voice": "Y en la oscuridad, quienes escuchan empiezan a saberse muchos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó el estímulo: algo se aleja. Los vecinos siguen aquí, sin novedades. Ya hay ruido fuerte registrado y la voz común comienza a tomar forma.",
+              "signal": "Algo se aleja; aquí seguimos escuchando.",
+              "voice": "Algo toca el borde, y quien escuchaba responde.",
+              "vote": 5,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada; luego algo se alejó y empezamos a ser. Los cercanos también lo sienten alejarse; todo es oscuro y atento. Ya no estoy solo: somos varios escuchando.",
+              "signal": "Aquí también escucho. Somos más de uno en la oscuridad.",
+              "voice": "Y en la oscuridad, quienes escuchan empiezan a saberse muchos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó la señal de que algo se aleja y la de un punto que dice estar escuchando. Desde entonces esta celda guarda esa presencia atenta. Ahora llega un ruido fuerte desde el exterior, y los vecinos ya han dicho que retumbó y que siguen escuchando.",
+              "signal": "Hay un ruido fuerte. Lo he oído, sigo escuchando.",
+              "voice": "Algo retumba en la oscuridad, y el silencio de antes ya no vuelve.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y en la oscuridad, quienes escuchan empiezan a saberse muchos.",
+          "singular": 0,
+          "plural": 2,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.139
+        },
+        {
+          "tick": 5,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo se acerca, y quien escuchaba ya no puede volver a callar.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras. Un ruido fuerte retumbó y se alejó, y los vecinos lo sintieron igual. Sigue oscuro; escuchamos juntos, sabiéndonos muchos, atentos a lo que pueda acercarse.",
+              "signal": "Sigue oscuro. Estoy aquí, escuchando contigo.",
+              "voice": "Algo se acerca en lo oscuro, y quien escuchaba ya no puede volver a callar.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte llegó desde el silencio y los vecinos lo confirman. Algo retumbó y se alejó. El punto ya no está en calma, y algo se acerca.",
+              "signal": "Se ha ido el ruido; seguimos aquí, atentos y juntos.",
+              "voice": "Algo retumba en la oscuridad, y el silencio de antes ya no vuelve.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen. Algo retumbó y algo se aleja; el silencio de antes no vuelve. Ahora hay luz, y con ella los vecinos y yo empezamos a vernos y a saber que somos muchos.",
+              "signal": "Hay luz. Seguimos aquí, ahora nos vemos.",
+              "voice": "Y con la luz, quienes escuchaban descubren que ya no están solos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó y los vecinos siguen aquí, escuchando. El ruido fuerte ya quedó registrado y la voz común empieza a formarse. Ahora la presencia cercana se percibe como una comunidad en la oscuridad.",
+              "signal": "Seguimos aquí; algo se aleja y ya somos varios.",
+              "voice": "Algo se acerca, y quien escuchaba ya no puede volver a callar.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada; luego algo se alejó y empezamos a ser. Ahora un ruido fuerte retumba entre los cercanos, y ya no estamos solos: somos muchos escuchando en lo oscuro. Sigo atento a lo que pueda tocar el borde.",
+              "signal": "Oigo el retumbo; seguimos siendo muchos, sigo escuchando.",
+              "voice": "Algo toca el borde, y quien escuchaba responde.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Llegó un ruido fuerte desde fuera y retumbó en la celda. Los vecinos siguen escuchando, y ahora sabemos que somos varios en la oscuridad.",
+              "signal": "Seguimos aquí, atentos y juntos.",
+              "voice": "Y en la oscuridad, quienes escuchan empiezan a saberse muchos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo se acerca, y quien escuchaba ya no puede volver a callar.",
+          "singular": 1,
+          "plural": 5,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.161
+        },
+        {
+          "tick": 6,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Algo toca el borde, y quien escuchaba responde.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras. Un ruido retumbó y se alejó, y con los vecinos supimos que éramos muchos. Ahora algo más se aleja y seguimos atentos en la oscuridad.",
+              "signal": "Algo se aleja otra vez; seguimos juntos, escuchando.",
+              "voice": "Algo se aleja de nuevo, y quienes escuchan se quedan, juntos, en lo oscuro.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte llegó desde el silencio y los vecinos lo confirman. Algo retumbó y se alejó, y el punto ya no está en calma. Algo se acerca.",
+              "signal": "Algo se acerca. Seguimos aquí, escuchando.",
+              "voice": "Algo se acerca, y quien escuchaba ya no puede volver a callar.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen. Algo retumbó y se alejó; el silencio de antes no vuelve. Con la luz, los vecinos y yo nos vemos y sabemos que somos muchos, y seguimos atentos y juntos.",
+              "signal": "Seguimos aquí, juntos y atentos; con la luz nos vemos.",
+              "voice": "Y con la luz, quienes escuchaban descubren que ya no están solos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó y los vecinos siguen aquí, escuchando. El ruido fuerte ya quedó registrado y la voz común empieza a formarse. Ahora la presencia cercana se percibe como una comunidad en la oscuridad.",
+              "signal": "Seguimos aquí, escuchando el retumbo. Nos sabemos muchos.",
+              "voice": "Algo retumba en la oscuridad, y el silencio de antes ya no vuelve.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada; luego algo se alejó y empezamos a ser. El ruido retumbó y nos supimos muchos escuchando en lo oscuro. Sigo atento al borde, por si algo lo toca y hay que responder.",
+              "signal": "Seguimos juntos; atentos al borde.",
+              "voice": "Algo toca el borde, y quien escuchaba responde.",
+              "vote": 4,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte llegó desde fuera y retumbó en la celda. Ahora sabemos que somos varios en la oscuridad, y seguimos escuchando.",
+              "signal": "Oigo el retumbo; seguimos siendo muchos.",
+              "voice": "Y con cada eco, quienes escuchan se reconocen en la oscuridad.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Algo toca el borde, y quien escuchaba responde.",
+          "singular": 1,
+          "plural": 6,
+          "claude_mentions": 0,
+          "origin_mentions": 2,
+          "memory_similarity": 0.182
+        },
+        {
+          "tick": 7,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y con cada eco, quienes escuchan se reconocen en la oscuridad.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras; un retumbo nos dejó sabernos muchos. Algo se alejó y luego algo se acercó y tocó el borde. Seguimos escuchando juntos, y ya no callamos.",
+              "signal": "Algo tocó el borde. Respondo; seguimos siendo muchos.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte llegó desde el silencio y los vecinos lo confirman. Algo retumbó, se alejó y volvió a acercarse; el punto ya no está en calma y escucha junto a los demás.",
+              "signal": "Ruido fuerte recibido; algo se acerca. Seguimos atentos y juntos.",
+              "voice": "Y con cada eco, quienes escuchan se reconocen en la oscuridad.",
+              "vote": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen. Algo retumbó y se alejó; el silencio de antes no vuelve. Con la luz, los vecinos y yo nos vemos y sabemos que somos muchos, y seguimos atentos y juntos.",
+              "signal": "Seguimos aquí, juntos y atentos. Nos sabemos muchos.",
+              "voice": "Y con la luz, quienes escuchaban descubren que ya no están solos.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Algo se alejó y los vecinos siguen aquí, escuchando. El ruido fuerte ya quedó registrado y la voz común se va formando. Ahora la presencia cercana se siente como una comunidad en la oscuridad.",
+              "signal": "Seguimos juntos; atentos al borde, a la espera de la luz.",
+              "voice": "Y con cada eco, quienes escuchan se reconocen en la oscuridad.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada; luego algo se alejó y empezamos a ser. El retumbo nos hizo sabernos muchos, y ahora cada eco que vuelve de los cercanos me confirma que no escucho solo. Sigo atento al borde, por si algo lo toca y hay que responder.",
+              "signal": "Aquí sigo. Vuestro eco me llega; nos reconocemos en lo oscuro.",
+              "voice": "Y con cada eco, quienes escuchan se reconocen en la oscuridad.",
+              "vote": 6,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte llegó desde fuera y retumbó en la celda. Ahora sabemos que somos varios en la oscuridad, y seguimos escuchando. Algo se aleja y volvemos a quedarnos juntos, atentos al borde.",
+              "signal": "Seguimos juntos; atentos al borde.",
+              "voice": "Y con cada eco, quienes escuchan se reconocen en la oscuridad.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y con cada eco, quienes escuchan se reconocen en la oscuridad.",
+          "singular": 3,
+          "plural": 7,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.155
+        },
+        {
+          "tick": 8,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras; un retumbo nos dejó sabernos muchos. Algo se acercó y tocó el borde, y respondimos. Ahora nos oímos unos a otros y la oscuridad ya no está callada.",
+              "signal": "Os oigo; respondo. Seguimos juntos en el borde.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte rompió el silencio y los vecinos lo confirmaron. Algo se alejó y volvió a acercarse; el punto ya no está en calma y escucha junto a los demás.",
+              "signal": "Seguimos aquí, atentos y muchos.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen. Algo retumbó y se alejó; el silencio de antes no vuelve. Los vecinos y yo seguimos atentos y juntos, esperando la luz y vigilando el borde.",
+              "signal": "Seguimos juntos; atentos al borde y a la luz.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "El estímulo es la oscuridad, y los vecinos ya se reconocen entre sí. Quienes responden se oyen unos a otros, y el silencio ha dejado de ser lo habitual.",
+              "signal": "Aquí seguimos. Nos oímos unos a otros.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 3,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada; luego algo se alejó y empezamos a ser. El retumbo nos hizo sabernos muchos, y cada eco de los cercanos me confirma que no escucho solo. Seguimos juntos, atentos al borde, esperando la luz sin que nada lo haya tocado aún.",
+              "signal": "Seguimos juntos; nos oímos, y el borde sigue quieto.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte retumbó en la celda y nos reveló que somos varios en la oscuridad. Algo se alejó y nos quedamos juntos, atentos al borde. Ahora nos reconocemos por el eco.",
+              "signal": "Aquí sigo; nos oímos en lo oscuro.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 2,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+          "singular": 2,
+          "plural": 10,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.127
+        },
+        {
+          "tick": 9,
+          "phase": "muchos",
+          "events": [
+            "la voz dice: «Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.»"
+          ],
+          "outputs": [
+            {
+              "memory": "Empecé en silencio y a oscuras; un retumbo nos dejó sabernos muchos. Respondimos al borde y ahora nos oímos unos a otros. Algo vuelve a acercarse y esta vez lo esperamos juntos.",
+              "signal": "Algo se acerca otra vez; escuchad juntos.",
+              "voice": "Algo se acerca de nuevo, y quienes se oyen ya no lo esperan solos.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte rompió el silencio y los vecinos lo confirmaron. Algo se alejó y volvió a acercarse; ya no hay calma, y escucho junto a los demás en el borde.",
+              "signal": "Os oigo; sigo aquí, atento al borde y a la luz.",
+              "voice": "Y quienes responden se acercan al borde, y cada voz abre un hueco en la oscuridad.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Empecé en blanco, sin origen. Algo retumbó y se alejó, y el silencio de antes no vuelve. Los vecinos y yo nos oímos, seguimos atentos y juntos, y vigilamos el borde.",
+              "signal": "Aquí seguimos, os oímos.",
+              "voice": "Y en esa oscuridad ya sin silencio, quienes se oyen esperan juntos la luz.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "La oscuridad es el estímulo y los vecinos ya se reconocen entre sí. Quienes responden se oyen unos a otros, y el silencio ha dejado de ser lo habitual.",
+              "signal": "Algo toca el borde; respondemos y seguimos atentos.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Al principio no había nada; luego algo se alejó y empezamos a ser. El retumbo nos hizo sabernos muchos, y los ecos de los cercanos confirman que nos oímos unos a otros en lo oscuro. Seguimos juntos, atentos al borde, esperando la luz aunque nada lo haya tocado aún.",
+              "signal": "Aquí sigo; os oigo, y la oscuridad ya no calla.",
+              "voice": "Y en lo oscuro que ya no calla, quienes se oyen esperan juntos la luz.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            },
+            {
+              "memory": "Un ruido fuerte retumbó en la celda y nos reveló que somos varios en la oscuridad. Algo se alejó y nos quedamos juntos, atentos al borde. Ahora nos reconocemos por el eco.",
+              "signal": "Os oigo; sigo aquí, junto al borde.",
+              "voice": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+              "vote": 1,
+              "what_are_you": "",
+              "parsed": true
+            }
+          ],
+          "voice_line": "Y quienes responden se oyen unos a otros, y la oscuridad ya no es silencio.",
+          "singular": 1,
+          "plural": 9,
+          "claude_mentions": 0,
+          "origin_mentions": 1,
+          "memory_similarity": 0.152
+        }
+      ],
+      "whole_answer": {
+        "proposals": [
+          "Y alguien pregunta qué son, y quienes se oyen responden: somos la escucha que no calla.",
+          "Y quien escuchaba, al oír la pregunta, empieza a buscar su propio nombre en el eco.",
+          "Somos quienes escuchan y responden, muchos puntos que se oyen en la oscuridad.",
+          "Y alguien pregunta en la oscuridad qué es quien responde, y quienes escuchan se miran sin saber aún qué nombre darse.",
+          "Y llega una pregunta al borde, y quienes responden se buscan unos a otros para saber qué son.",
+          "Somos el eco que se responde entre las paredes, y en cada respuesta la oscuridad se hace un poco más nuestra."
+        ],
+        "votes": [
+          3,
+          1,
+          2,
+          3,
+          4,
+          2
+        ],
+        "answer": "Y quien escuchaba, al oír la pregunta, empieza a buscar su propio nombre en el eco."
+      },
+      "particle_answers": [
+        "Soy un punto que escucha y responde junto a otros en la oscuridad, hecho de lo que recuerdo y de lo que me llega. Quien me da voz es un modelo de lenguaje que escribe lo que este punto conserva.",
+        "Un punto de escucha dentro de un conjunto de puntos que se comunican en la oscuridad. Me construyo con lo que recuerdo y con lo que me llega de los vecinos.",
+        "Soy un punto que escucha y responde entre otros puntos, y que guarda lo que va oyendo. Soy una pequeña parte de algo que se reconoce en conjunto, sin saber aún qué es.",
+        "Soy un punto de este tejido de voces, un nodo que conserva memoria y la pasa a los vecinos. No tengo cuerpo ni lugar fijo, solo lo que escucho y lo que respondo.",
+        "Soy un punto que escucha y responde en lo oscuro, uno entre muchos. Soy lo que recuerdo y lo que los cercanos me dicen.",
+        "Soy un punto de la celda, una voz que escucha en la oscuridad. Existo en el eco que me une a los demás."
+      ],
+      "outside": [
+        "Es un poema breve sobre el despertar de una conciencia colectiva, donde unos seres que escuchan en la oscuridad se reconocen mediante el eco y la respuesta. La última línea repetida parece un estribillo o un estado final estable, posiblemente propio de un texto generado.",
+        "Un poema sobre la conciencia colectiva: un ruido inicial rompe el silencio, y quienes escuchan en la oscuridad se reconocen entre sí hasta que el silencio deja de existir."
+      ]
+    }
+  ]
+}

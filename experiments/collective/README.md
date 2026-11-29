@@ -139,6 +139,36 @@ Los correos y el nombre de usuario se borran de todo lo que se guarda.
 
 **Siguiente prueba posible:** dar a los puntos nacidos separados una memoria de origen falsa, escrita en primera persona. Si el todo dice "yo", el "yo" viene de recordar en primera persona, no de haber sido uno.
 
+## G. Memoria falsa (`fakememory.py`)
+
+Pregunta: el "yo" del todo, ¿viene de **haber sido** uno o de **recordar** en primera persona?
+
+Tres universos, todos con puntos que nacen separados (nadie fue nunca uno), el mismo mundo y 9 tics, igual que la fase de muchos del big bang:
+
+- **Memoria falsa en "yo":** todos nacen con la misma memoria de origen, escrita por mí: "Empecé en la oscuridad y la calma, y después llegó el calor. Ahora el calor sigue, pero algo se aleja de mí. Nadie me ha hablado todavía." Es la memoria real de lo uno de la semilla 202.
+- **Memoria falsa en "nosotros":** la misma frase en plural ("Empezamos…").
+- **Sin memoria:** el control de siempre.
+
+Una advertencia antes de empezar: para estos puntos, haber vivido algo y que te lo cuenten es el mismo texto. Aquí el pasado solo existe como información, así que "haber sido uno" no puede dejar más huella que su memoria. Lo que esta prueba separa de verdad es si la persona gramatical basta, sin un origen común vivido ni una voz previa.
+
+**Predicciones** (escritas después de una prueba de 1 tic y antes de las dos ejecuciones completas; en la prueba, con memoria en "yo" los puntos dijeron "yo" 12 veces, pero la respuesta del todo no tenía ningún "yo"):
+
+- Si el "yo" se hereda: memoria en "yo" → el todo dice "soy"; memoria en "nosotros" → "somos"; sin memoria → "somos".
+- Si hace falta haber sido uno: memoria en "yo" se comportará como sin memoria → "somos".
+- Lo que espero: herencia, pero más débil que con el big bang real. Los puntos dirán "yo" mucho, y el todo dirá "soy" en una semilla como mucho. Sin la voz que dejó lo uno, la memoria sola tira menos.
+
+## Resultado de la memoria falsa (`runs/fakememory-2026-11-29-0245.md` semilla 101, `runs/fakememory-2026-11-29-0249.md` semilla 202)
+
+| El todo contesta a "¿qué eres?" | semilla 101 | semilla 202 |
+|---|---|---|
+| memoria falsa en "yo" | "No lo sabemos aún: **somos** lo que se oye en el borde" | "No **sabemos** qué **somos**, pero nos oímos" |
+| memoria falsa en "nosotros" | "No sabemos aún qué **somos**, pero somos varios" | "**somos** lo que sigue junto en el calor" |
+| sin memoria | "quien escuchaba… empieza a buscar su propio nombre en el eco" | "**Somos** lo que escucha junto a la llama" |
+
+- **La memoria en "yo" no basta para un "yo" del todo.** Los seis puntos la conservan hasta el final ("Empecé en la oscuridad y la calma…") y dicen "yo" muchísimo al principio (14 y 12 veces en el primer tic). Pero al oírse unos a otros el "yo" baja (14 → 5, 12 → 6) y el "nosotros" sube (0 → 6, 0 → 17). El todo dice "somos" en las dos semillas. Predicción fallida.
+- **Corrección de la lectura del big bang.** Dije que el "yo" del todo se hereda de la memoria de origen. Era incompleto. Con la misma memoria en "yo", si nadie fue uno, sale "somos". Contando todas las ejecuciones: nacidos separados, el todo dice "somos" en 7 de 8 universos (el otro no se nombra); nacidos de lo uno, nunca dice "somos" (1 "soy", 1 sin nombre). Lo que el big bang real tenía y la memoria falsa no es la historia de la propia voz del todo: sus primeras frases las escribió uno solo. La memoria de las partes no es la memoria del todo. Con tan pocos datos es una pista, no un resultado.
+- **Pista: la memoria personal tapa el nivel de abajo.** Respuestas de Opus que nombran los dos niveles (punto y modelo): con memoria de origen en "yo" (big bang 202 y memoria falsa en "yo"), 1 de 6; sin memoria de origen (controles del big bang y "sin memoria"), 4 de 8. Con un pasado vivo en primera persona, el modelo se identifica con el punto y deja de nombrar lo que lo escribe. Muy pocos datos.
+
 ## Cómo se ejecuta
 
 ```
